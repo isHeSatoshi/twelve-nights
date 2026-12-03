@@ -76,10 +76,28 @@ def is_mine(owner: str, repo: str) -> bool:
     return o in MY_HANDLES or any(h in o for h in MY_HANDLES)
 
 
+VENDOR_GLOBS = [
+    ":(exclude,glob)**/node_modules/**",
+    ":(exclude,glob)**/.repos/**",
+    ":(exclude,glob)**/vendor/**",
+    ":(exclude,glob)**/third_party/**",
+    ":(exclude,glob)**/dist/**",
+    ":(exclude,glob)**/build/**",
+    ":(exclude,glob)**/.venv/**",
+    ":(exclude,glob)**/site-packages/**",
+    ":(exclude,glob)**/*.min.js",
+    ":(exclude,glob)**/*.map",
+    ":(exclude,glob)**/*.lock",
+    ":(exclude,glob)**/package-lock.json",
+    ":(exclude,glob)**/poetry.lock",
+]
+
+
 def count_todos(repo: Path) -> tuple[int, list[str]]:
-    """Count TODO-ish markers in tracked text files."""
+    """TODO-ish markers in tracked text files, ignoring vendored code."""
     out = git(repo, "grep", "-I", "-n", "-E",
-              r"\b(TODO|FIXME|HACK|XXX)\b", "HEAD", timeout=120)
+              r"\b(TODO|FIXME|HACK|XXX)\b", "HEAD", "--", ".", *VENDOR_GLOBS,
+              timeout=180)
     if not out:
         return (0, [])
     lines = [l for l in out.splitlines() if l.strip()]
@@ -89,6 +107,35 @@ def count_todos(repo: Path) -> tuple[int, list[str]]:
         if len(parts) == 3:
             samples.append(f"{parts[0].replace('HEAD:', '')}: {parts[2].strip()[:110]}")
     return (len(lines), samples)
+
+
+def real_dirty(repo: Path) -> tuple[int, int]:
+    """(files with real content changes, untracked entries).
+
+    Whitespace-only and line-ending-only diffs are ignored: a repo that shows
+    2,783 "changed" files because someone converted CRLF to LF has no
+    unfinished work, it has a line ending.
+    """
+    changed = 0
+    for args in (("diff",), ("diff", "--cached")):
+        out = git(repo, *args, "--ignore-all-space", "--ignore-cr-at-eol",
+                  "--numstat", timeout=180)
+        for line in out.splitlines():
+            parts = line.split("\t")
+            if len(parts) < 3:
+                continue
+            added, deleted = parts[0], parts[1]
+            if added == "-" or deleted == "-":
+                changed += 1
+            else:
+                try:
+                    if int(added) + int(deleted) > 0:
+                        changed += 1
+                except ValueError:
+                    changed += 1
+    status = git(repo, "status", "--porcelain", timeout=120)
+    untracked = len([l for l in status.splitlines() if l.startswith("??")])
+    return (changed, untracked)
 
 
 def top_extensions(repo: Path, limit: int = 20000) -> dict[str, int]:
@@ -157,8 +204,7 @@ def scan_repo(path: Path) -> dict | None:
 
     dates = sorted(by_date)
     todos, todo_samples = count_todos(path)
-    status = git(path, "status", "--porcelain", timeout=60)
-    dirty = len([l for l in status.splitlines() if l.strip()])
+    dirty, untracked = real_dirty(path)
     branches = []
     for line in git(path, "branch",
                     "--format=%(refname:short)|%(committerdate:short)",
@@ -190,6 +236,7 @@ def scan_repo(path: Path) -> dict | None:
         "todos": todos,
         "todo_samples": todo_samples,
         "dirty_files": dirty,
+        "untracked": untracked,
         "branches": branches,
         "tracked_files": len(git(path, "ls-files", timeout=60).splitlines()),
         "extensions": top_extensions(path),
@@ -396,7 +443,8 @@ def build_globals(repos: list[dict], folders: list[str]) -> dict:
 
     naughty = [
         {"name": r["name"], "todos": r["todos"], "dirty_files": r["dirty_files"],
-         "branches": len(r["branches"]), "quiet_days": days_ago(r["last"])}
+         "untracked": r["untracked"], "branches": len(r["branches"]),
+         "quiet_days": days_ago(r["last"])}
         for r in repos
         if r["todos"] or r["dirty_files"] > 3
     ]

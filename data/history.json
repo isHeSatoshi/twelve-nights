@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:00:33",
+  "generated_at": "2026-12-03T18:10:34",
   "root": "/run/media/adi/winadi/Project",
   "repos": [
     {
@@ -55,7 +55,8 @@
       "recent_90d": 6,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 169,
+      "dirty_files": 0,
+      "untracked": 161,
       "branches": [
         {
           "name": "main",
@@ -126,7 +127,8 @@
       "recent_90d": 21,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 64,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -201,7 +203,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 27,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -273,16 +276,12 @@
       "recent_7d": 0,
       "recent_30d": 0,
       "recent_90d": 0,
-      "todos": 411,
+      "todos": 1,
       "todo_samples": [
-        "HEAD: 1398:        # TODO: Add game over overlay UI",
-        "HEAD: 2653:  // TODO lengthSquared?",
-        "HEAD: 8779:    // TODO (abelnation): RectAreaLight BRDF data needs to be moved from example to main src",
-        "HEAD: 4:  \"sourcesContent\": [\"/**\\n * @license\\n * Copyright 2010-2024 Three.js Authors\\n * SPDX-License-Identifier:",
-        "HEAD: 314:        // TODO(bcoe): for the first pass at removing object prototype  we didn't",
-        "HEAD: 898:                // TODO(bcoe): in the next major version of yargs, switch to"
+        "HEAD: 1398:        # TODO: Add game over overlay UI"
       ],
-      "dirty_files": 24,
+      "dirty_files": 5,
+      "untracked": 2,
       "branches": [
         {
           "name": "master",
@@ -344,7 +343,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 26,
+      "dirty_files": 3,
+      "untracked": 5,
       "branches": [
         {
           "name": "main",
@@ -402,6 +402,7 @@
       "todos": 0,
       "todo_samples": [],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -471,7 +472,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 20,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -526,16 +528,10 @@
       "recent_7d": 3,
       "recent_30d": 3,
       "recent_90d": 3,
-      "todos": 15,
-      "todo_samples": [
-        "HEAD: 1079:\t// TODO: At this point param1 and param2 will be \"\" since we have",
-        "HEAD: 4208:\t    // TODO: clone?",
-        "HEAD: 5458: * TODO: it should always return a non-null object, with error message",
-        "HEAD: 5498:     * TODO: not efficient - can do better",
-        "HEAD: 538:\telse if( c == 'M' /*&& !wordStart*/ ) {\t// TODO: this allows Mta at beginning to render (useful in swara ",
-        "HEAD: 383:\t    // TODO: this probably should be done only if T is preceded by vowel."
-      ],
+      "todos": 0,
+      "todo_samples": [],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -597,7 +593,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 12,
+      "dirty_files": 5,
+      "untracked": 1,
       "branches": [
         {
           "name": "main",
@@ -678,7 +675,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 83,
+      "dirty_files": 2,
+      "untracked": 59,
       "branches": [
         {
           "name": "master",
@@ -738,7 +736,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 30,
+      "dirty_files": 7,
+      "untracked": 5,
       "branches": [
         {
           "name": "master",
@@ -831,7 +830,8 @@
       "todo_samples": [
         "HEAD: 25:!function(e){function t(t){for(var n,i,s=t[0],o=t[1],a=0,l=[];a<s.length;a++)i=s[a],Object.prototype.hasOwn"
       ],
-      "dirty_files": 6,
+      "dirty_files": 0,
+      "untracked": 1,
       "branches": [
         {
           "name": "autoresearch/getting-over-it-20261004",
@@ -911,7 +911,8 @@
         "HEAD: 223:    TODO: make these modules configurable?",
         "HEAD: 257:        # TODO jrm: ignoring the speed control (mel interpolation) and the HiFTGAN caching mechanisms for "
       ],
-      "dirty_files": 56,
+      "dirty_files": 0,
+      "untracked": 2,
       "branches": [
         {
           "name": "master",
@@ -1011,7 +1012,8 @@
       "recent_90d": 47,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 43,
+      "dirty_files": 27,
+      "untracked": 15,
       "branches": [
         {
           "name": "deployloop",
@@ -1087,7 +1089,8 @@
         "HEAD: 80:{\"key\": \"e5e04d49e0ae3e58739041a44e936b07b24bad5f461cd6f99383739b0f1c2cf0\", \"model\": \"MiniMax-M3.1-Flash\", ",
         "HEAD: 72:{\"key\": \"3850df97cdac42a7104bc86c45822fda792b6962956472a2aa02ab7a081ce73d\", \"model\": \"MiniMax-M3.1-Flash\", "
       ],
-      "dirty_files": 178,
+      "dirty_files": 22,
+      "untracked": 3,
       "branches": [
         {
           "name": "master",
@@ -1147,7 +1150,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 9,
+      "dirty_files": 0,
+      "untracked": 5,
       "branches": [
         {
           "name": "main",
@@ -1215,7 +1219,8 @@
       "recent_90d": 17,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 14,
+      "dirty_files": 8,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -1278,6 +1283,7 @@
       "todos": 0,
       "todo_samples": [],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -1495,7 +1501,8 @@
         "HEAD: 143:    # TODO: fix this to contain proper message context",
         "HEAD: 100:    # TODO: Change to loading job for all chunks in document at once"
       ],
-      "dirty_files": 433,
+      "dirty_files": 1,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -1655,6 +1662,7 @@
         "HEAD: 63:        # FIXME: if gate weight is updated at runtime (e.g. expert rebalancing), _weight_fp32 must be inval"
       ],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "research",
@@ -1821,6 +1829,7 @@
         "HEAD: 63:        # FIXME: if gate weight is updated at runtime (e.g. expert rebalancing), _weight_fp32 must be inval"
       ],
       "dirty_files": 31,
+      "untracked": 0,
       "branches": [
         {
           "name": "feature/audio-rows",
@@ -1881,7 +1890,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 40,
+      "dirty_files": 12,
+      "untracked": 19,
       "branches": [
         {
           "name": "main",
@@ -1938,7 +1948,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 282,
+      "dirty_files": 1,
+      "untracked": 281,
       "branches": [
         {
           "name": "master",
@@ -1992,7 +2003,8 @@
         "HEAD: 441:            lines.append(f\"// TODO: map {signal} ({pin['controller_pin']}) to an Arduino GPIO number.\")",
         "HEAD: 457:            \"  // TODO: implement the approved product state machine and hardware drivers.\","
       ],
-      "dirty_files": 18,
+      "dirty_files": 11,
+      "untracked": 7,
       "branches": [
         {
           "name": "main",
@@ -2087,7 +2099,8 @@
       "recent_90d": 126,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 135,
+      "dirty_files": 103,
+      "untracked": 3,
       "branches": [
         {
           "name": "master",
@@ -2158,7 +2171,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 68,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -2212,16 +2226,10 @@
       "recent_7d": 0,
       "recent_30d": 0,
       "recent_90d": 0,
-      "todos": 268,
-      "todo_samples": [
-        "HEAD: 201:                # FIXME: Consider direct URL?",
-        "HEAD: 279:                # TODO: use DirectUrl.equivalent when",
-        "HEAD: 145:        # TODO: Try to get these passing down from the command?",
-        "HEAD: 60:            # TODO tags? scheme?",
-        "HEAD: 326:    # XXX: This is patched in the tests.",
-        "HEAD: 376:    # XXX: This is patched in the tests."
-      ],
-      "dirty_files": 9,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 2,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -2293,7 +2301,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 206,
+      "dirty_files": 49,
+      "untracked": 124,
       "branches": [
         {
           "name": "master",
@@ -2362,7 +2371,8 @@
       "recent_90d": 17,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 7,
+      "dirty_files": 0,
+      "untracked": 7,
       "branches": [
         {
           "name": "droid/autonomous-carnatic",
@@ -2464,7 +2474,8 @@
         "HEAD: 83:    \"removed section HUMAN_TASKS.md:A.-More-LLM-credits-for-the-always-on-agent-TODO-you-said-you-can-get-m",
         "HEAD: 1015:    \"removed section HUMAN_TASKS.md:2.-neatlogs-dashboard:-grab-the-before/after-trace-links-TODO-5-min\","
       ],
-      "dirty_files": 1,
+      "dirty_files": 0,
+      "untracked": 1,
       "branches": [
         {
           "name": "main",
@@ -2542,7 +2553,8 @@
       "todo_samples": [
         "HEAD: 241:Return ONLY JSON: {{\"mapping\": {{\"raw desc\": \"SKU-XXX\", ...}}}}\"\"\""
       ],
-      "dirty_files": 4,
+      "dirty_files": 1,
+      "untracked": 3,
       "branches": [
         {
           "name": "redesign/fix-empty-outputs",
@@ -2654,7 +2666,8 @@
         "HEAD: 61:Each one is an experiment-grade observation, not a TODO.",
         "HEAD: 222:        of the spec against the PPC compiler is a TODO for a later"
       ],
-      "dirty_files": 318,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "opencv5-cpu-bench",
@@ -2739,7 +2752,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 5,
+      "dirty_files": 0,
+      "untracked": 2,
       "branches": [
         {
           "name": "autoresearch/redrob-composite-2026",
@@ -2818,7 +2832,8 @@
       "recent_90d": 0,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 32,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "feat/inference-compliance",
@@ -2886,6 +2901,7 @@
       "todos": 0,
       "todo_samples": [],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -2948,7 +2964,8 @@
       "recent_90d": 3,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 5,
+      "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -3002,7 +3019,8 @@
       "recent_90d": 1,
       "todos": 0,
       "todo_samples": [],
-      "dirty_files": 202,
+      "dirty_files": 7,
+      "untracked": 168,
       "branches": [
         {
           "name": "master",
@@ -3055,16 +3073,17 @@
       "recent_7d": 0,
       "recent_30d": 0,
       "recent_90d": 1,
-      "todos": 351,
+      "todos": 7,
       "todo_samples": [
-        "HEAD: 23:        // TODO(sam): these should be provided to us automatically",
-        "HEAD: 5:// TODO(upstream Vocs): support Markdown on Cloudflare without patching internal",
-        "HEAD: 11:  \"TODO upstream: Cloudflare Vocs serves negotiated Markdown\",",
-        "HEAD: 42:          const id = \"TODO\";",
-        "HEAD: 27:  todo: \"TODO\",",
-        "HEAD: 69:        // TODO(sam): implement the agent"
+        "HEAD: 304:        recycle: { title: \"Recycle Bin\", message: \"Contents: 47 abandoned side projects, 12 startup ideas,",
+        "HEAD: 143:// TODO: Verify `packages/effect-codex-app-server/scripts/generate.ts` so the generated",
+        "HEAD: 417:    expect(resolveInlineCodeFileLinkMeta(\"TODO:12\", \"/Users/julius/project\")).toBeNull();",
+        "HEAD: 175:  // TODO: Consider ABI compatibility implications of this struct.",
+        "HEAD: 110:    \"TODO:12\",",
+        "HEAD: 46:// `Name:digits` also matches `error:1`, `port:3000`, and `TODO:12`."
       ],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -3126,6 +3145,7 @@
       "todos": 0,
       "todo_samples": [],
       "dirty_files": 0,
+      "untracked": 0,
       "branches": [
         {
           "name": "main",
@@ -3231,7 +3251,8 @@
         "HEAD: 322:  // TODO(agent): This will be used by summarization.",
         "HEAD: 324:  // TODO(agent): For summarization, we will add a AgentExecutionContextSummarizationStart and AgentExecut"
       ],
-      "dirty_files": 2789,
+      "dirty_files": 0,
+      "untracked": 6,
       "branches": [
         {
           "name": "main",
@@ -4096,262 +4117,234 @@
     ],
     "naughty": [
       {
-        "name": "trueforge",
-        "todos": 20,
-        "dirty_files": 2789,
-        "branches": 1,
-        "quiet_days": 67
-      },
-      {
-        "name": "graphrag",
-        "todos": 20,
-        "dirty_files": 433,
-        "branches": 1,
-        "quiet_days": 217
-      },
-      {
-        "name": "Risk Corridor",
-        "todos": 411,
-        "dirty_files": 24,
-        "branches": 1,
-        "quiet_days": 223
-      },
-      {
-        "name": "t3code",
-        "todos": 351,
-        "dirty_files": 0,
-        "branches": 1,
-        "quiet_days": 76
-      },
-      {
-        "name": "ppv",
-        "todos": 2,
-        "dirty_files": 318,
-        "branches": 3,
-        "quiet_days": 85
-      },
-      {
-        "name": "imchack",
+        "name": "jevception",
         "todos": 0,
-        "dirty_files": 282,
+        "dirty_files": 103,
+        "untracked": 3,
         "branches": 1,
-        "quiet_days": 233
-      },
-      {
-        "name": "livestreamyt",
-        "todos": 268,
-        "dirty_files": 9,
-        "branches": 1,
-        "quiet_days": 254
+        "quiet_days": 55
       },
       {
         "name": "manomayee",
         "todos": 0,
-        "dirty_files": 206,
+        "dirty_files": 49,
+        "untracked": 124,
         "branches": 1,
         "quiet_days": 91
       },
       {
         "name": "cozmo_assignment",
         "todos": 25,
-        "dirty_files": 178,
+        "dirty_files": 22,
+        "untracked": 3,
         "branches": 1,
         "quiet_days": 36
-      },
-      {
-        "name": "smalljev",
-        "todos": 0,
-        "dirty_files": 202,
-        "branches": 1,
-        "quiet_days": 56
-      },
-      {
-        "name": "1secimage",
-        "todos": 0,
-        "dirty_files": 169,
-        "branches": 1,
-        "quiet_days": 60
-      },
-      {
-        "name": "jevception",
-        "todos": 0,
-        "dirty_files": 135,
-        "branches": 1,
-        "quiet_days": 55
-      },
-      {
-        "name": "bis_rag",
-        "todos": 0,
-        "dirty_files": 83,
-        "branches": 1,
-        "quiet_days": 213
-      },
-      {
-        "name": "chatterbox",
-        "todos": 18,
-        "dirty_files": 56,
-        "branches": 1,
-        "quiet_days": 553
-      },
-      {
-        "name": "kagglepipe",
-        "todos": 0,
-        "dirty_files": 68,
-        "branches": 1,
-        "quiet_days": 140
-      },
-      {
-        "name": "Inference-Reliability-Engineer",
-        "todos": 0,
-        "dirty_files": 64,
-        "branches": 1,
-        "quiet_days": 65
-      },
-      {
-        "name": "continuos env",
-        "todos": 0,
-        "dirty_files": 43,
-        "branches": 3,
-        "quiet_days": 18
-      },
-      {
-        "name": "healthynked",
-        "todos": 0,
-        "dirty_files": 40,
-        "branches": 1,
-        "quiet_days": 170
       },
       {
         "name": "halo-upstream",
         "todos": 3,
         "dirty_files": 31,
+        "untracked": 0,
         "branches": 2,
         "quiet_days": 0
       },
       {
-        "name": "returnenv",
-        "todos": 0,
-        "dirty_files": 32,
-        "branches": 4,
-        "quiet_days": 239
-      },
-      {
-        "name": "build-with-me-buddy",
-        "todos": 0,
-        "dirty_files": 30,
-        "branches": 1,
-        "quiet_days": 411
-      },
-      {
-        "name": "RevLogiXenv",
+        "name": "continuos env",
         "todos": 0,
         "dirty_files": 27,
+        "untracked": 15,
         "branches": 3,
-        "quiet_days": 234
+        "quiet_days": 18
       },
       {
-        "name": "RoadCaster",
-        "todos": 0,
-        "dirty_files": 26,
+        "name": "graphrag",
+        "todos": 20,
+        "dirty_files": 1,
+        "untracked": 0,
         "branches": 1,
-        "quiet_days": 172
+        "quiet_days": 217
       },
       {
-        "name": "_ref_my_env",
-        "todos": 0,
-        "dirty_files": 20,
+        "name": "trueforge",
+        "todos": 20,
+        "dirty_files": 0,
+        "untracked": 6,
         "branches": 1,
-        "quiet_days": 239
+        "quiet_days": 67
+      },
+      {
+        "name": "chatterbox",
+        "todos": 18,
+        "dirty_files": 0,
+        "untracked": 2,
+        "branches": 1,
+        "quiet_days": 553
       },
       {
         "name": "ironclaw",
         "todos": 2,
-        "dirty_files": 18,
+        "dirty_files": 11,
+        "untracked": 7,
         "branches": 1,
         "quiet_days": 140
       },
       {
-        "name": "aruncarnatictoolrea",
-        "todos": 15,
-        "dirty_files": 0,
+        "name": "healthynked",
+        "todos": 0,
+        "dirty_files": 12,
+        "untracked": 19,
         "branches": 1,
-        "quiet_days": 0
+        "quiet_days": 170
       },
       {
         "name": "droid council",
         "todos": 0,
-        "dirty_files": 14,
+        "dirty_files": 8,
+        "untracked": 0,
         "branches": 1,
         "quiet_days": 28
       },
       {
-        "name": "attorneygpt",
+        "name": "build-with-me-buddy",
         "todos": 0,
-        "dirty_files": 12,
+        "dirty_files": 7,
+        "untracked": 5,
         "branches": 1,
-        "quiet_days": 940
+        "quiet_days": 411
       },
       {
-        "name": "del",
+        "name": "smalljev",
         "todos": 0,
-        "dirty_files": 9,
+        "dirty_files": 7,
+        "untracked": 168,
         "branches": 1,
-        "quiet_days": 186
-      },
-      {
-        "name": "cat",
-        "todos": 1,
-        "dirty_files": 6,
-        "branches": 2,
         "quiet_days": 56
       },
       {
-        "name": "musicgen",
-        "todos": 0,
-        "dirty_files": 7,
-        "branches": 3,
-        "quiet_days": 13
-      },
-      {
-        "name": "openenvhack",
-        "todos": 1,
-        "dirty_files": 4,
-        "branches": 2,
-        "quiet_days": 247
-      },
-      {
-        "name": "redrob",
-        "todos": 0,
-        "dirty_files": 5,
-        "branches": 2,
-        "quiet_days": 153
-      },
-      {
-        "name": "site-publish",
-        "todos": 0,
-        "dirty_files": 5,
+        "name": "t3code",
+        "todos": 7,
+        "dirty_files": 0,
+        "untracked": 0,
         "branches": 1,
-        "quiet_days": 39
+        "quiet_days": 76
+      },
+      {
+        "name": "Risk Corridor",
+        "todos": 1,
+        "dirty_files": 5,
+        "untracked": 2,
+        "branches": 1,
+        "quiet_days": 223
+      },
+      {
+        "name": "attorneygpt",
+        "todos": 0,
+        "dirty_files": 5,
+        "untracked": 1,
+        "branches": 1,
+        "quiet_days": 940
       },
       {
         "name": "halo-private",
         "todos": 3,
         "dirty_files": 0,
+        "untracked": 0,
         "branches": 3,
         "quiet_days": 0
       },
       {
         "name": "neathack",
         "todos": 2,
-        "dirty_files": 1,
+        "dirty_files": 0,
+        "untracked": 1,
         "branches": 2,
         "quiet_days": 25
+      },
+      {
+        "name": "openenvhack",
+        "todos": 1,
+        "dirty_files": 1,
+        "untracked": 3,
+        "branches": 2,
+        "quiet_days": 247
+      },
+      {
+        "name": "ppv",
+        "todos": 2,
+        "dirty_files": 0,
+        "untracked": 0,
+        "branches": 3,
+        "quiet_days": 85
+      },
+      {
+        "name": "cat",
+        "todos": 1,
+        "dirty_files": 0,
+        "untracked": 1,
+        "branches": 2,
+        "quiet_days": 56
       }
     ],
     "clean": [
       {
+        "name": "1secimage",
+        "commits": 6
+      },
+      {
+        "name": "Inference-Reliability-Engineer",
+        "commits": 21
+      },
+      {
+        "name": "RevLogiXenv",
+        "commits": 29
+      },
+      {
+        "name": "RoadCaster",
+        "commits": 6
+      },
+      {
+        "name": "_ref_my_env",
+        "commits": 13
+      },
+      {
+        "name": "aruncarnatictoolrea",
+        "commits": 3
+      },
+      {
+        "name": "bis_rag",
+        "commits": 32
+      },
+      {
+        "name": "del",
+        "commits": 9
+      },
+      {
         "name": "exam printer repo pull",
         "commits": 9
+      },
+      {
+        "name": "kagglepipe",
+        "commits": 16
+      },
+      {
+        "name": "livestreamyt",
+        "commits": 3
+      },
+      {
+        "name": "musicgen",
+        "commits": 17
+      },
+      {
+        "name": "redrob",
+        "commits": 20
+      },
+      {
+        "name": "returnenv",
+        "commits": 33
+      },
+      {
+        "name": "site-publish",
+        "commits": 3
       },
       {
         "name": "tokenbender",
@@ -5104,15 +5097,15 @@
       {
         "name": "guildmas",
         "has_git": false,
-        "files": 14,
+        "files": 15,
         "size": 0,
         "mtime": "2026-12-03",
-        "has_readme": false,
+        "has_readme": true,
         "kinds": {
+          "md": 3,
           "png": 3,
           "sh": 3,
           "html": 2,
-          "md": 2,
           "py": 2
         }
       },

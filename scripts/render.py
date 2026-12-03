@@ -259,7 +259,7 @@ def markdown(g: dict, repos: list[dict], night: int, today: date) -> str:
         for gift in gifts:
             A(f"- {gift}")
         A("")
-    A(f"*On the twelfth day of December, your workshop gave to you: {num(g['total_commits'])} commits, "
+    A(f"*On the thirteenth morning, the workshop was quiet again: {num(g['total_commits'])} commits, "
       f"{g['total_projects']} projects, {g.get('total_folders', 0)} folders, and one night that was "
       f"not entirely asleep.*")
     A("")
@@ -280,7 +280,9 @@ def markdown(g: dict, repos: list[dict], night: int, today: date) -> str:
         if n["todos"]:
             bits.append(f"{n['todos']} TODOs")
         if n["dirty_files"]:
-            bits.append(f"{n['dirty_files']} uncommitted files")
+            bits.append(f"{n['dirty_files']} changed files uncommitted")
+        if n.get("untracked"):
+            bits.append(f"{n['untracked']} untracked")
         if n["quiet_days"] > 60:
             bits.append(f"quiet {n['quiet_days']} days")
         A(f"- `{n['name']}` - {', '.join(bits)}")
@@ -413,9 +415,10 @@ def html_card(g: dict, repos: list[dict], night: int, today: date) -> str:
         verse_html.append(
             f'<div class="day"><span>on the {ordn(i).lower()}</span><em>{g2}</em></div>')
     verse_html.append(
-        f'<div class="day"><span>on the twelfth</span><em><b>{num(g["total_commits"])}</b> commits, '
-        f'<b>{g["total_projects"]}</b> projects, <b>{g.get("total_folders", 0)}</b> folders, '
-        f'and one night that was not entirely asleep.</em></div>')
+        f'<div class="day"><span>on the thirteenth</span><em>The workshop was quiet again: '
+        f'<b>{num(g["total_commits"])}</b> commits, <b>{g["total_projects"]}</b> projects, '
+        f'<b>{g.get("total_folders", 0)}</b> folders, and one night that was not entirely asleep.'
+        f'</em></div>')
 
     hl = ""
     for title, text in headlines(g, repos):
@@ -434,7 +437,9 @@ def html_card(g: dict, repos: list[dict], night: int, today: date) -> str:
         if n["todos"]:
             bits.append(f"{n['todos']} TODOs")
         if n["dirty_files"]:
-            bits.append(f"{n['dirty_files']} uncommitted files")
+            bits.append(f"{n['dirty_files']} changed files uncommitted")
+        if n.get("untracked"):
+            bits.append(f"{n['untracked']} untracked")
         if n["quiet_days"] > 60:
             bits.append(f"quiet {n['quiet_days']} days")
         naughty_rows.append(f"<li><b>{esc(n['name'])}</b> - {', '.join(bits)}</li>")
@@ -447,6 +452,8 @@ def html_card(g: dict, repos: list[dict], night: int, today: date) -> str:
         for x in ghosts(g))
 
     root = g.get("root", "")
+    parts = [p for p in root.split("/") if p]
+    workshop = "/".join(parts[-2:]) if len(parts) >= 2 else root
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -456,9 +463,9 @@ def html_card(g: dict, repos: list[dict], night: int, today: date) -> str:
 <header>
   <div class="kicker">Night {night} &middot; {today.strftime('%B %d, %Y')}</div>
   <h1>'Twas the Night</h1>
-  <p class="sub">Twelve Days of Your Code - a nightly sweep of <b>{g.get('total_folders', 0)}</b> folders in
-  <b>{esc(root)}</b>: <b>{num(g['total_commits'])}</b> commits across <b>{g['total_projects']}</b> projects,
-  alive on <b>{g['active_days']}</b> separate days.</p>
+  <p class="sub">Twelve Days of Your Code - a nightly sweep of <b>{g.get('total_folders', 0)}</b> folders
+  in <b>{esc(workshop)}</b>: <b>{num(g['total_commits'])}</b> commits across <b>{g['total_projects']}</b>
+  projects, alive on <b>{g['active_days']}</b> separate days.</p>
 </header>
 <hr class="rule">
 <h2>Tonight's headlines</h2>

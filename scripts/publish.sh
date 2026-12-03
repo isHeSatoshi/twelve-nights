@@ -9,6 +9,7 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$HERE"
 
 REPO="${TWELVE_NIGHTS_REPO:-isHeSatoshi/twelve-nights}"
+BRANCH="${TWELVE_NIGHTS_BRANCH:-main}"
 STAMP="$(date +%F)"
 TITLE="Night ${STAMP} - 'Twas the Night"
 
@@ -35,8 +36,13 @@ if [[ -f out/card.png ]]; then
   mkdir -p out/issues
   cp -f out/card.png "out/issues/${STAMP}.png"
   git add -f "out/issues/${STAMP}.png" >/dev/null 2>&1 || true
-  git commit -q -m "Gift wrap: ${STAMP}" >/dev/null 2>&1 || true
-  git push -q origin HEAD >/dev/null 2>&1 || true
+  if git diff --cached --quiet; then
+    :
+  else
+    git commit -q -m "Gift wrap: ${STAMP}" >/dev/null 2>&1 || true
+  fi
+  git push -q origin "HEAD:refs/heads/${BRANCH}" >/dev/null 2>&1 \
+    || echo "push failed for the wrapped card" >&2
 fi
 
 echo "wrapped."

@@ -64,7 +64,7 @@ On the twelfth day of December, your history gave to you:
 - 33 commits from **returnenv**
 - first touched **2026-04-04**
 
-*On the twelfth day of December, your workshop gave to you: 1,755 commits, 40 projects, 100 folders, and one night that was not entirely asleep.*
+*On the thirteenth morning, the workshop was quiet again: 1,755 commits, 40 projects, 100 folders, and one night that was not entirely asleep.*
 
 ## The dynasties
 
@@ -76,15 +76,18 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `trueforge` - 20 TODOs, 2789 uncommitted files, quiet 67 days
-- `graphrag` - 20 TODOs, 433 uncommitted files, quiet 217 days
-- `Risk Corridor` - 411 TODOs, 24 uncommitted files, quiet 223 days
-- `t3code` - 351 TODOs, quiet 76 days
-- `ppv` - 2 TODOs, 318 uncommitted files, quiet 85 days
+- `jevception` - 103 changed files uncommitted, 3 untracked
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 91 days
+- `cozmo_assignment` - 25 TODOs, 22 changed files uncommitted, 3 untracked
+- `halo-upstream` - 3 TODOs, 31 changed files uncommitted
+- `continuos env` - 27 changed files uncommitted, 15 untracked
 
 **Nice** (clean, versioned, and proud of it):
-- `exam printer repo pull` - 9 commits, nothing pending
-- `tokenbender` - 5 commits, nothing pending
+- `1secimage` - 6 commits, nothing pending
+- `Inference-Reliability-Engineer` - 21 commits, nothing pending
+- `RevLogiXenv` - 29 commits, nothing pending
+- `RoadCaster` - 6 commits, nothing pending
+- `_ref_my_env` - 13 commits, nothing pending
 
 ## The ghosts of the workshop
 
