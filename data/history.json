@@ -1,0 +1,5916 @@
+{
+  "generated_at": "2026-12-03T17:57:22",
+  "root": "/run/media/adi/winadi/Project",
+  "repos": [
+    {
+      "name": "1secimage",
+      "path": "/run/media/adi/winadi/Project/1secimage",
+      "remote": "https://github.com/isHeSatoshi/localbanana.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "localbanana",
+      "is_mine": true,
+      "commits": 6,
+      "first": "2026-09-28",
+      "last": "2026-10-04",
+      "active_days": 4,
+      "busiest_day": "2026-10-04",
+      "commits_by_date": {
+        "2026-10-04": 2,
+        "2026-09-30": 1,
+        "2026-09-29": 2,
+        "2026-09-28": 1
+      },
+      "commits_by_month": {
+        "2026-10": 2,
+        "2026-09": 4
+      },
+      "commits_by_hour": {
+        "0": 3,
+        "8": 1,
+        "18": 1,
+        "23": 1
+      },
+      "commits_by_weekday": {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "6": 2
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 3
+        },
+        {
+          "name": "isHeSatoshi",
+          "commits": 2
+        },
+        {
+          "name": "Am I Satoshi",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 6,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 169,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-10-04"
+        }
+      ],
+      "tracked_files": 31,
+      "extensions": {
+        "png": 11,
+        "py": 6,
+        "md": 4,
+        "json": 4,
+        "yaml": 1,
+        "txt": 1,
+        "ps1": 1
+      },
+      "last_subject": "localbanana: Qwen-Image-2.1 in under two seconds on a 16GB consumer GPU",
+      "last_sha": "b463ddc",
+      "longest_subject": "README: pin the adapter, credit upstream, state what is actually built here"
+    },
+    {
+      "name": "Inference-Reliability-Engineer",
+      "path": "/run/media/adi/winadi/Project/Inference-Reliability-Engineer",
+      "remote": "https://github.com/harshaankad/Inference-Reliability-Engineer.git",
+      "owner": "harshaankad",
+      "remote_repo": "Inference-Reliability-Engineer",
+      "is_mine": false,
+      "commits": 21,
+      "first": "2026-09-26",
+      "last": "2026-09-29",
+      "active_days": 3,
+      "busiest_day": "2026-09-26",
+      "commits_by_date": {
+        "2026-09-29": 1,
+        "2026-09-28": 2,
+        "2026-09-26": 18
+      },
+      "commits_by_month": {
+        "2026-09": 21
+      },
+      "commits_by_hour": {
+        "11": 1,
+        "13": 2,
+        "14": 3,
+        "15": 2,
+        "16": 7,
+        "17": 2,
+        "18": 2,
+        "20": 2
+      },
+      "commits_by_weekday": {
+        "0": 2,
+        "1": 1,
+        "5": 18
+      },
+      "authors": [
+        {
+          "name": "Harsha N Ankad",
+          "commits": 18
+        },
+        {
+          "name": "AdityaProCoder",
+          "commits": 3
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 21,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 64,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-09-29"
+        }
+      ],
+      "tracked_files": 89,
+      "extensions": {
+        "py": 32,
+        "sh": 14,
+        "png": 14,
+        "md": 9,
+        "json": 6,
+        "txt": 4,
+        "yaml": 3,
+        "tmpl": 2
+      },
+      "last_subject": "Inference Firefighter: agent that diagnoses and fixes degraded vLLM inference on TrueForge",
+      "last_sha": "ff524ae",
+      "longest_subject": "Screenshots of a real incident end to end (baseline, chaos, agent experiments, approval, recovery) + README walkthrough; capture tools"
+    },
+    {
+      "name": "RevLogiXenv",
+      "path": "/run/media/adi/winadi/Project/RevLogiXenv",
+      "remote": "https://github.com/AdityaProCoder/RevLogiXenv.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "RevLogiXenv",
+      "is_mine": true,
+      "commits": 29,
+      "first": "2026-04-08",
+      "last": "2026-04-13",
+      "active_days": 5,
+      "busiest_day": "2026-04-08",
+      "commits_by_date": {
+        "2026-04-13": 3,
+        "2026-04-12": 6,
+        "2026-04-10": 4,
+        "2026-04-09": 2,
+        "2026-04-08": 14
+      },
+      "commits_by_month": {
+        "2026-04": 29
+      },
+      "commits_by_hour": {
+        "9": 2,
+        "10": 2,
+        "11": 2,
+        "12": 1,
+        "13": 1,
+        "15": 2,
+        "16": 4,
+        "19": 5,
+        "20": 3,
+        "22": 3,
+        "23": 4
+      },
+      "commits_by_weekday": {
+        "0": 3,
+        "2": 14,
+        "3": 2,
+        "4": 4,
+        "6": 6
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 29
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 27,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-04-13"
+        },
+        {
+          "name": "fix/scoring-mismatch",
+          "last": "2026-04-12"
+        },
+        {
+          "name": "codex/core-safety-docs",
+          "last": "2026-04-10"
+        }
+      ],
+      "tracked_files": 35,
+      "extensions": {
+        "py": 24,
+        "md": 3,
+        "example": 1,
+        "yaml": 1,
+        "toml": 1,
+        "lock": 1
+      },
+      "last_subject": "Initial commit rough",
+      "last_sha": "af8c4cf",
+      "longest_subject": "fix: add score= to [END] line + score_formula in openenv.yaml (matches reference repo)"
+    },
+    {
+      "name": "Risk Corridor",
+      "path": "/run/media/adi/winadi/Project/Risk Corridor",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 81,
+      "first": "2026-04-24",
+      "last": "2026-04-24",
+      "active_days": 1,
+      "busiest_day": "2026-04-24",
+      "commits_by_date": {
+        "2026-04-24": 81
+      },
+      "commits_by_month": {
+        "2026-04": 81
+      },
+      "commits_by_hour": {
+        "10": 4,
+        "11": 9,
+        "12": 9,
+        "13": 9,
+        "14": 8,
+        "15": 4,
+        "16": 9,
+        "17": 4,
+        "18": 10,
+        "19": 5,
+        "21": 8,
+        "22": 2
+      },
+      "commits_by_weekday": {
+        "4": 81
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 81
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 411,
+      "todo_samples": [
+        "HEAD: 1398:        # TODO: Add game over overlay UI",
+        "HEAD: 2653:  // TODO lengthSquared?",
+        "HEAD: 8779:    // TODO (abelnation): RectAreaLight BRDF data needs to be moved from example to main src",
+        "HEAD: 4:  \"sourcesContent\": [\"/**\\n * @license\\n * Copyright 2010-2024 Three.js Authors\\n * SPDX-License-Identifier:",
+        "HEAD: 314:        // TODO(bcoe): for the first pass at removing object prototype  we didn't",
+        "HEAD: 898:                // TODO(bcoe): in the next major version of yargs, switch to"
+      ],
+      "dirty_files": 24,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-04-24"
+        }
+      ],
+      "tracked_files": 1495,
+      "extensions": {
+        "js": 1150,
+        "json": 98,
+        "ts": 51,
+        "md": 49,
+        "py": 44,
+        "pyc": 27,
+        "cjs": 12,
+        "css": 6
+      },
+      "last_subject": "Add .factory infrastructure, validation contract, skills, and services",
+      "last_sha": "64375e3",
+      "longest_subject": "feat: implement route selection UI with 3 routes, risk levels, and enhanced insurance toggle (VAL-UI-001, VAL-UI-005, VAL-UI-006, VAL-FLOW-001)"
+    },
+    {
+      "name": "RoadCaster",
+      "path": "/run/media/adi/winadi/Project/RoadCaster",
+      "remote": "https://github.com/PoseidonProMax/RoadCaster.git",
+      "owner": "PoseidonProMax",
+      "remote_repo": "RoadCaster",
+      "is_mine": false,
+      "commits": 6,
+      "first": "2026-06-14",
+      "last": "2026-06-14",
+      "active_days": 1,
+      "busiest_day": "2026-06-14",
+      "commits_by_date": {
+        "2026-06-14": 6
+      },
+      "commits_by_month": {
+        "2026-06": 6
+      },
+      "commits_by_hour": {
+        "3": 1,
+        "12": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "22": 1
+      },
+      "commits_by_weekday": {
+        "6": 6
+      },
+      "authors": [
+        {
+          "name": "PoseidonProMax",
+          "commits": 6
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 26,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-06-14"
+        }
+      ],
+      "tracked_files": 29,
+      "extensions": {
+        "py": 8,
+        "pyc": 7,
+        "txt": 5,
+        "md": 1,
+        "toml": 1,
+        "js": 1,
+        "css": 1,
+        "html": 1
+      },
+      "last_subject": "Initial commit",
+      "last_sha": "08ebeca",
+      "longest_subject": "Update app/commentary/narrative and add action narrator"
+    },
+    {
+      "name": "Tokenbar",
+      "path": "/run/media/adi/winadi/Project/Tokenbar",
+      "remote": "https://github.com/isHeSatoshi/tokenbar.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "tokenbar",
+      "is_mine": true,
+      "commits": 1,
+      "first": "2026-11-05",
+      "last": "2026-11-05",
+      "active_days": 1,
+      "busiest_day": "2026-11-05",
+      "commits_by_date": {
+        "2026-11-05": 1
+      },
+      "commits_by_month": {
+        "2026-11": 1
+      },
+      "commits_by_hour": {
+        "11": 1
+      },
+      "commits_by_weekday": {
+        "3": 1
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 1,
+      "recent_90d": 1,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-11-05"
+        }
+      ],
+      "tracked_files": 103,
+      "extensions": {
+        "png": 55,
+        "tsx": 11,
+        "ts": 10,
+        "rs": 10,
+        "json": 4,
+        "xml": 2,
+        "md": 1,
+        "svg": 1
+      },
+      "last_subject": "Add Tokenbar tray app with stable refresh and calendar filters",
+      "last_sha": "0d35add",
+      "longest_subject": "Add Tokenbar tray app with stable refresh and calendar filters"
+    },
+    {
+      "name": "_ref_my_env",
+      "path": "/run/media/adi/winadi/Project/_ref_my_env",
+      "remote": "https://github.com/DaddyCoder70/my_env",
+      "owner": "DaddyCoder70",
+      "remote_repo": "my_env",
+      "is_mine": false,
+      "commits": 13,
+      "first": "2026-04-07",
+      "last": "2026-04-08",
+      "active_days": 2,
+      "busiest_day": "2026-04-08",
+      "commits_by_date": {
+        "2026-04-08": 7,
+        "2026-04-07": 6
+      },
+      "commits_by_month": {
+        "2026-04": 13
+      },
+      "commits_by_hour": {
+        "2": 1,
+        "3": 1,
+        "11": 2,
+        "19": 2,
+        "20": 1,
+        "21": 3,
+        "22": 1,
+        "23": 2
+      },
+      "commits_by_weekday": {
+        "1": 6,
+        "2": 7
+      },
+      "authors": [
+        {
+          "name": "harshprakash06",
+          "commits": 12
+        },
+        {
+          "name": "Harsh",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 20,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-04-08"
+        }
+      ],
+      "tracked_files": 21,
+      "extensions": {
+        "py": 10,
+        "example": 1,
+        "md": 1,
+        "png": 1,
+        "yaml": 1,
+        "toml": 1,
+        "txt": 1,
+        "bash": 1
+      },
+      "last_subject": "feat: initial AiTrade OpenEnv environment - FastAPI server with WebSocket support via openenv-core - AiTradeEnvironment with 4 tasks: trend_following, bear_defense, range_trading, macro_risk_filter - Pydantic models: AiTradeAction, AiTradeObservation, AiTradeState - LLM inference agent (inference.py) with OpenAI-compatible API support - Docker + openenv validator passing (all 3/3 checks) - .env.example for environment variable reference",
+      "last_sha": "488e818",
+      "longest_subject": "feat: initial AiTrade OpenEnv environment - FastAPI server with WebSocket support via openenv-core - AiTradeEnvironment with 4 tasks: trend_following, bear_defense, range_trading, macro_risk_filter - Pydantic models: AiTradeAction, AiTradeObservation, AiTradeState - LLM inference agent (inference.py) with OpenAI-compatible API support - Docker + openenv validator passing (all 3/3 checks) - .env.example for environment variable reference"
+    },
+    {
+      "name": "aruncarnatictoolrea",
+      "path": "/run/media/adi/winadi/Project/aruncarnatictoolrea",
+      "remote": "https://github.com/isHeSatoshi/swaralipi.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "swaralipi",
+      "is_mine": true,
+      "commits": 3,
+      "first": "2026-12-03",
+      "last": "2026-12-03",
+      "active_days": 1,
+      "busiest_day": "2026-12-03",
+      "commits_by_date": {
+        "2026-12-03": 3
+      },
+      "commits_by_month": {
+        "2026-12": 3
+      },
+      "commits_by_hour": {
+        "11": 3
+      },
+      "commits_by_weekday": {
+        "3": 3
+      },
+      "authors": [
+        {
+          "name": "ishesatoshi",
+          "commits": 3
+        }
+      ],
+      "recent_7d": 3,
+      "recent_30d": 3,
+      "recent_90d": 3,
+      "todos": 15,
+      "todo_samples": [
+        "HEAD: 1079:\t// TODO: At this point param1 and param2 will be \"\" since we have",
+        "HEAD: 4208:\t    // TODO: clone?",
+        "HEAD: 5458: * TODO: it should always return a non-null object, with error message",
+        "HEAD: 5498:     * TODO: not efficient - can do better",
+        "HEAD: 538:\telse if( c == 'M' /*&& !wordStart*/ ) {\t// TODO: this allows Mta at beginning to render (useful in swara ",
+        "HEAD: 383:\t    // TODO: this probably should be done only if T is preceded by vowel."
+      ],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-12-03"
+        }
+      ],
+      "tracked_files": 40,
+      "extensions": {
+        "js": 17,
+        "png": 9,
+        "ttf": 2,
+        "mp4": 2,
+        "html": 2,
+        "md": 1,
+        "svg": 1,
+        "sh": 1
+      },
+      "last_subject": "Initial release of Swaralipi (offline Carnatic notation editor)",
+      "last_sha": "2e72ba5",
+      "longest_subject": "Initial release of Swaralipi (offline Carnatic notation editor)"
+    },
+    {
+      "name": "attorneygpt",
+      "path": "/run/media/adi/winadi/Project/attorneygpt",
+      "remote": "https://huggingface.co/spaces/LAWGPT/attorneygpt",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 14,
+      "first": "2024-03-03",
+      "last": "2024-05-07",
+      "active_days": 2,
+      "busiest_day": "2024-03-03",
+      "commits_by_date": {
+        "2024-05-07": 6,
+        "2024-03-03": 8
+      },
+      "commits_by_month": {
+        "2024-05": 6,
+        "2024-03": 8
+      },
+      "commits_by_hour": {
+        "13": 6,
+        "15": 4,
+        "16": 4
+      },
+      "commits_by_weekday": {
+        "1": 6,
+        "6": 8
+      },
+      "authors": [
+        {
+          "name": "lawgpt",
+          "commits": 14
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 12,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2024-05-07"
+        }
+      ],
+      "tracked_files": 12,
+      "extensions": {
+        "py": 2,
+        "svg": 2,
+        "toml": 1,
+        "md": 1,
+        "pdf": 1,
+        "faiss": 1,
+        "pkl": 1,
+        "png": 1
+      },
+      "last_subject": "initial commit",
+      "last_sha": "c0b2749",
+      "longest_subject": "Delete .streamlit/secrets.toml"
+    },
+    {
+      "name": "bis_rag",
+      "path": "/run/media/adi/winadi/Project/bis_rag",
+      "remote": "https://github.com/AdityaProCoder/bis_rag.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "bis_rag",
+      "is_mine": true,
+      "commits": 32,
+      "first": "2026-04-28",
+      "last": "2026-05-04",
+      "active_days": 6,
+      "busiest_day": "2026-05-04",
+      "commits_by_date": {
+        "2026-05-04": 9,
+        "2026-05-03": 4,
+        "2026-05-01": 2,
+        "2026-04-30": 5,
+        "2026-04-29": 4,
+        "2026-04-28": 8
+      },
+      "commits_by_month": {
+        "2026-05": 15,
+        "2026-04": 17
+      },
+      "commits_by_hour": {
+        "2": 2,
+        "8": 1,
+        "10": 2,
+        "11": 1,
+        "12": 6,
+        "13": 4,
+        "15": 1,
+        "16": 3,
+        "17": 2,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 6,
+        "22": 1
+      },
+      "commits_by_weekday": {
+        "0": 9,
+        "1": 8,
+        "2": 4,
+        "3": 5,
+        "4": 2,
+        "6": 4
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 32
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 83,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-05-04"
+        }
+      ],
+      "tracked_files": 36,
+      "extensions": {
+        "py": 13,
+        "json": 10,
+        "md": 2,
+        "txt": 2,
+        "pptx": 1,
+        "pkl": 1,
+        "bin": 1,
+        "css": 1
+      },
+      "last_subject": "BIS Standards RAG pipeline - complete hackathon-ready system",
+      "last_sha": "69f1584",
+      "longest_subject": "Inference v2 (deterministic): public_test MRR=0.920, Hit@3=90%, latency=1.6s. Deterministic ranking with family disambiguation, no LLM reranking needed."
+    },
+    {
+      "name": "build-with-me-buddy",
+      "path": "/run/media/adi/winadi/Project/build-with-me-buddy",
+      "remote": "https://github.com/AdityaProCoder/build-with-me-buddy.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "build-with-me-buddy",
+      "is_mine": true,
+      "commits": 7,
+      "first": "2025-10-17",
+      "last": "2025-10-18",
+      "active_days": 2,
+      "busiest_day": "2025-10-17",
+      "commits_by_date": {
+        "2025-10-18": 2,
+        "2025-10-17": 5
+      },
+      "commits_by_month": {
+        "2025-10": 7
+      },
+      "commits_by_hour": {
+        "0": 5,
+        "12": 2
+      },
+      "commits_by_weekday": {
+        "4": 5,
+        "5": 2
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 7
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 30,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2025-10-18"
+        }
+      ],
+      "tracked_files": 27,
+      "extensions": {
+        "py": 9,
+        "xml": 4,
+        "yaml": 2,
+        "iml": 1,
+        "md": 1,
+        "json": 1,
+        "toml": 1,
+        "txt": 1
+      },
+      "last_subject": "Phase 1 working. Agent 2 onwards Launching",
+      "last_sha": "808cebf",
+      "longest_subject": "Phase 2 working, new proper output. Notion created but empty"
+    },
+    {
+      "name": "cat",
+      "path": "/run/media/adi/winadi/Project/cat",
+      "remote": "https://github.com/isHeSatoshi/Getting-Over-It-ML.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "Getting-Over-It-ML",
+      "is_mine": true,
+      "commits": 124,
+      "first": "2026-08-04",
+      "last": "2026-10-08",
+      "active_days": 7,
+      "busiest_day": "2026-10-04",
+      "commits_by_date": {
+        "2026-10-08": 3,
+        "2026-10-07": 1,
+        "2026-10-06": 10,
+        "2026-10-05": 43,
+        "2026-10-04": 65,
+        "2026-08-10": 1,
+        "2026-08-04": 1
+      },
+      "commits_by_month": {
+        "2026-10": 122,
+        "2026-08": 2
+      },
+      "commits_by_hour": {
+        "0": 5,
+        "1": 6,
+        "2": 8,
+        "3": 7,
+        "4": 6,
+        "5": 5,
+        "6": 8,
+        "7": 9,
+        "8": 5,
+        "9": 6,
+        "10": 7,
+        "11": 5,
+        "12": 4,
+        "13": 4,
+        "14": 6,
+        "15": 4,
+        "16": 5,
+        "17": 3,
+        "18": 4,
+        "19": 3,
+        "20": 3,
+        "21": 3,
+        "22": 4,
+        "23": 4
+      },
+      "commits_by_weekday": {
+        "0": 44,
+        "1": 11,
+        "2": 1,
+        "3": 3,
+        "6": 65
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 124
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 122,
+      "todos": 1,
+      "todo_samples": [
+        "HEAD: 25:!function(e){function t(t){for(var n,i,s=t[0],o=t[1],a=0,l=[];a<s.length;a++)i=s[a],Object.prototype.hasOwn"
+      ],
+      "dirty_files": 6,
+      "branches": [
+        {
+          "name": "autoresearch/getting-over-it-20261004",
+          "last": "2026-10-08"
+        },
+        {
+          "name": "master",
+          "last": "2026-08-10"
+        }
+      ],
+      "tracked_files": 588,
+      "extensions": {
+        "png": 183,
+        "py": 183,
+        "svg": 71,
+        "wav": 43,
+        "mp3": 32,
+        "md": 27,
+        "js": 22,
+        "html": 8
+      },
+      "last_subject": "Add Getting Over It Headless Physics Server Bridge and Gymnasium RL Environment",
+      "last_sha": "65988b6",
+      "longest_subject": "docs: overhaul README with architecture, PMDP reward contract, and visualization workflows"
+    },
+    {
+      "name": "chatterbox",
+      "path": "/run/media/adi/winadi/Project/chatterbox",
+      "remote": "https://github.com/resemble-ai/chatterbox.git",
+      "owner": "resemble-ai",
+      "remote_repo": "chatterbox",
+      "is_mine": false,
+      "commits": 4,
+      "first": "2025-05-28",
+      "last": "2025-05-29",
+      "active_days": 2,
+      "busiest_day": "2025-05-28",
+      "commits_by_date": {
+        "2025-05-29": 1,
+        "2025-05-28": 3
+      },
+      "commits_by_month": {
+        "2025-05": 4
+      },
+      "commits_by_hour": {
+        "13": 1,
+        "15": 1,
+        "19": 2
+      },
+      "commits_by_weekday": {
+        "2": 3,
+        "3": 1
+      },
+      "authors": [
+        {
+          "name": "Sebastian Roa Meneses",
+          "commits": 2
+        },
+        {
+          "name": "manmay nakhashi",
+          "commits": 1
+        },
+        {
+          "name": "JeremyCCHsu",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 18,
+      "todo_samples": [
+        "HEAD: 193:        # FIXME: this was missing - just putting it in as false",
+        "HEAD: 41:# TODO: global resampler cache",
+        "HEAD: 51:    TODO: make these modules configurable?",
+        "HEAD: 56:        self.mel_extractor = mel_spectrogram # TODO: make it a torch module?",
+        "HEAD: 223:    TODO: make these modules configurable?",
+        "HEAD: 257:        # TODO jrm: ignoring the speed control (mel interpolation) and the HiFTGAN caching mechanisms for "
+      ],
+      "dirty_files": 56,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2025-05-29"
+        }
+      ],
+      "tracked_files": 55,
+      "extensions": {
+        "py": 51,
+        "md": 1,
+        "toml": 1
+      },
+      "last_subject": "init",
+      "last_sha": "f42d31a",
+      "longest_subject": "Merge pull request #40 from serome111/master"
+    },
+    {
+      "name": "continuos env",
+      "path": "/run/media/adi/winadi/Project/continuos env",
+      "remote": "https://github.com/isHeSatoshi/RL-Environment-for-Continual-Learning-at-Scale.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "RL-Environment-for-Continual-Learning-at-Scale",
+      "is_mine": true,
+      "commits": 152,
+      "first": "2026-08-04",
+      "last": "2026-11-15",
+      "active_days": 14,
+      "busiest_day": "2026-08-28",
+      "commits_by_date": {
+        "2026-11-15": 8,
+        "2026-11-14": 27,
+        "2026-11-13": 9,
+        "2026-09-09": 3,
+        "2026-08-31": 5,
+        "2026-08-30": 5,
+        "2026-08-29": 1,
+        "2026-08-28": 33,
+        "2026-08-27": 31,
+        "2026-08-26": 25,
+        "2026-08-10": 2,
+        "2026-08-07": 1,
+        "2026-08-06": 1,
+        "2026-08-04": 1
+      },
+      "commits_by_month": {
+        "2026-11": 44,
+        "2026-09": 3,
+        "2026-08": 105
+      },
+      "commits_by_hour": {
+        "0": 10,
+        "1": 6,
+        "2": 2,
+        "3": 1,
+        "4": 5,
+        "5": 9,
+        "6": 4,
+        "7": 3,
+        "8": 3,
+        "9": 5,
+        "10": 7,
+        "11": 12,
+        "12": 9,
+        "13": 9,
+        "14": 9,
+        "15": 5,
+        "16": 1,
+        "17": 14,
+        "18": 4,
+        "19": 6,
+        "20": 4,
+        "21": 14,
+        "22": 7,
+        "23": 3
+      },
+      "commits_by_weekday": {
+        "0": 7,
+        "1": 1,
+        "2": 28,
+        "3": 32,
+        "4": 43,
+        "5": 28,
+        "6": 13
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 108
+        },
+        {
+          "name": "ishesatoshi",
+          "commits": 44
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 44,
+      "recent_90d": 47,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 43,
+      "branches": [
+        {
+          "name": "deployloop",
+          "last": "2026-11-15"
+        },
+        {
+          "name": "final",
+          "last": "2026-11-15"
+        },
+        {
+          "name": "master",
+          "last": "2026-09-09"
+        }
+      ],
+      "tracked_files": 414,
+      "extensions": {
+        "py": 226,
+        "json": 43,
+        "md": 40,
+        "sh": 21,
+        "csv": 15,
+        "yaml": 14,
+        "png": 10,
+        "tex": 10
+      },
+      "last_subject": "Initial commit: Grounded Continual Learning (GCL) framework and Qwen3.5-2B benchmark results",
+      "last_sha": "fa75857",
+      "longest_subject": "SCCL v7 (Branch E) assets: 4 E1 learner classes, configs/sccl_v7.json (8-row ladder: v6 prefix + strict/majority/ens_strict/ens_strict_anchor), smoke config, fail-closed launcher with E1 engagement audit, pre-registered v7_check.py (C1-C5 + H1/H1b/H2/H3/BREAKTHROUGH + degeneracy guard), watcher"
+    },
+    {
+      "name": "cozmo_assignment",
+      "path": "/run/media/adi/winadi/Project/cozmo_assignment",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 8,
+      "first": "2026-10-28",
+      "last": "2026-10-28",
+      "active_days": 1,
+      "busiest_day": "2026-10-28",
+      "commits_by_date": {
+        "2026-10-28": 8
+      },
+      "commits_by_month": {
+        "2026-10": 8
+      },
+      "commits_by_hour": {
+        "14": 1,
+        "16": 1,
+        "17": 1,
+        "18": 4,
+        "23": 1
+      },
+      "commits_by_weekday": {
+        "2": 8
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 8
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 8,
+      "todos": 25,
+      "todo_samples": [
+        "HEAD: 58:{\"key\": \"3850df97cdac42a7104bc86c45822fda792b6962956472a2aa02ab7a081ce73d\", \"model\": \"MiniMax-M3.1-Flash\", ",
+        "HEAD: 108:{\"key\": \"e4dbdace82144faf8ed6dafb55bb302491e0b3ec5de647a5272e3f53699c5adf\", \"model\": \"MiniMax-M3.1-Flash\",",
+        "HEAD: 5:{\"key\": \"0923a37c2d70785df5260345e6059c93ad19e8e46e2d06a37c6d9e0d750418a9\", \"model\": \"MiniMax-M3.1-Flash\", \"",
+        "HEAD: 76:{\"key\": \"3850df97cdac42a7104bc86c45822fda792b6962956472a2aa02ab7a081ce73d\", \"model\": \"MiniMax-M3.1-Flash\", ",
+        "HEAD: 80:{\"key\": \"e5e04d49e0ae3e58739041a44e936b07b24bad5f461cd6f99383739b0f1c2cf0\", \"model\": \"MiniMax-M3.1-Flash\", ",
+        "HEAD: 72:{\"key\": \"3850df97cdac42a7104bc86c45822fda792b6962956472a2aa02ab7a081ce73d\", \"model\": \"MiniMax-M3.1-Flash\", "
+      ],
+      "dirty_files": 178,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-10-28"
+        }
+      ],
+      "tracked_files": 453,
+      "extensions": {
+        "py": 175,
+        "jpg": 89,
+        "jsonl": 78,
+        "json": 76,
+        "md": 18,
+        "txt": 5,
+        "csv": 3,
+        "html": 2
+      },
+      "last_subject": "Library Contents Claim Agent: live sweep agent, claim packet pipeline, evals, docs",
+      "last_sha": "92e3381",
+      "longest_subject": "Live voice: mic gated while the agent speaks, ASR noise filtered, base.en STT, row-done by voice, no title read-outs, row banking fix"
+    },
+    {
+      "name": "del",
+      "path": "/run/media/adi/winadi/Project/del",
+      "remote": "https://github.com/AdityaProCoder/karnsheet-engineering-admissions-explorer.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "karnsheet-engineering-admissions-explorer",
+      "is_mine": true,
+      "commits": 9,
+      "first": "2026-05-23",
+      "last": "2026-05-31",
+      "active_days": 2,
+      "busiest_day": "2026-05-23",
+      "commits_by_date": {
+        "2026-05-31": 4,
+        "2026-05-23": 5
+      },
+      "commits_by_month": {
+        "2026-05": 9
+      },
+      "commits_by_hour": {
+        "0": 4,
+        "1": 5
+      },
+      "commits_by_weekday": {
+        "5": 5,
+        "6": 4
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 9
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 9,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-05-31"
+        }
+      ],
+      "tracked_files": 28,
+      "extensions": {
+        "jsx": 7,
+        "json": 5,
+        "svg": 4,
+        "csv": 2,
+        "js": 2,
+        "css": 2,
+        "md": 1,
+        "html": 1
+      },
+      "last_subject": "feat: Initial commit of Karnsheet Admissions Explorer app with Multi-City filter, dynamic Liquid Glass UI, tab state preservation, and visual data grid",
+      "last_sha": "cad714f",
+      "longest_subject": "feat: integrate COMEDK Round 4 cutoff data with side-by-side R3/R4 comparison, predictor forecast options, comparative charts, and double-column CSV export"
+    },
+    {
+      "name": "droid council",
+      "path": "/run/media/adi/winadi/Project/droid council",
+      "remote": "https://github.com/isHeSatoshi/droid-council.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "droid-council",
+      "is_mine": true,
+      "commits": 17,
+      "first": "2026-10-22",
+      "last": "2026-11-05",
+      "active_days": 4,
+      "busiest_day": "2026-11-05",
+      "commits_by_date": {
+        "2026-11-05": 11,
+        "2026-10-25": 3,
+        "2026-10-24": 2,
+        "2026-10-22": 1
+      },
+      "commits_by_month": {
+        "2026-11": 11,
+        "2026-10": 6
+      },
+      "commits_by_hour": {
+        "0": 2,
+        "2": 1,
+        "3": 2,
+        "9": 1,
+        "12": 4,
+        "13": 7
+      },
+      "commits_by_weekday": {
+        "3": 12,
+        "5": 2,
+        "6": 3
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 17
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 11,
+      "recent_90d": 17,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 14,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-11-05"
+        }
+      ],
+      "tracked_files": 128,
+      "extensions": {
+        "wav": 32,
+        "mp3": 24,
+        "json": 22,
+        "md": 13,
+        "html": 13,
+        "py": 5,
+        "ts": 5,
+        "mjs": 5
+      },
+      "last_subject": "droid council: MapReduce over a task tree, plus two films of a real run",
+      "last_sha": "4ace586",
+      "longest_subject": "docs: one results file per measurement, and say which combine produced it"
+    },
+    {
+      "name": "exam printer repo pull",
+      "path": "/run/media/adi/winadi/Project/exam printer repo pull",
+      "remote": "https://github.com/zhj-ldm/exam-printer-grader",
+      "owner": "zhj-ldm",
+      "remote_repo": "exam-printer-grader",
+      "is_mine": false,
+      "commits": 9,
+      "first": "2026-11-07",
+      "last": "2026-11-08",
+      "active_days": 2,
+      "busiest_day": "2026-11-07",
+      "commits_by_date": {
+        "2026-11-08": 1,
+        "2026-11-07": 8
+      },
+      "commits_by_month": {
+        "2026-11": 9
+      },
+      "commits_by_hour": {
+        "9": 2,
+        "10": 4,
+        "11": 2,
+        "19": 1
+      },
+      "commits_by_weekday": {
+        "5": 8,
+        "6": 1
+      },
+      "authors": [
+        {
+          "name": "zhj-ldm",
+          "commits": 9
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 9,
+      "recent_90d": 9,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-11-08"
+        }
+      ],
+      "tracked_files": 28,
+      "extensions": {
+        "js": 15,
+        "md": 2,
+        "traineddata": 2,
+        "html": 2,
+        "jpg": 1,
+        "png": 1,
+        "json": 1,
+        "css": 1
+      },
+      "last_subject": "Initial release: printer-based exam grading system",
+      "last_sha": "510d63b",
+      "longest_subject": "Add drawing-agent grading engine with editable prompts and multi-page support"
+    },
+    {
+      "name": "graphrag",
+      "path": "/run/media/adi/winadi/Project/graphrag",
+      "remote": "https://github.com/tigergraph/graphrag.git",
+      "owner": "tigergraph",
+      "remote_repo": "graphrag",
+      "is_mine": false,
+      "commits": 287,
+      "first": "2025-06-04",
+      "last": "2026-04-30",
+      "active_days": 103,
+      "busiest_day": "2025-11-10",
+      "commits_by_date": {
+        "2026-04-30": 5,
+        "2026-04-21": 7,
+        "2026-04-10": 3,
+        "2026-04-20": 1,
+        "2026-04-16": 1,
+        "2026-04-09": 1,
+        "2026-04-08": 1,
+        "2026-04-07": 6,
+        "2026-04-03": 2,
+        "2026-04-02": 2,
+        "2026-04-01": 1,
+        "2026-03-30": 2,
+        "2026-03-25": 1,
+        "2026-03-23": 1,
+        "2026-03-18": 6,
+        "2026-03-12": 1,
+        "2026-03-10": 2,
+        "2026-03-04": 3,
+        "2026-03-01": 1,
+        "2026-02-27": 1,
+        "2026-02-25": 2,
+        "2026-02-23": 1,
+        "2026-02-19": 1,
+        "2026-02-10": 2,
+        "2026-02-03": 1,
+        "2026-01-07": 1,
+        "2026-01-06": 2,
+        "2025-12-22": 3,
+        "2025-12-17": 1,
+        "2025-12-14": 1,
+        "2025-12-12": 1,
+        "2025-12-11": 1,
+        "2025-12-10": 1,
+        "2025-12-09": 1,
+        "2025-12-08": 1,
+        "2025-11-26": 1,
+        "2025-11-25": 2,
+        "2025-11-21": 4,
+        "2025-11-19": 6,
+        "2025-11-18": 2,
+        "2025-11-17": 1,
+        "2025-11-14": 3,
+        "2025-11-03": 7,
+        "2025-11-13": 2,
+        "2025-11-12": 5,
+        "2025-11-11": 11,
+        "2025-11-10": 20,
+        "2025-11-09": 2,
+        "2025-11-07": 1,
+        "2025-11-06": 3,
+        "2025-11-02": 3,
+        "2025-10-31": 6,
+        "2025-10-28": 2,
+        "2025-10-27": 1,
+        "2025-10-24": 4,
+        "2025-10-23": 3,
+        "2025-10-15": 6,
+        "2025-10-14": 1,
+        "2025-10-13": 2,
+        "2025-10-09": 1,
+        "2025-10-08": 1,
+        "2025-10-07": 3,
+        "2025-10-03": 2,
+        "2025-10-02": 1,
+        "2025-10-01": 1,
+        "2025-09-30": 3,
+        "2025-09-26": 4,
+        "2025-09-25": 7,
+        "2025-09-24": 9,
+        "2025-09-23": 6,
+        "2025-09-22": 5,
+        "2025-09-19": 1,
+        "2025-09-17": 3,
+        "2025-09-16": 2,
+        "2025-09-12": 1,
+        "2025-09-05": 1,
+        "2025-09-02": 1,
+        "2025-08-29": 5,
+        "2025-08-21": 8,
+        "2025-08-20": 5,
+        "2025-08-11": 3,
+        "2025-07-31": 7,
+        "2025-07-30": 1,
+        "2025-07-27": 4,
+        "2025-07-18": 2,
+        "2025-07-17": 4,
+        "2025-07-16": 2,
+        "2025-07-15": 3,
+        "2025-07-10": 2,
+        "2025-07-09": 2,
+        "2025-07-08": 1,
+        "2025-07-04": 1,
+        "2025-07-03": 4,
+        "2025-07-02": 1,
+        "2025-06-27": 2,
+        "2025-06-26": 2,
+        "2025-06-24": 2,
+        "2025-06-23": 1,
+        "2025-06-20": 1,
+        "2025-06-12": 1,
+        "2025-06-11": 1,
+        "2025-06-06": 1,
+        "2025-06-04": 3
+      },
+      "commits_by_month": {
+        "2026-04": 30,
+        "2026-03": 17,
+        "2026-02": 8,
+        "2026-01": 3,
+        "2025-12": 10,
+        "2025-11": 73,
+        "2025-10": 34,
+        "2025-09": 43,
+        "2025-08": 21,
+        "2025-07": 34,
+        "2025-06": 14
+      },
+      "commits_by_hour": {
+        "0": 4,
+        "1": 7,
+        "2": 4,
+        "3": 2,
+        "4": 1,
+        "7": 1,
+        "8": 3,
+        "9": 13,
+        "10": 8,
+        "11": 17,
+        "12": 35,
+        "13": 23,
+        "14": 16,
+        "15": 27,
+        "16": 20,
+        "17": 23,
+        "18": 21,
+        "19": 13,
+        "20": 16,
+        "21": 17,
+        "22": 11,
+        "23": 5
+      },
+      "commits_by_weekday": {
+        "0": 49,
+        "1": 60,
+        "2": 64,
+        "3": 57,
+        "4": 46,
+        "6": 11
+      },
+      "authors": [
+        {
+          "name": "Chengbiao Jin",
+          "commits": 225
+        },
+        {
+          "name": "Prins Kumar",
+          "commits": 49
+        },
+        {
+          "name": "trumanWangtg",
+          "commits": 11
+        },
+        {
+          "name": "Bharath",
+          "commits": 1
+        },
+        {
+          "name": "prinskumar-tigergraph",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 20,
+      "todo_samples": [
+        "HEAD: 5:\t// TODO: read LLM config to use the same one as graphrag",
+        "HEAD: 49:\t\t// middleware.Auth, // TODO: need auth server. --> go-chi/oauth can make server",
+        "HEAD: 61:\t// TODO: report broken history (multiple nils) & cycle detection",
+        "HEAD: 124:\t\t\t// TODO: use an LLM to get the Name",
+        "HEAD: 143:    # TODO: fix this to contain proper message context",
+        "HEAD: 100:    # TODO: Change to loading job for all chunks in document at once"
+      ],
+      "dirty_files": 433,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-04-30"
+        }
+      ],
+      "tracked_files": 510,
+      "extensions": {
+        "py": 139,
+        "gsql": 54,
+        "tsx": 52,
+        "txt": 43,
+        "json": 33,
+        "png": 17,
+        "svg": 14,
+        "go": 11
+      },
+      "last_subject": "Init GraphRAG",
+      "last_sha": "6b12bcd",
+      "longest_subject": "Fix graph rebuild lock message persistence and enable re-ingestion of files - Added graph_locks.py utility for managing rebuild lock state - Fixed lock conflict message vanishing immediately in Setup.tsx by preventing polling from clearing warning messages - Enabled re-ingestion of already processed files by not clearing ingestJobData after successful ingestion"
+    },
+    {
+      "name": "halo-private",
+      "path": "/run/media/adi/winadi/Project/halo-private",
+      "remote": "https://github.com/isHeSatoshi/halo-private.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "halo-private",
+      "is_mine": true,
+      "commits": 216,
+      "first": "2026-08-18",
+      "last": "2026-12-03",
+      "active_days": 50,
+      "busiest_day": "2026-12-01",
+      "commits_by_date": {
+        "2026-12-03": 7,
+        "2026-12-02": 23,
+        "2026-12-01": 36,
+        "2026-11-30": 23,
+        "2026-11-29": 10,
+        "2026-11-28": 7,
+        "2026-11-27": 2,
+        "2026-11-26": 1,
+        "2026-11-25": 1,
+        "2026-11-24": 4,
+        "2026-11-23": 10,
+        "2026-11-22": 6,
+        "2026-11-21": 2,
+        "2026-11-20": 1,
+        "2026-11-19": 2,
+        "2026-11-18": 7,
+        "2026-11-17": 3,
+        "2026-11-16": 5,
+        "2026-11-11": 2,
+        "2026-11-08": 1,
+        "2026-11-06": 4,
+        "2026-11-04": 1,
+        "2026-11-01": 1,
+        "2026-10-29": 1,
+        "2026-10-11": 1,
+        "2026-10-10": 1,
+        "2026-10-09": 1,
+        "2026-10-06": 1,
+        "2026-10-05": 3,
+        "2026-10-04": 2,
+        "2026-10-03": 1,
+        "2026-10-02": 1,
+        "2026-10-01": 3,
+        "2026-09-28": 2,
+        "2026-09-25": 3,
+        "2026-09-23": 4,
+        "2026-09-22": 1,
+        "2026-09-21": 3,
+        "2026-09-20": 2,
+        "2026-09-18": 3,
+        "2026-09-17": 3,
+        "2026-09-16": 2,
+        "2026-09-13": 2,
+        "2026-09-10": 1,
+        "2026-09-07": 1,
+        "2026-09-06": 3,
+        "2026-09-04": 3,
+        "2026-09-03": 1,
+        "2026-08-26": 2,
+        "2026-08-18": 6
+      },
+      "commits_by_month": {
+        "2026-12": 66,
+        "2026-11": 93,
+        "2026-10": 15,
+        "2026-09": 34,
+        "2026-08": 8
+      },
+      "commits_by_hour": {
+        "0": 2,
+        "1": 11,
+        "2": 7,
+        "3": 6,
+        "4": 1,
+        "5": 2,
+        "6": 4,
+        "7": 2,
+        "8": 2,
+        "9": 6,
+        "10": 6,
+        "11": 5,
+        "12": 5,
+        "13": 5,
+        "14": 11,
+        "15": 23,
+        "16": 18,
+        "17": 15,
+        "18": 21,
+        "19": 8,
+        "20": 11,
+        "21": 16,
+        "22": 13,
+        "23": 16
+      },
+      "commits_by_weekday": {
+        "0": 47,
+        "1": 51,
+        "2": 42,
+        "3": 19,
+        "4": 18,
+        "5": 11,
+        "6": 28
+      },
+      "authors": [
+        {
+          "name": "Sergei Bratchikov",
+          "commits": 60
+        },
+        {
+          "name": "hivaze",
+          "commits": 28
+        },
+        {
+          "name": "ishesatoshi",
+          "commits": 25
+        },
+        {
+          "name": "Kevin Li",
+          "commits": 24
+        },
+        {
+          "name": "Konstantin Korolev",
+          "commits": 23
+        }
+      ],
+      "recent_7d": 109,
+      "recent_30d": 158,
+      "recent_90d": 207,
+      "todos": 3,
+      "todo_samples": [
+        "HEAD: 207:        \"The reply's code leaves parts of the requested functionality unimplemented, as TODO comments, pla",
+        "HEAD: 493:- A leftover: `as an AI`, `[Your Name]`, `TODO`, `TBD`, and a line that is one upper-case name, such as",
+        "HEAD: 63:        # FIXME: if gate weight is updated at runtime (e.g. expert rebalancing), _weight_fp32 must be inval"
+      ],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "research",
+          "last": "2026-12-03"
+        },
+        {
+          "name": "work",
+          "last": "2026-12-02"
+        },
+        {
+          "name": "main",
+          "last": "2026-12-02"
+        }
+      ],
+      "tracked_files": 3409,
+      "extensions": {
+        "py": 2568,
+        "yaml": 213,
+        "md": 207,
+        "json": 117,
+        "png": 59,
+        "html": 58,
+        "jsonl": 42,
+        "jinja": 35
+      },
+      "last_subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit",
+      "last_sha": "aa223b4",
+      "longest_subject": "env-GRPO: notes harness and thinking-off rollouts; SFT rows: per-row reasoning effort, wire-form tool arguments, closed last turns; GLM-5 Next indexer and streaming adapter-merge fixes (#215)"
+    },
+    {
+      "name": "halo-upstream",
+      "path": "/run/media/adi/winadi/Project/halo-upstream",
+      "remote": "https://github.com/whitecircle/halo.git",
+      "owner": "whitecircle",
+      "remote_repo": "halo",
+      "is_mine": false,
+      "commits": 165,
+      "first": "2026-08-18",
+      "last": "2026-12-03",
+      "active_days": 50,
+      "busiest_day": "2026-11-30",
+      "commits_by_date": {
+        "2026-12-02": 6,
+        "2026-12-03": 2,
+        "2026-12-01": 8,
+        "2026-11-30": 22,
+        "2026-11-29": 10,
+        "2026-11-28": 7,
+        "2026-11-27": 2,
+        "2026-11-26": 1,
+        "2026-11-25": 1,
+        "2026-11-24": 4,
+        "2026-11-23": 10,
+        "2026-11-22": 6,
+        "2026-11-21": 2,
+        "2026-11-20": 1,
+        "2026-11-19": 2,
+        "2026-11-18": 7,
+        "2026-11-17": 3,
+        "2026-11-16": 5,
+        "2026-11-11": 2,
+        "2026-11-08": 1,
+        "2026-11-06": 4,
+        "2026-11-04": 1,
+        "2026-11-01": 1,
+        "2026-10-29": 1,
+        "2026-10-11": 1,
+        "2026-10-10": 1,
+        "2026-10-09": 1,
+        "2026-10-06": 1,
+        "2026-10-05": 3,
+        "2026-10-04": 2,
+        "2026-10-03": 1,
+        "2026-10-02": 1,
+        "2026-10-01": 3,
+        "2026-09-28": 2,
+        "2026-09-25": 3,
+        "2026-09-23": 4,
+        "2026-09-22": 1,
+        "2026-09-21": 3,
+        "2026-09-20": 2,
+        "2026-09-18": 3,
+        "2026-09-17": 3,
+        "2026-09-16": 2,
+        "2026-09-13": 2,
+        "2026-09-10": 1,
+        "2026-09-07": 1,
+        "2026-09-06": 3,
+        "2026-09-04": 3,
+        "2026-09-03": 1,
+        "2026-08-26": 2,
+        "2026-08-18": 6
+      },
+      "commits_by_month": {
+        "2026-12": 16,
+        "2026-11": 92,
+        "2026-10": 15,
+        "2026-09": 34,
+        "2026-08": 8
+      },
+      "commits_by_hour": {
+        "0": 2,
+        "1": 6,
+        "2": 1,
+        "3": 7,
+        "5": 3,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 2,
+        "10": 5,
+        "11": 4,
+        "12": 4,
+        "13": 3,
+        "14": 3,
+        "15": 21,
+        "16": 17,
+        "17": 14,
+        "18": 16,
+        "19": 7,
+        "20": 11,
+        "21": 12,
+        "22": 11,
+        "23": 13
+      },
+      "commits_by_weekday": {
+        "0": 46,
+        "1": 23,
+        "2": 25,
+        "3": 14,
+        "4": 18,
+        "5": 11,
+        "6": 28
+      },
+      "authors": [
+        {
+          "name": "Sergei Bratchikov",
+          "commits": 65
+        },
+        {
+          "name": "Kevin Li",
+          "commits": 24
+        },
+        {
+          "name": "Konstantin Korolev",
+          "commits": 23
+        },
+        {
+          "name": "dependabot[bot]",
+          "commits": 7
+        },
+        {
+          "name": "Denis Shilov",
+          "commits": 6
+        }
+      ],
+      "recent_7d": 58,
+      "recent_30d": 107,
+      "recent_90d": 156,
+      "todos": 3,
+      "todo_samples": [
+        "HEAD: 207:        \"The reply's code leaves parts of the requested functionality unimplemented, as TODO comments, pla",
+        "HEAD: 493:- A leftover: `as an AI`, `[Your Name]`, `TODO`, `TBD`, and a line that is one upper-case name, such as",
+        "HEAD: 63:        # FIXME: if gate weight is updated at runtime (e.g. expert rebalancing), _weight_fp32 must be inval"
+      ],
+      "dirty_files": 31,
+      "branches": [
+        {
+          "name": "feature/audio-rows",
+          "last": "2026-12-03"
+        },
+        {
+          "name": "main",
+          "last": "2026-12-03"
+        }
+      ],
+      "tracked_files": 3192,
+      "extensions": {
+        "py": 2517,
+        "md": 204,
+        "yaml": 186,
+        "png": 59,
+        "html": 58,
+        "json": 41,
+        "jinja": 30,
+        "sh": 20
+      },
+      "last_subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit",
+      "last_sha": "aa223b4",
+      "longest_subject": "env-GRPO: notes harness and thinking-off rollouts; SFT rows: per-row reasoning effort, wire-form tool arguments, closed last turns; GLM-5 Next indexer and streaming adapter-merge fixes (#215)"
+    },
+    {
+      "name": "healthynked",
+      "path": "/run/media/adi/winadi/Project/healthynked",
+      "remote": "https://github.com/AdityaProCoder/healthynked.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "healthynked",
+      "is_mine": true,
+      "commits": 2,
+      "first": "2026-06-16",
+      "last": "2026-06-16",
+      "active_days": 1,
+      "busiest_day": "2026-06-16",
+      "commits_by_date": {
+        "2026-06-16": 2
+      },
+      "commits_by_month": {
+        "2026-06": 2
+      },
+      "commits_by_hour": {
+        "10": 2
+      },
+      "commits_by_weekday": {
+        "1": 2
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 2
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 40,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-06-16"
+        }
+      ],
+      "tracked_files": 108,
+      "extensions": {
+        "py": 53,
+        "db": 34,
+        "json": 6,
+        "md": 4,
+        "sql": 4,
+        "txt": 2,
+        "example": 1,
+        "ini": 1
+      },
+      "last_subject": "v2 working. WIthout llm. Dashboared and others appear nice.",
+      "last_sha": "ddd90c4",
+      "longest_subject": "v2 working. WIthout llm. Dashboared and others appear nice."
+    },
+    {
+      "name": "imchack",
+      "path": "/run/media/adi/winadi/Project/imchack",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 1,
+      "first": "2026-04-14",
+      "last": "2026-04-14",
+      "active_days": 1,
+      "busiest_day": "2026-04-14",
+      "commits_by_date": {
+        "2026-04-14": 1
+      },
+      "commits_by_month": {
+        "2026-04": 1
+      },
+      "commits_by_hour": {
+        "17": 1
+      },
+      "commits_by_weekday": {
+        "1": 1
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 282,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-04-14"
+        }
+      ],
+      "tracked_files": 1,
+      "extensions": {
+        "py": 1
+      },
+      "last_subject": "Add market making trader with Kalman filter for volatile assets",
+      "last_sha": "20cc133",
+      "longest_subject": "Add market making trader with Kalman filter for volatile assets"
+    },
+    {
+      "name": "ironclaw",
+      "path": "/run/media/adi/winadi/Project/ironclaw",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 3,
+      "first": "2026-07-16",
+      "last": "2026-07-16",
+      "active_days": 1,
+      "busiest_day": "2026-07-16",
+      "commits_by_date": {
+        "2026-07-16": 3
+      },
+      "commits_by_month": {
+        "2026-07": 3
+      },
+      "commits_by_hour": {
+        "13": 2,
+        "14": 1
+      },
+      "commits_by_weekday": {
+        "3": 3
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 3
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 2,
+      "todo_samples": [
+        "HEAD: 441:            lines.append(f\"// TODO: map {signal} ({pin['controller_pin']}) to an Arduino GPIO number.\")",
+        "HEAD: 457:            \"  // TODO: implement the approved product state machine and hardware drivers.\","
+      ],
+      "dirty_files": 18,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-07-16"
+        }
+      ],
+      "tracked_files": 22,
+      "extensions": {
+        "md": 6,
+        "json": 4,
+        "py": 4,
+        "png": 1,
+        "svg": 1,
+        "ps1": 1,
+        "toml": 1,
+        "lock": 1
+      },
+      "last_subject": "feat: add IronClaw hardware engineering workflow",
+      "last_sha": "ca312da",
+      "longest_subject": "docs: add consumer golden path and judging narrative"
+    },
+    {
+      "name": "jevception",
+      "path": "/run/media/adi/winadi/Project/jevception",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 126,
+      "first": "2026-09-19",
+      "last": "2026-10-09",
+      "active_days": 9,
+      "busiest_day": "2026-10-03",
+      "commits_by_date": {
+        "2026-10-09": 5,
+        "2026-10-08": 16,
+        "2026-10-07": 17,
+        "2026-10-06": 8,
+        "2026-10-05": 17,
+        "2026-10-04": 20,
+        "2026-10-03": 25,
+        "2026-10-02": 3,
+        "2026-09-19": 15
+      },
+      "commits_by_month": {
+        "2026-10": 111,
+        "2026-09": 15
+      },
+      "commits_by_hour": {
+        "0": 9,
+        "1": 4,
+        "2": 4,
+        "3": 5,
+        "4": 4,
+        "5": 6,
+        "6": 5,
+        "7": 5,
+        "8": 7,
+        "9": 5,
+        "10": 4,
+        "11": 5,
+        "12": 9,
+        "13": 8,
+        "14": 8,
+        "15": 5,
+        "16": 5,
+        "17": 4,
+        "18": 5,
+        "19": 2,
+        "20": 3,
+        "21": 4,
+        "22": 5,
+        "23": 5
+      },
+      "commits_by_weekday": {
+        "0": 17,
+        "1": 8,
+        "2": 17,
+        "3": 16,
+        "4": 8,
+        "5": 40,
+        "6": 20
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 126
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 126,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 135,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-10-09"
+        }
+      ],
+      "tracked_files": 902,
+      "extensions": {
+        "py": 605,
+        "yaml": 64,
+        "js": 60,
+        "md": 46,
+        "ts": 33,
+        "json": 27,
+        "jpg": 17,
+        "ps1": 15
+      },
+      "last_subject": "feat: Initial research release of Visual System One (Jevception)",
+      "last_sha": "7e31a5e",
+      "longest_subject": "benchmark: controlled evaluation of next foundation models (SigLIP2-Giant, C-RADIOv4-H, V-JEPA2, A.X-VE, DINOv2, SigLIP)"
+    },
+    {
+      "name": "kagglepipe",
+      "path": "/run/media/adi/winadi/Project/kagglepipe",
+      "remote": "https://github.com/AdityaProCoder/kagglepipe.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "kagglepipe",
+      "is_mine": true,
+      "commits": 16,
+      "first": "2026-06-03",
+      "last": "2026-07-16",
+      "active_days": 3,
+      "busiest_day": "2026-06-04",
+      "commits_by_date": {
+        "2026-07-16": 3,
+        "2026-06-04": 9,
+        "2026-06-03": 4
+      },
+      "commits_by_month": {
+        "2026-07": 3,
+        "2026-06": 13
+      },
+      "commits_by_hour": {
+        "9": 3,
+        "10": 2,
+        "11": 2,
+        "12": 1,
+        "13": 1,
+        "14": 3,
+        "23": 4
+      },
+      "commits_by_weekday": {
+        "2": 4,
+        "3": 12
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 15
+        },
+        {
+          "name": "K Aditya",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 68,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-07-16"
+        }
+      ],
+      "tracked_files": 71,
+      "extensions": {
+        "py": 61,
+        "md": 5,
+        "yml": 1,
+        "toml": 1,
+        "j2": 1
+      },
+      "last_subject": "Initial commit",
+      "last_sha": "6e236d5",
+      "longest_subject": "Implement P1-P8: parallel execution, retry/resume, submission automation, dependency graphs, artifact caching, experiment tracking, feature registry, dataset lineage"
+    },
+    {
+      "name": "livestreamyt",
+      "path": "/run/media/adi/winadi/Project/livestreamyt",
+      "remote": "https://github.com/AdityaProCoder/creatorsync.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "creatorsync",
+      "is_mine": true,
+      "commits": 3,
+      "first": "2026-03-24",
+      "last": "2026-03-24",
+      "active_days": 1,
+      "busiest_day": "2026-03-24",
+      "commits_by_date": {
+        "2026-03-24": 3
+      },
+      "commits_by_month": {
+        "2026-03": 3
+      },
+      "commits_by_hour": {
+        "15": 1,
+        "16": 1,
+        "17": 1
+      },
+      "commits_by_weekday": {
+        "1": 3
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 3
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 268,
+      "todo_samples": [
+        "HEAD: 201:                # FIXME: Consider direct URL?",
+        "HEAD: 279:                # TODO: use DirectUrl.equivalent when",
+        "HEAD: 145:        # TODO: Try to get these passing down from the command?",
+        "HEAD: 60:            # TODO tags? scheme?",
+        "HEAD: 326:    # XXX: This is patched in the tests.",
+        "HEAD: 376:    # XXX: This is patched in the tests."
+      ],
+      "dirty_files": 9,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-03-24"
+        }
+      ],
+      "tracked_files": 1539,
+      "extensions": {
+        "py": 718,
+        "pyc": 718,
+        "js": 27,
+        "exe": 19,
+        "typed": 14,
+        "txt": 7,
+        "json": 4,
+        "png": 3
+      },
+      "last_subject": "UI Working. Sync now autoplay and adaptive mode not working.",
+      "last_sha": "e8dd84b",
+      "longest_subject": "UI Working. Sync now autoplay and adaptive mode not working."
+    },
+    {
+      "name": "manomayee",
+      "path": "/run/media/adi/winadi/Project/manomayee",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 38,
+      "first": "2026-09-01",
+      "last": "2026-09-03",
+      "active_days": 3,
+      "busiest_day": "2026-09-02",
+      "commits_by_date": {
+        "2026-09-03": 11,
+        "2026-09-02": 17,
+        "2026-09-01": 10
+      },
+      "commits_by_month": {
+        "2026-09": 38
+      },
+      "commits_by_hour": {
+        "9": 6,
+        "11": 8,
+        "12": 3,
+        "13": 3,
+        "14": 2,
+        "15": 1,
+        "16": 2,
+        "18": 1,
+        "20": 1,
+        "21": 4,
+        "22": 3,
+        "23": 4
+      },
+      "commits_by_weekday": {
+        "1": 10,
+        "2": 17,
+        "3": 11
+      },
+      "authors": [
+        {
+          "name": "Manomayee Founder",
+          "commits": 38
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 206,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-09-03"
+        }
+      ],
+      "tracked_files": 245,
+      "extensions": {
+        "jpg": 77,
+        "png": 38,
+        "liquid": 38,
+        "svg": 16,
+        "json": 14,
+        "ts": 12,
+        "md": 10,
+        "js": 10
+      },
+      "last_subject": "Manomayee saree store \u2014 present working state",
+      "last_sha": "cdd7693",
+      "longest_subject": "fix: footer reorganized for efficient space use \u2014 brand compact (shorter tagline, no separate motto block, smaller logo), 4 cols with minmax(0,1fr), tighter gaps; story founder photo now uses full hero-brand.jpeg (object-fit:contain, no crop); deploy to new URL (or29xlu76tcqi node_id unavailable)"
+    },
+    {
+      "name": "musicgen",
+      "path": "/run/media/adi/winadi/Project/musicgen",
+      "remote": "https://github.com/isHeSatoshi/ragayourway.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "ragayourway",
+      "is_mine": true,
+      "commits": 17,
+      "first": "2026-11-18",
+      "last": "2026-11-20",
+      "active_days": 3,
+      "busiest_day": "2026-11-19",
+      "commits_by_date": {
+        "2026-11-20": 2,
+        "2026-11-19": 11,
+        "2026-11-18": 4
+      },
+      "commits_by_month": {
+        "2026-11": 17
+      },
+      "commits_by_hour": {
+        "8": 1,
+        "10": 6,
+        "11": 3,
+        "12": 1,
+        "13": 1,
+        "14": 2,
+        "17": 1,
+        "19": 1,
+        "23": 1
+      },
+      "commits_by_weekday": {
+        "2": 4,
+        "3": 11,
+        "4": 2
+      },
+      "authors": [
+        {
+          "name": "ishesatoshi",
+          "commits": 17
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 17,
+      "recent_90d": 17,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 7,
+      "branches": [
+        {
+          "name": "droid/autonomous-carnatic",
+          "last": "2026-12-03"
+        },
+        {
+          "name": "droid/build-carnatic-vocal",
+          "last": "2026-11-20"
+        },
+        {
+          "name": "main",
+          "last": "2026-11-20"
+        }
+      ],
+      "tracked_files": 70,
+      "extensions": {
+        "py": 40,
+        "pdf": 8,
+        "json": 6,
+        "md": 3,
+        "html": 3,
+        "js": 2,
+        "yml": 1,
+        "pt": 1
+      },
+      "last_subject": "Initial commit: RaagaPiano Carnatic piano engine, OCR/PDF extractor, and live Gradio player",
+      "last_sha": "55e9326",
+      "longest_subject": "Initial commit: RaagaPiano Carnatic piano engine, OCR/PDF extractor, and live Gradio player"
+    },
+    {
+      "name": "neathack",
+      "path": "/run/media/adi/winadi/Project/neathack",
+      "remote": "https://github.com/isHeSatoshi/paperci.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "paperci",
+      "is_mine": true,
+      "commits": 67,
+      "first": "2026-10-11",
+      "last": "2026-11-08",
+      "active_days": 6,
+      "busiest_day": "2026-10-12",
+      "commits_by_date": {
+        "2026-11-08": 1,
+        "2026-10-25": 1,
+        "2026-10-16": 2,
+        "2026-10-13": 3,
+        "2026-10-12": 33,
+        "2026-10-11": 27
+      },
+      "commits_by_month": {
+        "2026-11": 1,
+        "2026-10": 66
+      },
+      "commits_by_hour": {
+        "0": 4,
+        "1": 10,
+        "2": 2,
+        "8": 2,
+        "10": 10,
+        "11": 2,
+        "12": 7,
+        "13": 5,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 2,
+        "18": 5,
+        "19": 4,
+        "20": 1,
+        "21": 2,
+        "22": 4,
+        "23": 4
+      },
+      "commits_by_weekday": {
+        "0": 33,
+        "1": 3,
+        "4": 2,
+        "6": 29
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 65
+        },
+        {
+          "name": "ishesatoshi",
+          "commits": 1
+        },
+        {
+          "name": "Am I Satoshi",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 1,
+      "recent_90d": 67,
+      "todos": 2,
+      "todo_samples": [
+        "HEAD: 83:    \"removed section HUMAN_TASKS.md:A.-More-LLM-credits-for-the-always-on-agent-TODO-you-said-you-can-get-m",
+        "HEAD: 1015:    \"removed section HUMAN_TASKS.md:2.-neatlogs-dashboard:-grab-the-before/after-trace-links-TODO-5-min\","
+      ],
+      "dirty_files": 1,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-11-08"
+        },
+        {
+          "name": "entire/3bb7b57-e3b0c4",
+          "last": "2026-10-12"
+        }
+      ],
+      "tracked_files": 188,
+      "extensions": {
+        "py": 51,
+        "html": 35,
+        "svg": 34,
+        "md": 16,
+        "png": 10,
+        "json": 8,
+        "sh": 6,
+        "example": 3
+      },
+      "last_subject": "Scaffold PaperCI: sandbox with egress allowlist proxy, state DB, spend ledger, traced LLM client, front stages and builder agent",
+      "last_sha": "d3d42fc",
+      "longest_subject": "Self-improvement tested before trusted: nightly evolution rounds propose a playbook and a rewritten builder control policy (sandboxed, AST-checked, no sealed values), run both against the incumbent on a fixed dev benchmark, adopt only on a margin with no regression or integrity flag; code changes need human approval; canary rollback on live papers; improver strategies scored by measured gain (meta level, depth 1); referee hash-pinned per round"
+    },
+    {
+      "name": "openenvhack",
+      "path": "/run/media/adi/winadi/Project/openenvhack",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 16,
+      "first": "2026-03-30",
+      "last": "2026-03-31",
+      "active_days": 2,
+      "busiest_day": "2026-03-31",
+      "commits_by_date": {
+        "2026-03-31": 10,
+        "2026-03-30": 6
+      },
+      "commits_by_month": {
+        "2026-03": 16
+      },
+      "commits_by_hour": {
+        "0": 1,
+        "10": 2,
+        "12": 1,
+        "13": 1,
+        "14": 2,
+        "15": 1,
+        "16": 2,
+        "17": 1,
+        "18": 3,
+        "23": 2
+      },
+      "commits_by_weekday": {
+        "0": 6,
+        "1": 10
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 11
+        },
+        {
+          "name": "AdityaK",
+          "commits": 5
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 1,
+      "todo_samples": [
+        "HEAD: 241:Return ONLY JSON: {{\"mapping\": {{\"raw desc\": \"SKU-XXX\", ...}}}}\"\"\""
+      ],
+      "dirty_files": 4,
+      "branches": [
+        {
+          "name": "redesign/fix-empty-outputs",
+          "last": "2026-04-01"
+        },
+        {
+          "name": "master",
+          "last": "2026-03-31"
+        }
+      ],
+      "tracked_files": 50,
+      "extensions": {
+        "py": 38,
+        "html": 3,
+        "3": 1,
+        "md": 1,
+        "yaml": 1,
+        "toml": 1,
+        "txt": 1,
+        "lock": 1
+      },
+      "last_subject": "Initial commit: OpenEnv procurement hackathon submission",
+      "last_sha": "1d738ca",
+      "longest_subject": "Add env var fallback chain for inference.py (API_BASE_URL/OPENAI_BASE_URL, MODEL_NAME/OPENAI_MODEL, HF_TOKEN/OPENAI_API_KEY); initialize client at module level"
+    },
+    {
+      "name": "ppv",
+      "path": "/run/media/adi/winadi/Project/ppv",
+      "remote": "https://github.com/isHeSatoshi/ppv.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "ppv",
+      "is_mine": true,
+      "commits": 147,
+      "first": "2026-07-07",
+      "last": "2026-09-09",
+      "active_days": 21,
+      "busiest_day": "2026-07-13",
+      "commits_by_date": {
+        "2026-09-09": 1,
+        "2026-09-01": 3,
+        "2026-08-07": 4,
+        "2026-08-06": 8,
+        "2026-08-05": 2,
+        "2026-08-03": 8,
+        "2026-08-01": 3,
+        "2026-07-31": 4,
+        "2026-07-28": 1,
+        "2026-07-27": 4,
+        "2026-07-25": 3,
+        "2026-07-23": 1,
+        "2026-07-22": 1,
+        "2026-07-14": 13,
+        "2026-07-13": 23,
+        "2026-07-12": 5,
+        "2026-07-11": 21,
+        "2026-07-10": 16,
+        "2026-07-09": 16,
+        "2026-07-08": 6,
+        "2026-07-07": 4
+      },
+      "commits_by_month": {
+        "2026-09": 4,
+        "2026-08": 25,
+        "2026-07": 118
+      },
+      "commits_by_hour": {
+        "0": 33,
+        "1": 13,
+        "2": 1,
+        "3": 3,
+        "7": 1,
+        "8": 2,
+        "9": 4,
+        "10": 4,
+        "11": 15,
+        "12": 8,
+        "13": 4,
+        "14": 3,
+        "15": 7,
+        "16": 6,
+        "17": 8,
+        "18": 8,
+        "19": 3,
+        "20": 5,
+        "21": 7,
+        "22": 3,
+        "23": 9
+      },
+      "commits_by_weekday": {
+        "0": 35,
+        "1": 21,
+        "2": 10,
+        "3": 25,
+        "4": 24,
+        "5": 27,
+        "6": 5
+      },
+      "authors": [
+        {
+          "name": "PPV Research",
+          "commits": 147
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 1,
+      "todos": 2,
+      "todo_samples": [
+        "HEAD: 61:Each one is an experiment-grade observation, not a TODO.",
+        "HEAD: 222:        of the spec against the PPC compiler is a TODO for a later"
+      ],
+      "dirty_files": 318,
+      "branches": [
+        {
+          "name": "opencv5-cpu-bench",
+          "last": "2026-09-09"
+        },
+        {
+          "name": "phase-5-virat-dashboard",
+          "last": "2026-07-09"
+        },
+        {
+          "name": "phase-3-architecture-gaps",
+          "last": "2026-07-07"
+        }
+      ],
+      "tracked_files": 1462,
+      "extensions": {
+        "py": 727,
+        "json": 206,
+        "npz": 182,
+        "md": 132,
+        "png": 54,
+        "jsonl": 31,
+        "txt": 30,
+        "csv": 28
+      },
+      "last_subject": "Phase 1 + 2: validate the persistent-perception architecture",
+      "last_sha": "3b615d9",
+      "longest_subject": "universal reducer: honest theorem + 8-clip GT-verified study - Theorem 1 corrected to absolute bound t_e in [t*-0.5/fps, t*+idle_s+0.5/fps] with fps=7 counterexample pinned by a new property test (36 in package; full suite 1435 green); GT recall pipeline (paper/scripts/gt_eval.py, class-1 filter, straddle-tail coverage): 60/60 GT crossings covered at 0.3s cadence, 68.3% aggregate at 0.4s, phase-dependence on 0305; experiments scaled to 8 clips (7 VisDrone + VIRAT, GPU runs on 0086/0137/0182/0268, idle-sweep at 0.2/0.3/0.6s, --idle-s CLI flag, sampled_times in report payload); paper rewritten (main/abstract/intro/theory/experiments/discussion/appendix, cadence sweep table, honest failure regime 0086 -312%/0137 -149%/0117 -41%, verified bib entries with DOIs); web spec sheet REV 0.6 synced; shipped report JSONs committed per convention"
+    },
+    {
+      "name": "redrob",
+      "path": "/run/media/adi/winadi/Project/redrob",
+      "remote": "https://github.com/AdityaProCoder/JobRanker.git",
+      "owner": "AdityaProCoder",
+      "remote_repo": "JobRanker",
+      "is_mine": true,
+      "commits": 20,
+      "first": "2026-06-13",
+      "last": "2026-07-03",
+      "active_days": 6,
+      "busiest_day": "2026-07-02",
+      "commits_by_date": {
+        "2026-07-03": 2,
+        "2026-07-02": 5,
+        "2026-07-01": 5,
+        "2026-06-17": 4,
+        "2026-06-14": 3,
+        "2026-06-13": 1
+      },
+      "commits_by_month": {
+        "2026-07": 12,
+        "2026-06": 8
+      },
+      "commits_by_hour": {
+        "0": 1,
+        "1": 1,
+        "3": 1,
+        "11": 1,
+        "13": 1,
+        "16": 1,
+        "17": 3,
+        "20": 4,
+        "21": 2,
+        "22": 2,
+        "23": 3
+      },
+      "commits_by_weekday": {
+        "2": 9,
+        "3": 5,
+        "4": 2,
+        "5": 1,
+        "6": 3
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 20
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 5,
+      "branches": [
+        {
+          "name": "autoresearch/redrob-composite-2026",
+          "last": "2026-07-03"
+        },
+        {
+          "name": "master",
+          "last": "2026-06-13"
+        }
+      ],
+      "tracked_files": 32,
+      "extensions": {
+        "py": 26,
+        "toml": 1,
+        "md": 1,
+        "txt": 1,
+        "csv": 1,
+        "yaml": 1
+      },
+      "last_subject": "Redrob India Runs \u2014 Candidate Intelligence Engine: 9-stage pipeline, 2,617 LOC, validated submission",
+      "last_sha": "d6cc31f",
+      "longest_subject": "Redrob v2: multi-axis PPR, JD-criticality skills, company tier, career evidence, negative spec, anchored recency, rank-conditional reasoning"
+    },
+    {
+      "name": "returnenv",
+      "path": "/run/media/adi/winadi/Project/returnenv",
+      "remote": "",
+      "owner": "",
+      "remote_repo": "",
+      "is_mine": false,
+      "commits": 33,
+      "first": "2026-04-04",
+      "last": "2026-04-08",
+      "active_days": 5,
+      "busiest_day": "2026-04-07",
+      "commits_by_date": {
+        "2026-04-08": 11,
+        "2026-04-07": 12,
+        "2026-04-06": 8,
+        "2026-04-05": 1,
+        "2026-04-04": 1
+      },
+      "commits_by_month": {
+        "2026-04": 33
+      },
+      "commits_by_hour": {
+        "0": 3,
+        "1": 1,
+        "9": 1,
+        "10": 1,
+        "11": 2,
+        "13": 6,
+        "14": 5,
+        "15": 1,
+        "17": 3,
+        "18": 3,
+        "20": 4,
+        "21": 2,
+        "23": 1
+      },
+      "commits_by_weekday": {
+        "0": 8,
+        "1": 12,
+        "2": 11,
+        "5": 1,
+        "6": 1
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 33
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 0,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 32,
+      "branches": [
+        {
+          "name": "feat/inference-compliance",
+          "last": "2026-04-08"
+        },
+        {
+          "name": "feat-inference-compliance-updates",
+          "last": "2026-04-08"
+        },
+        {
+          "name": "feat/hackathon-hardening",
+          "last": "2026-04-07"
+        },
+        {
+          "name": "master",
+          "last": "2026-04-04"
+        }
+      ],
+      "tracked_files": 33,
+      "extensions": {
+        "py": 23,
+        "md": 2,
+        "yaml": 1,
+        "toml": 1,
+        "lock": 1
+      },
+      "last_subject": "Initial commit: AutonomousReturns-v0 POMDP reverse-logistics environment",
+      "last_sha": "50f91a2",
+      "longest_subject": "fix(handlers): separate on_action handlers per button to avoid arg mismatch warnings"
+    },
+    {
+      "name": "siliconbricks",
+      "path": "/run/media/adi/winadi/Project/siliconbricks",
+      "remote": "https://github.com/isHeSatoshi/soi-atlas-bangkok.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "soi-atlas-bangkok",
+      "is_mine": true,
+      "commits": 2,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "active_days": 1,
+      "busiest_day": "2026-11-20",
+      "commits_by_date": {
+        "2026-11-20": 2
+      },
+      "commits_by_month": {
+        "2026-11": 2
+      },
+      "commits_by_hour": {
+        "13": 1,
+        "14": 1
+      },
+      "commits_by_weekday": {
+        "4": 2
+      },
+      "authors": [
+        {
+          "name": "ishesatoshi",
+          "commits": 2
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 2,
+      "recent_90d": 2,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-11-20"
+        }
+      ],
+      "tracked_files": 56,
+      "extensions": {
+        "ts": 21,
+        "png": 9,
+        "tsx": 8,
+        "md": 5,
+        "json": 4,
+        "geojson": 3,
+        "css": 2,
+        "yml": 1
+      },
+      "last_subject": "Publish Soi Atlas Bangkok",
+      "last_sha": "7e7c6fe",
+      "longest_subject": "Document studio due-diligence checks and live Pages link"
+    },
+    {
+      "name": "site-publish",
+      "path": "/run/media/adi/winadi/Project/site-publish",
+      "remote": "https://github.com/isHeSatoshi/isHeSatoshi.github.io.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "isHeSatoshi.github.io",
+      "is_mine": true,
+      "commits": 3,
+      "first": "2026-10-25",
+      "last": "2026-10-25",
+      "active_days": 1,
+      "busiest_day": "2026-10-25",
+      "commits_by_date": {
+        "2026-10-25": 3
+      },
+      "commits_by_month": {
+        "2026-10": 3
+      },
+      "commits_by_hour": {
+        "12": 1,
+        "13": 1,
+        "15": 1
+      },
+      "commits_by_weekday": {
+        "6": 3
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 2
+        },
+        {
+          "name": "Am I Satoshi",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 3,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 5,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-10-25"
+        }
+      ],
+      "tracked_files": 46,
+      "extensions": {
+        "html": 38,
+        "jpg": 3,
+        "mp4": 3,
+        "js": 1,
+        "css": 1
+      },
+      "last_subject": "post: correct the worker start spread to the measured 30 ms",
+      "last_sha": "ef467a4",
+      "longest_subject": "PaperCI: publish the run reviews the agent wrote, with a note on the retired host"
+    },
+    {
+      "name": "smalljev",
+      "path": "/run/media/adi/winadi/Project/smalljev",
+      "remote": "https://github.com/isHeSatoshi/smalljev-v2.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "smalljev-v2",
+      "is_mine": true,
+      "commits": 1,
+      "first": "2026-10-08",
+      "last": "2026-10-08",
+      "active_days": 1,
+      "busiest_day": "2026-10-08",
+      "commits_by_date": {
+        "2026-10-08": 1
+      },
+      "commits_by_month": {
+        "2026-10": 1
+      },
+      "commits_by_hour": {
+        "1": 1
+      },
+      "commits_by_weekday": {
+        "3": 1
+      },
+      "authors": [
+        {
+          "name": "AdityaProCoder",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 1,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 202,
+      "branches": [
+        {
+          "name": "master",
+          "last": "2026-10-08"
+        }
+      ],
+      "tracked_files": 61,
+      "extensions": {
+        "py": 33,
+        "json": 19,
+        "md": 5,
+        "pt": 1,
+        "toml": 1,
+        "ps1": 1
+      },
+      "last_subject": "smalljev v2: JevGraph on google/embeddinggemma-2",
+      "last_sha": "3b7c38c",
+      "longest_subject": "smalljev v2: JevGraph on google/embeddinggemma-2"
+    },
+    {
+      "name": "t3code",
+      "path": "/run/media/adi/winadi/Project/t3code",
+      "remote": "https://github.com/pingdotgg/t3code.git",
+      "owner": "pingdotgg",
+      "remote_repo": "t3code",
+      "is_mine": false,
+      "commits": 1,
+      "first": "2026-09-18",
+      "last": "2026-09-18",
+      "active_days": 1,
+      "busiest_day": "2026-09-18",
+      "commits_by_date": {
+        "2026-09-18": 1
+      },
+      "commits_by_month": {
+        "2026-09": 1
+      },
+      "commits_by_hour": {
+        "19": 1
+      },
+      "commits_by_weekday": {
+        "4": 1
+      },
+      "authors": [
+        {
+          "name": "Julius Marminge",
+          "commits": 1
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 1,
+      "todos": 351,
+      "todo_samples": [
+        "HEAD: 23:        // TODO(sam): these should be provided to us automatically",
+        "HEAD: 5:// TODO(upstream Vocs): support Markdown on Cloudflare without patching internal",
+        "HEAD: 11:  \"TODO upstream: Cloudflare Vocs serves negotiated Markdown\",",
+        "HEAD: 42:          const id = \"TODO\";",
+        "HEAD: 27:  todo: \"TODO\",",
+        "HEAD: 69:        // TODO(sam): implement the agent"
+      ],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-09-18"
+        }
+      ],
+      "tracked_files": 23026,
+      "extensions": {
+        "ts": 14756,
+        "md": 1887,
+        "yaml": 553,
+        "tsx": 550,
+        "json": 540,
+        "mdx": 379,
+        "png": 130,
+        "astro": 124
+      },
+      "last_subject": "fix(server): release oversized pull request diff cache entries (#12523)",
+      "last_sha": "cb3d95c",
+      "longest_subject": "fix(server): release oversized pull request diff cache entries (#12523)"
+    },
+    {
+      "name": "tokenbender",
+      "path": "/run/media/adi/winadi/Project/tokenbender",
+      "remote": "https://github.com/isHeSatoshi/tokenbender.git",
+      "owner": "isHeSatoshi",
+      "remote_repo": "tokenbender",
+      "is_mine": true,
+      "commits": 5,
+      "first": "2026-11-06",
+      "last": "2026-11-08",
+      "active_days": 2,
+      "busiest_day": "2026-11-06",
+      "commits_by_date": {
+        "2026-11-08": 2,
+        "2026-11-06": 3
+      },
+      "commits_by_month": {
+        "2026-11": 5
+      },
+      "commits_by_hour": {
+        "8": 1,
+        "9": 3,
+        "17": 1
+      },
+      "commits_by_weekday": {
+        "4": 3,
+        "6": 2
+      },
+      "authors": [
+        {
+          "name": "ishesatoshi",
+          "commits": 5
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 5,
+      "recent_90d": 5,
+      "todos": 0,
+      "todo_samples": [],
+      "dirty_files": 0,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-11-08"
+        }
+      ],
+      "tracked_files": 83,
+      "extensions": {
+        "py": 46,
+        "md": 18,
+        "json": 15,
+        "txt": 1,
+        "toml": 1,
+        "lock": 1
+      },
+      "last_subject": "Implement frozen-weight Banking77 experiment harness",
+      "last_sha": "c0ad634",
+      "longest_subject": "Register hidden-state fallback and completed search evidence"
+    },
+    {
+      "name": "trueforge",
+      "path": "/run/media/adi/winadi/Project/trueforge",
+      "remote": "https://github.com/truefoundry/trueforge.git",
+      "owner": "truefoundry",
+      "remote_repo": "trueforge",
+      "is_mine": false,
+      "commits": 50,
+      "first": "2026-09-18",
+      "last": "2026-09-27",
+      "active_days": 7,
+      "busiest_day": "2026-09-22",
+      "commits_by_date": {
+        "2026-09-27": 2,
+        "2026-09-25": 5,
+        "2026-09-24": 6,
+        "2026-09-23": 6,
+        "2026-09-22": 15,
+        "2026-09-21": 14,
+        "2026-09-18": 2
+      },
+      "commits_by_month": {
+        "2026-09": 50
+      },
+      "commits_by_hour": {
+        "0": 1,
+        "7": 3,
+        "8": 1,
+        "9": 2,
+        "10": 2,
+        "11": 3,
+        "12": 3,
+        "13": 3,
+        "14": 1,
+        "15": 4,
+        "16": 6,
+        "17": 5,
+        "18": 4,
+        "19": 3,
+        "20": 4,
+        "21": 2,
+        "22": 1,
+        "23": 2
+      },
+      "commits_by_weekday": {
+        "0": 14,
+        "1": 15,
+        "2": 6,
+        "3": 6,
+        "4": 7,
+        "6": 2
+      },
+      "authors": [
+        {
+          "name": "Chirag Jain",
+          "commits": 9
+        },
+        {
+          "name": "harshil-2096",
+          "commits": 9
+        },
+        {
+          "name": "Govinda Vashishtha",
+          "commits": 7
+        },
+        {
+          "name": "Heer Ambavi",
+          "commits": 4
+        },
+        {
+          "name": "Sujai Kumar Gupta",
+          "commits": 4
+        }
+      ],
+      "recent_7d": 0,
+      "recent_30d": 0,
+      "recent_90d": 50,
+      "todos": 20,
+      "todo_samples": [
+        "HEAD: 39:Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leader",
+        "HEAD: 81:/** TODO: wire `afterSequenceNumber` from the last ingested stream event to skip replay on reconnect. */",
+        "HEAD: 566:        // TODO: pass afterSequenceNumber once stream ingestion tracks sequence numbers.",
+        "HEAD: 915:    // TODO: pass afterSequenceNumber once stream ingestion tracks sequence numbers.",
+        "HEAD: 322:  // TODO(agent): This will be used by summarization.",
+        "HEAD: 324:  // TODO(agent): For summarization, we will add a AgentExecutionContextSummarizationStart and AgentExecut"
+      ],
+      "dirty_files": 2789,
+      "branches": [
+        {
+          "name": "main",
+          "last": "2026-09-27"
+        }
+      ],
+      "tracked_files": 2848,
+      "extensions": {
+        "ts": 1732,
+        "py": 383,
+        "tsx": 371,
+        "md": 86,
+        "png": 60,
+        "mdx": 43,
+        "json": 35,
+        "yaml": 20
+      },
+      "last_subject": "Version Packages (#801)",
+      "last_sha": "8b1d98e",
+      "longest_subject": "chore(deps): bump actions/setup-python from 5 to 7 in the github-actions group across 1 directory (#795)"
+    }
+  ],
+  "globals": {
+    "total_commits": 1755,
+    "total_projects": 40,
+    "own_projects": 22,
+    "active_days": 234,
+    "first_commit": "2024-03-03",
+    "last_commit": "2026-12-03",
+    "top_author": [
+      "AdityaProCoder",
+      704
+    ],
+    "authors": [
+      [
+        "AdityaProCoder",
+        704
+      ],
+      [
+        "Chengbiao Jin",
+        225
+      ],
+      [
+        "PPV Research",
+        147
+      ],
+      [
+        "Sergei Bratchikov",
+        125
+      ],
+      [
+        "ishesatoshi",
+        97
+      ]
+    ],
+    "best_streak": 28,
+    "best_streak_end": "2026-10-13",
+    "peak_hour": {
+      "hour": 15,
+      "commits": 117
+    },
+    "peak_weekday": {
+      "name": "Monday",
+      "commits": 321
+    },
+    "by_month": [
+      {
+        "month": "2024-03",
+        "commits": 8
+      },
+      {
+        "month": "2024-05",
+        "commits": 6
+      },
+      {
+        "month": "2025-05",
+        "commits": 4
+      },
+      {
+        "month": "2025-06",
+        "commits": 14
+      },
+      {
+        "month": "2025-07",
+        "commits": 34
+      },
+      {
+        "month": "2025-08",
+        "commits": 21
+      },
+      {
+        "month": "2025-09",
+        "commits": 43
+      },
+      {
+        "month": "2025-10",
+        "commits": 41
+      },
+      {
+        "month": "2025-11",
+        "commits": 73
+      },
+      {
+        "month": "2025-12",
+        "commits": 10
+      },
+      {
+        "month": "2026-01",
+        "commits": 3
+      },
+      {
+        "month": "2026-02",
+        "commits": 8
+      },
+      {
+        "month": "2026-03",
+        "commits": 36
+      },
+      {
+        "month": "2026-04",
+        "commits": 204
+      },
+      {
+        "month": "2026-05",
+        "commits": 24
+      },
+      {
+        "month": "2026-06",
+        "commits": 29
+      },
+      {
+        "month": "2026-07",
+        "commits": 136
+      },
+      {
+        "month": "2026-08",
+        "commits": 148
+      },
+      {
+        "month": "2026-09",
+        "commits": 204
+      },
+      {
+        "month": "2026-10",
+        "commits": 349
+      },
+      {
+        "month": "2026-11",
+        "commits": 275
+      },
+      {
+        "month": "2026-12",
+        "commits": 85
+      }
+    ],
+    "by_hour": {
+      "0": 89,
+      "1": 71,
+      "2": 33,
+      "3": 36,
+      "4": 17,
+      "5": 25,
+      "6": 22,
+      "7": 25,
+      "8": 30,
+      "9": 61,
+      "10": 78,
+      "11": 105,
+      "12": 114,
+      "13": 111,
+      "14": 86,
+      "15": 117,
+      "16": 114,
+      "17": 109,
+      "18": 113,
+      "19": 67,
+      "20": 74,
+      "21": 102,
+      "22": 72,
+      "23": 84
+    },
+    "by_weekday": {
+      "0": 321,
+      "1": 254,
+      "2": 275,
+      "3": 239,
+      "4": 268,
+      "5": 154,
+      "6": 244
+    },
+    "commits_by_date": {
+      "2026-10-04": 91,
+      "2026-09-30": 1,
+      "2026-09-29": 3,
+      "2026-09-28": 7,
+      "2026-09-26": 18,
+      "2026-04-13": 3,
+      "2026-04-12": 6,
+      "2026-04-10": 7,
+      "2026-04-09": 3,
+      "2026-04-08": 33,
+      "2026-04-24": 81,
+      "2026-06-14": 9,
+      "2026-11-05": 12,
+      "2026-04-07": 24,
+      "2026-12-03": 12,
+      "2024-05-07": 6,
+      "2024-03-03": 8,
+      "2026-05-04": 9,
+      "2026-05-03": 4,
+      "2026-05-01": 2,
+      "2026-04-30": 10,
+      "2026-04-29": 4,
+      "2026-04-28": 8,
+      "2025-10-18": 2,
+      "2025-10-17": 5,
+      "2026-10-08": 20,
+      "2026-10-07": 18,
+      "2026-10-06": 20,
+      "2026-10-05": 66,
+      "2026-08-10": 3,
+      "2026-08-04": 2,
+      "2025-05-29": 1,
+      "2025-05-28": 3,
+      "2026-11-15": 8,
+      "2026-11-14": 27,
+      "2026-11-13": 9,
+      "2026-09-09": 4,
+      "2026-08-31": 5,
+      "2026-08-30": 5,
+      "2026-08-29": 1,
+      "2026-08-28": 33,
+      "2026-08-27": 31,
+      "2026-08-26": 29,
+      "2026-08-07": 5,
+      "2026-08-06": 9,
+      "2026-10-28": 8,
+      "2026-05-31": 4,
+      "2026-05-23": 5,
+      "2026-10-25": 7,
+      "2026-10-24": 2,
+      "2026-10-22": 1,
+      "2026-11-08": 6,
+      "2026-11-07": 8,
+      "2026-04-21": 7,
+      "2026-04-20": 1,
+      "2026-04-16": 1,
+      "2026-04-03": 2,
+      "2026-04-02": 2,
+      "2026-04-01": 1,
+      "2026-03-30": 8,
+      "2026-03-25": 1,
+      "2026-03-23": 1,
+      "2026-03-18": 6,
+      "2026-03-12": 1,
+      "2026-03-10": 2,
+      "2026-03-04": 3,
+      "2026-03-01": 1,
+      "2026-02-27": 1,
+      "2026-02-25": 2,
+      "2026-02-23": 1,
+      "2026-02-19": 1,
+      "2026-02-10": 2,
+      "2026-02-03": 1,
+      "2026-01-07": 1,
+      "2026-01-06": 2,
+      "2025-12-22": 3,
+      "2025-12-17": 1,
+      "2025-12-14": 1,
+      "2025-12-12": 1,
+      "2025-12-11": 1,
+      "2025-12-10": 1,
+      "2025-12-09": 1,
+      "2025-12-08": 1,
+      "2025-11-26": 1,
+      "2025-11-25": 2,
+      "2025-11-21": 4,
+      "2025-11-19": 6,
+      "2025-11-18": 2,
+      "2025-11-17": 1,
+      "2025-11-14": 3,
+      "2025-11-03": 7,
+      "2025-11-13": 2,
+      "2025-11-12": 5,
+      "2025-11-11": 11,
+      "2025-11-10": 20,
+      "2025-11-09": 2,
+      "2025-11-07": 1,
+      "2025-11-06": 3,
+      "2025-11-02": 3,
+      "2025-10-31": 6,
+      "2025-10-28": 2,
+      "2025-10-27": 1,
+      "2025-10-24": 4,
+      "2025-10-23": 3,
+      "2025-10-15": 6,
+      "2025-10-14": 1,
+      "2025-10-13": 2,
+      "2025-10-09": 1,
+      "2025-10-08": 1,
+      "2025-10-07": 3,
+      "2025-10-03": 2,
+      "2025-10-02": 1,
+      "2025-10-01": 1,
+      "2025-09-30": 3,
+      "2025-09-26": 4,
+      "2025-09-25": 7,
+      "2025-09-24": 9,
+      "2025-09-23": 6,
+      "2025-09-22": 5,
+      "2025-09-19": 1,
+      "2025-09-17": 3,
+      "2025-09-16": 2,
+      "2025-09-12": 1,
+      "2025-09-05": 1,
+      "2025-09-02": 1,
+      "2025-08-29": 5,
+      "2025-08-21": 8,
+      "2025-08-20": 5,
+      "2025-08-11": 3,
+      "2025-07-31": 7,
+      "2025-07-30": 1,
+      "2025-07-27": 4,
+      "2025-07-18": 2,
+      "2025-07-17": 4,
+      "2025-07-16": 2,
+      "2025-07-15": 3,
+      "2025-07-10": 2,
+      "2025-07-09": 2,
+      "2025-07-08": 1,
+      "2025-07-04": 1,
+      "2025-07-03": 4,
+      "2025-07-02": 1,
+      "2025-06-27": 2,
+      "2025-06-26": 2,
+      "2025-06-24": 2,
+      "2025-06-23": 1,
+      "2025-06-20": 1,
+      "2025-06-12": 1,
+      "2025-06-11": 1,
+      "2025-06-06": 1,
+      "2025-06-04": 3,
+      "2026-12-02": 29,
+      "2026-12-01": 44,
+      "2026-11-30": 45,
+      "2026-11-29": 20,
+      "2026-11-28": 14,
+      "2026-11-27": 4,
+      "2026-11-26": 2,
+      "2026-11-25": 2,
+      "2026-11-24": 8,
+      "2026-11-23": 20,
+      "2026-11-22": 12,
+      "2026-11-21": 4,
+      "2026-11-20": 6,
+      "2026-11-19": 15,
+      "2026-11-18": 18,
+      "2026-11-17": 6,
+      "2026-11-16": 10,
+      "2026-11-11": 4,
+      "2026-11-06": 11,
+      "2026-11-04": 2,
+      "2026-11-01": 2,
+      "2026-10-29": 2,
+      "2026-10-11": 29,
+      "2026-10-10": 2,
+      "2026-10-09": 7,
+      "2026-10-03": 27,
+      "2026-10-02": 5,
+      "2026-10-01": 6,
+      "2026-09-25": 11,
+      "2026-09-23": 14,
+      "2026-09-22": 17,
+      "2026-09-21": 20,
+      "2026-09-20": 4,
+      "2026-09-18": 9,
+      "2026-09-17": 6,
+      "2026-09-16": 4,
+      "2026-09-13": 4,
+      "2026-09-10": 2,
+      "2026-09-07": 2,
+      "2026-09-06": 6,
+      "2026-09-04": 6,
+      "2026-09-03": 13,
+      "2026-08-18": 12,
+      "2026-06-16": 2,
+      "2026-04-14": 1,
+      "2026-07-16": 6,
+      "2026-09-19": 15,
+      "2026-06-04": 9,
+      "2026-06-03": 4,
+      "2026-03-24": 3,
+      "2026-09-02": 17,
+      "2026-09-01": 13,
+      "2026-10-16": 2,
+      "2026-10-13": 3,
+      "2026-10-12": 33,
+      "2026-03-31": 10,
+      "2026-08-05": 2,
+      "2026-08-03": 8,
+      "2026-08-01": 3,
+      "2026-07-31": 4,
+      "2026-07-28": 1,
+      "2026-07-27": 4,
+      "2026-07-25": 3,
+      "2026-07-23": 1,
+      "2026-07-22": 1,
+      "2026-07-14": 13,
+      "2026-07-13": 23,
+      "2026-07-12": 5,
+      "2026-07-11": 21,
+      "2026-07-10": 16,
+      "2026-07-09": 16,
+      "2026-07-08": 6,
+      "2026-07-07": 4,
+      "2026-07-03": 2,
+      "2026-07-02": 5,
+      "2026-07-01": 5,
+      "2026-06-17": 4,
+      "2026-06-13": 1,
+      "2026-04-06": 8,
+      "2026-04-05": 1,
+      "2026-04-04": 1,
+      "2026-09-27": 2,
+      "2026-09-24": 6
+    },
+    "top12": [
+      {
+        "name": "graphrag",
+        "commits": 287,
+        "last": "2026-04-30",
+        "first": "2025-06-04",
+        "extensions": {
+          "py": 139,
+          "gsql": 54,
+          "tsx": 52,
+          "txt": 43,
+          "json": 33,
+          "png": 17,
+          "svg": 14,
+          "go": 11
+        },
+        "subject": "Init GraphRAG",
+        "recent_30d": 0
+      },
+      {
+        "name": "halo-private",
+        "commits": 216,
+        "last": "2026-12-03",
+        "first": "2026-08-18",
+        "extensions": {
+          "py": 2568,
+          "yaml": 213,
+          "md": 207,
+          "json": 117,
+          "png": 59,
+          "html": 58,
+          "jsonl": 42,
+          "jinja": 35
+        },
+        "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit",
+        "recent_30d": 158
+      },
+      {
+        "name": "halo-upstream",
+        "commits": 165,
+        "last": "2026-12-03",
+        "first": "2026-08-18",
+        "extensions": {
+          "py": 2517,
+          "md": 204,
+          "yaml": 186,
+          "png": 59,
+          "html": 58,
+          "json": 41,
+          "jinja": 30,
+          "sh": 20
+        },
+        "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit",
+        "recent_30d": 107
+      },
+      {
+        "name": "continuos env",
+        "commits": 152,
+        "last": "2026-11-15",
+        "first": "2026-08-04",
+        "extensions": {
+          "py": 226,
+          "json": 43,
+          "md": 40,
+          "sh": 21,
+          "csv": 15,
+          "yaml": 14,
+          "png": 10,
+          "tex": 10
+        },
+        "subject": "Initial commit: Grounded Continual Learning (GCL) framework and Qwen3.5-2B benchmark results",
+        "recent_30d": 44
+      },
+      {
+        "name": "ppv",
+        "commits": 147,
+        "last": "2026-09-09",
+        "first": "2026-07-07",
+        "extensions": {
+          "py": 727,
+          "json": 206,
+          "npz": 182,
+          "md": 132,
+          "png": 54,
+          "jsonl": 31,
+          "txt": 30,
+          "csv": 28
+        },
+        "subject": "Phase 1 + 2: validate the persistent-perception architecture",
+        "recent_30d": 0
+      },
+      {
+        "name": "jevception",
+        "commits": 126,
+        "last": "2026-10-09",
+        "first": "2026-09-19",
+        "extensions": {
+          "py": 605,
+          "yaml": 64,
+          "js": 60,
+          "md": 46,
+          "ts": 33,
+          "json": 27,
+          "jpg": 17,
+          "ps1": 15
+        },
+        "subject": "feat: Initial research release of Visual System One (Jevception)",
+        "recent_30d": 0
+      },
+      {
+        "name": "cat",
+        "commits": 124,
+        "last": "2026-10-08",
+        "first": "2026-08-04",
+        "extensions": {
+          "png": 183,
+          "py": 183,
+          "svg": 71,
+          "wav": 43,
+          "mp3": 32,
+          "md": 27,
+          "js": 22,
+          "html": 8
+        },
+        "subject": "Add Getting Over It Headless Physics Server Bridge and Gymnasium RL Environment",
+        "recent_30d": 0
+      },
+      {
+        "name": "Risk Corridor",
+        "commits": 81,
+        "last": "2026-04-24",
+        "first": "2026-04-24",
+        "extensions": {
+          "js": 1150,
+          "json": 98,
+          "ts": 51,
+          "md": 49,
+          "py": 44,
+          "pyc": 27,
+          "cjs": 12,
+          "css": 6
+        },
+        "subject": "Add .factory infrastructure, validation contract, skills, and services",
+        "recent_30d": 0
+      },
+      {
+        "name": "neathack",
+        "commits": 67,
+        "last": "2026-11-08",
+        "first": "2026-10-11",
+        "extensions": {
+          "py": 51,
+          "html": 35,
+          "svg": 34,
+          "md": 16,
+          "png": 10,
+          "json": 8,
+          "sh": 6,
+          "example": 3
+        },
+        "subject": "Scaffold PaperCI: sandbox with egress allowlist proxy, state DB, spend ledger, traced LLM client, front stages and builder agent",
+        "recent_30d": 1
+      },
+      {
+        "name": "trueforge",
+        "commits": 50,
+        "last": "2026-09-27",
+        "first": "2026-09-18",
+        "extensions": {
+          "ts": 1732,
+          "py": 383,
+          "tsx": 371,
+          "md": 86,
+          "png": 60,
+          "mdx": 43,
+          "json": 35,
+          "yaml": 20
+        },
+        "subject": "Version Packages (#801)",
+        "recent_30d": 0
+      },
+      {
+        "name": "manomayee",
+        "commits": 38,
+        "last": "2026-09-03",
+        "first": "2026-09-01",
+        "extensions": {
+          "jpg": 77,
+          "png": 38,
+          "liquid": 38,
+          "svg": 16,
+          "json": 14,
+          "ts": 12,
+          "md": 10,
+          "js": 10
+        },
+        "subject": "Manomayee saree store \u2014 present working state",
+        "recent_30d": 0
+      },
+      {
+        "name": "returnenv",
+        "commits": 33,
+        "last": "2026-04-08",
+        "first": "2026-04-04",
+        "extensions": {
+          "py": 23,
+          "md": 2,
+          "yaml": 1,
+          "toml": 1,
+          "lock": 1
+        },
+        "subject": "Initial commit: AutonomousReturns-v0 POMDP reverse-logistics environment",
+        "recent_30d": 0
+      }
+    ],
+    "ghosts": [
+      {
+        "name": "graphrag",
+        "commits": 287,
+        "last": "2026-04-30",
+        "quiet_days": 217,
+        "subject": "Init GraphRAG"
+      },
+      {
+        "name": "ppv",
+        "commits": 147,
+        "last": "2026-09-09",
+        "quiet_days": 85,
+        "subject": "Phase 1 + 2: validate the persistent-perception architecture"
+      },
+      {
+        "name": "Risk Corridor",
+        "commits": 81,
+        "last": "2026-04-24",
+        "quiet_days": 223,
+        "subject": "Add .factory infrastructure, validation contract, skills, and services"
+      },
+      {
+        "name": "trueforge",
+        "commits": 50,
+        "last": "2026-09-27",
+        "quiet_days": 67,
+        "subject": "Version Packages (#801)"
+      },
+      {
+        "name": "manomayee",
+        "commits": 38,
+        "last": "2026-09-03",
+        "quiet_days": 91,
+        "subject": "Manomayee saree store \u2014 present working state"
+      },
+      {
+        "name": "returnenv",
+        "commits": 33,
+        "last": "2026-04-08",
+        "quiet_days": 239,
+        "subject": "Initial commit: AutonomousReturns-v0 POMDP reverse-logistics environment"
+      },
+      {
+        "name": "bis_rag",
+        "commits": 32,
+        "last": "2026-05-04",
+        "quiet_days": 213,
+        "subject": "BIS Standards RAG pipeline - complete hackathon-ready system"
+      },
+      {
+        "name": "RevLogiXenv",
+        "commits": 29,
+        "last": "2026-04-13",
+        "quiet_days": 234,
+        "subject": "Initial commit rough"
+      },
+      {
+        "name": "Inference-Reliability-Engineer",
+        "commits": 21,
+        "last": "2026-09-29",
+        "quiet_days": 65,
+        "subject": "Inference Firefighter: agent that diagnoses and fixes degraded vLLM inference on TrueForge"
+      },
+      {
+        "name": "redrob",
+        "commits": 20,
+        "last": "2026-07-03",
+        "quiet_days": 153,
+        "subject": "Redrob India Runs \u2014 Candidate Intelligence Engine: 9-stage pipeline, 2,617 LOC, validated submission"
+      },
+      {
+        "name": "openenvhack",
+        "commits": 16,
+        "last": "2026-03-31",
+        "quiet_days": 247,
+        "subject": "Initial commit: OpenEnv procurement hackathon submission"
+      },
+      {
+        "name": "kagglepipe",
+        "commits": 16,
+        "last": "2026-07-16",
+        "quiet_days": 140,
+        "subject": "Initial commit"
+      },
+      {
+        "name": "attorneygpt",
+        "commits": 14,
+        "last": "2024-05-07",
+        "quiet_days": 940,
+        "subject": "initial commit"
+      },
+      {
+        "name": "_ref_my_env",
+        "commits": 13,
+        "last": "2026-04-08",
+        "quiet_days": 239,
+        "subject": "feat: initial AiTrade OpenEnv environment - FastAPI server with WebSocket support via openenv-core - AiTradeEnvironment with 4 tasks: trend_following, bear_defense, range_trading, macro_risk_filter - Pydantic models: AiTradeAction, AiTradeObservation, AiTradeState - LLM inference agent (inference.py) with OpenAI-compatible API support - Docker + openenv validator passing (all 3/3 checks) - .env.example for environment variable reference"
+      },
+      {
+        "name": "del",
+        "commits": 9,
+        "last": "2026-05-31",
+        "quiet_days": 186,
+        "subject": "feat: Initial commit of Karnsheet Admissions Explorer app with Multi-City filter, dynamic Liquid Glass UI, tab state preservation, and visual data grid"
+      },
+      {
+        "name": "build-with-me-buddy",
+        "commits": 7,
+        "last": "2025-10-18",
+        "quiet_days": 411,
+        "subject": "Phase 1 working. Agent 2 onwards Launching"
+      },
+      {
+        "name": "RoadCaster",
+        "commits": 6,
+        "last": "2026-06-14",
+        "quiet_days": 172,
+        "subject": "Initial commit"
+      },
+      {
+        "name": "chatterbox",
+        "commits": 4,
+        "last": "2025-05-29",
+        "quiet_days": 553,
+        "subject": "init"
+      },
+      {
+        "name": "livestreamyt",
+        "commits": 3,
+        "last": "2026-03-24",
+        "quiet_days": 254,
+        "subject": "UI Working. Sync now autoplay and adaptive mode not working."
+      },
+      {
+        "name": "ironclaw",
+        "commits": 3,
+        "last": "2026-07-16",
+        "quiet_days": 140,
+        "subject": "feat: add IronClaw hardware engineering workflow"
+      }
+    ],
+    "alive": [
+      {
+        "name": "halo-private",
+        "commits": 216,
+        "recent": 158,
+        "last": "2026-12-03",
+        "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit"
+      },
+      {
+        "name": "halo-upstream",
+        "commits": 165,
+        "recent": 107,
+        "last": "2026-12-03",
+        "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit"
+      },
+      {
+        "name": "continuos env",
+        "commits": 152,
+        "recent": 44,
+        "last": "2026-11-15",
+        "subject": "Initial commit: Grounded Continual Learning (GCL) framework and Qwen3.5-2B benchmark results"
+      },
+      {
+        "name": "musicgen",
+        "commits": 17,
+        "recent": 17,
+        "last": "2026-11-20",
+        "subject": "Initial commit: RaagaPiano Carnatic piano engine, OCR/PDF extractor, and live Gradio player"
+      },
+      {
+        "name": "droid council",
+        "commits": 17,
+        "recent": 11,
+        "last": "2026-11-05",
+        "subject": "droid council: MapReduce over a task tree, plus two films of a real run"
+      },
+      {
+        "name": "exam printer repo pull",
+        "commits": 9,
+        "recent": 9,
+        "last": "2026-11-08",
+        "subject": "Initial release: printer-based exam grading system"
+      },
+      {
+        "name": "tokenbender",
+        "commits": 5,
+        "recent": 5,
+        "last": "2026-11-08",
+        "subject": "Implement frozen-weight Banking77 experiment harness"
+      },
+      {
+        "name": "aruncarnatictoolrea",
+        "commits": 3,
+        "recent": 3,
+        "last": "2026-12-03",
+        "subject": "Initial release of Swaralipi (offline Carnatic notation editor)"
+      },
+      {
+        "name": "siliconbricks",
+        "commits": 2,
+        "recent": 2,
+        "last": "2026-11-20",
+        "subject": "Publish Soi Atlas Bangkok"
+      },
+      {
+        "name": "Tokenbar",
+        "commits": 1,
+        "recent": 1,
+        "last": "2026-11-05",
+        "subject": "Add Tokenbar tray app with stable refresh and calendar filters"
+      },
+      {
+        "name": "neathack",
+        "commits": 67,
+        "recent": 1,
+        "last": "2026-11-08",
+        "subject": "Scaffold PaperCI: sandbox with egress allowlist proxy, state DB, spend ledger, traced LLM client, front stages and builder agent"
+      }
+    ],
+    "naughty": [
+      {
+        "name": "trueforge",
+        "todos": 20,
+        "dirty_files": 2789,
+        "branches": 1,
+        "quiet_days": 67
+      },
+      {
+        "name": "graphrag",
+        "todos": 20,
+        "dirty_files": 433,
+        "branches": 1,
+        "quiet_days": 217
+      },
+      {
+        "name": "Risk Corridor",
+        "todos": 411,
+        "dirty_files": 24,
+        "branches": 1,
+        "quiet_days": 223
+      },
+      {
+        "name": "t3code",
+        "todos": 351,
+        "dirty_files": 0,
+        "branches": 1,
+        "quiet_days": 76
+      },
+      {
+        "name": "ppv",
+        "todos": 2,
+        "dirty_files": 318,
+        "branches": 3,
+        "quiet_days": 85
+      },
+      {
+        "name": "imchack",
+        "todos": 0,
+        "dirty_files": 282,
+        "branches": 1,
+        "quiet_days": 233
+      },
+      {
+        "name": "livestreamyt",
+        "todos": 268,
+        "dirty_files": 9,
+        "branches": 1,
+        "quiet_days": 254
+      },
+      {
+        "name": "manomayee",
+        "todos": 0,
+        "dirty_files": 206,
+        "branches": 1,
+        "quiet_days": 91
+      },
+      {
+        "name": "cozmo_assignment",
+        "todos": 25,
+        "dirty_files": 178,
+        "branches": 1,
+        "quiet_days": 36
+      },
+      {
+        "name": "smalljev",
+        "todos": 0,
+        "dirty_files": 202,
+        "branches": 1,
+        "quiet_days": 56
+      },
+      {
+        "name": "1secimage",
+        "todos": 0,
+        "dirty_files": 169,
+        "branches": 1,
+        "quiet_days": 60
+      },
+      {
+        "name": "jevception",
+        "todos": 0,
+        "dirty_files": 135,
+        "branches": 1,
+        "quiet_days": 55
+      },
+      {
+        "name": "bis_rag",
+        "todos": 0,
+        "dirty_files": 83,
+        "branches": 1,
+        "quiet_days": 213
+      },
+      {
+        "name": "chatterbox",
+        "todos": 18,
+        "dirty_files": 56,
+        "branches": 1,
+        "quiet_days": 553
+      },
+      {
+        "name": "kagglepipe",
+        "todos": 0,
+        "dirty_files": 68,
+        "branches": 1,
+        "quiet_days": 140
+      },
+      {
+        "name": "Inference-Reliability-Engineer",
+        "todos": 0,
+        "dirty_files": 64,
+        "branches": 1,
+        "quiet_days": 65
+      },
+      {
+        "name": "continuos env",
+        "todos": 0,
+        "dirty_files": 43,
+        "branches": 3,
+        "quiet_days": 18
+      },
+      {
+        "name": "healthynked",
+        "todos": 0,
+        "dirty_files": 40,
+        "branches": 1,
+        "quiet_days": 170
+      },
+      {
+        "name": "halo-upstream",
+        "todos": 3,
+        "dirty_files": 31,
+        "branches": 2,
+        "quiet_days": 0
+      },
+      {
+        "name": "returnenv",
+        "todos": 0,
+        "dirty_files": 32,
+        "branches": 4,
+        "quiet_days": 239
+      },
+      {
+        "name": "build-with-me-buddy",
+        "todos": 0,
+        "dirty_files": 30,
+        "branches": 1,
+        "quiet_days": 411
+      },
+      {
+        "name": "RevLogiXenv",
+        "todos": 0,
+        "dirty_files": 27,
+        "branches": 3,
+        "quiet_days": 234
+      },
+      {
+        "name": "RoadCaster",
+        "todos": 0,
+        "dirty_files": 26,
+        "branches": 1,
+        "quiet_days": 172
+      },
+      {
+        "name": "_ref_my_env",
+        "todos": 0,
+        "dirty_files": 20,
+        "branches": 1,
+        "quiet_days": 239
+      },
+      {
+        "name": "ironclaw",
+        "todos": 2,
+        "dirty_files": 18,
+        "branches": 1,
+        "quiet_days": 140
+      },
+      {
+        "name": "aruncarnatictoolrea",
+        "todos": 15,
+        "dirty_files": 0,
+        "branches": 1,
+        "quiet_days": 0
+      },
+      {
+        "name": "droid council",
+        "todos": 0,
+        "dirty_files": 14,
+        "branches": 1,
+        "quiet_days": 28
+      },
+      {
+        "name": "attorneygpt",
+        "todos": 0,
+        "dirty_files": 12,
+        "branches": 1,
+        "quiet_days": 940
+      },
+      {
+        "name": "del",
+        "todos": 0,
+        "dirty_files": 9,
+        "branches": 1,
+        "quiet_days": 186
+      },
+      {
+        "name": "cat",
+        "todos": 1,
+        "dirty_files": 6,
+        "branches": 2,
+        "quiet_days": 56
+      },
+      {
+        "name": "musicgen",
+        "todos": 0,
+        "dirty_files": 7,
+        "branches": 3,
+        "quiet_days": 13
+      },
+      {
+        "name": "openenvhack",
+        "todos": 1,
+        "dirty_files": 4,
+        "branches": 2,
+        "quiet_days": 247
+      },
+      {
+        "name": "redrob",
+        "todos": 0,
+        "dirty_files": 5,
+        "branches": 2,
+        "quiet_days": 153
+      },
+      {
+        "name": "site-publish",
+        "todos": 0,
+        "dirty_files": 5,
+        "branches": 1,
+        "quiet_days": 39
+      },
+      {
+        "name": "halo-private",
+        "todos": 3,
+        "dirty_files": 0,
+        "branches": 3,
+        "quiet_days": 0
+      },
+      {
+        "name": "neathack",
+        "todos": 2,
+        "dirty_files": 1,
+        "branches": 2,
+        "quiet_days": 25
+      }
+    ],
+    "clean": [
+      {
+        "name": "exam printer repo pull",
+        "commits": 9
+      },
+      {
+        "name": "tokenbender",
+        "commits": 5
+      }
+    ],
+    "families": [
+      {
+        "theme": "env",
+        "kind": "same idea",
+        "members": [
+          "RevLogiXenv",
+          "_ref_my_env",
+          "clineopenenv",
+          "continuos env",
+          "halo-test-env",
+          "returnenv",
+          "sectionopenenv",
+          "spoken-cue-env"
+        ],
+        "git_members": [
+          "RevLogiXenv",
+          "_ref_my_env",
+          "continuos env",
+          "returnenv"
+        ]
+      },
+      {
+        "theme": "infer",
+        "kind": "same idea",
+        "members": [
+          "Infer_new",
+          "Inference Relaibbility Agent",
+          "Inference-Reliability-Engineer",
+          "infer_task"
+        ],
+        "git_members": [
+          "Inference-Reliability-Engineer"
+        ]
+      },
+      {
+        "theme": "jev",
+        "kind": "same idea",
+        "members": [
+          "audiojev",
+          "jevception",
+          "realaudiojev",
+          "smalljev"
+        ],
+        "git_members": [
+          "jevception",
+          "smalljev"
+        ]
+      },
+      {
+        "theme": "cat",
+        "kind": "same idea",
+        "members": [
+          "Cat-scratch",
+          "cat",
+          "cat-explore9341"
+        ],
+        "git_members": [
+          "cat"
+        ]
+      },
+      {
+        "theme": "cont",
+        "kind": "same idea",
+        "members": [
+          "contribute",
+          "contribute oss",
+          "contripe oss"
+        ],
+        "git_members": []
+      },
+      {
+        "theme": "hack",
+        "kind": "same idea",
+        "members": [
+          "hackerone",
+          "imchack",
+          "neathack"
+        ],
+        "git_members": [
+          "imchack",
+          "neathack"
+        ]
+      },
+      {
+        "theme": "buildwit",
+        "kind": "same idea",
+        "members": [
+          "build-with-me-buddy",
+          "build-with-me-buddy-new"
+        ],
+        "git_members": [
+          "build-with-me-buddy"
+        ]
+      },
+      {
+        "theme": "ctracker",
+        "kind": "same idea",
+        "members": [
+          "anti-metabollic-tracker",
+          "metabollic-tracker"
+        ],
+        "git_members": []
+      },
+      {
+        "theme": "droi",
+        "kind": "same idea",
+        "members": [
+          "droid council",
+          "droid sdk space"
+        ],
+        "git_members": [
+          "droid council"
+        ]
+      },
+      {
+        "theme": "eam",
+        "kind": "same idea",
+        "members": [
+          "hbeam",
+          "high beam"
+        ],
+        "git_members": []
+      }
+    ],
+    "longest_subjects": [
+      {
+        "name": "ppv",
+        "subject": "universal reducer: honest theorem + 8-clip GT-verified study - Theorem 1 corrected to absolute bound t_e in [t*-0.5/fps, t*+idle_s+0.5/fps] with fps=7 counterexample pinned by a new property test (36 in package; full suite 1435 green); GT recall pipeline (paper/scripts/gt_eval.py, class-1 filter, straddle-tail coverage): 60/60 GT crossings covered at 0.3s cadence, 68.3% aggregate at 0.4s, phase-dependence on 0305; experiments scaled to 8 clips (7 VisDrone + VIRAT, GPU runs on 0086/0137/0182/0268, idle-sweep at 0.2/0.3/0.6s, --idle-s CLI flag, sampled_times in report payload); paper rewritten (main/abstract/intro/theory/experiments/discussion/appendix, cadence sweep table, honest failure regime 0086 -312%/0137 -149%/0117 -41%, verified bib entries with DOIs); web spec sheet REV 0.6 synced; shipped report JSONs committed per convention",
+        "commits": 147
+      },
+      {
+        "name": "neathack",
+        "subject": "Self-improvement tested before trusted: nightly evolution rounds propose a playbook and a rewritten builder control policy (sandboxed, AST-checked, no sealed values), run both against the incumbent on a fixed dev benchmark, adopt only on a margin with no regression or integrity flag; code changes need human approval; canary rollback on live papers; improver strategies scored by measured gain (meta level, depth 1); referee hash-pinned per round",
+        "commits": 67
+      },
+      {
+        "name": "_ref_my_env",
+        "subject": "feat: initial AiTrade OpenEnv environment - FastAPI server with WebSocket support via openenv-core - AiTradeEnvironment with 4 tasks: trend_following, bear_defense, range_trading, macro_risk_filter - Pydantic models: AiTradeAction, AiTradeObservation, AiTradeState - LLM inference agent (inference.py) with OpenAI-compatible API support - Docker + openenv validator passing (all 3/3 checks) - .env.example for environment variable reference",
+        "commits": 13
+      }
+    ],
+    "total_folders": 100,
+    "folders_without_history": 54,
+    "census": [
+      {
+        "name": "1secimage",
+        "has_git": true,
+        "files": 4467,
+        "size": 16384,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 1888,
+          "png": 1560,
+          "json": 715,
+          "log": 105,
+          "md": 50
+        }
+      },
+      {
+        "name": "Cat-scratch",
+        "has_git": false,
+        "files": 1,
+        "size": 0,
+        "mtime": "2026-02-15",
+        "has_readme": false,
+        "kinds": {
+          "json": 1
+        }
+      },
+      {
+        "name": "Hand Gesture Accelerometer and Gyroscope Dataset (HGAG-DATA)",
+        "has_git": false,
+        "files": 7,
+        "size": 0,
+        "mtime": "2025-08-28",
+        "has_readme": false,
+        "kinds": {
+          "docx": 3,
+          "m": 1,
+          "txt": 1,
+          "pdf": 1,
+          "xlsx": 1
+        }
+      },
+      {
+        "name": "Infer_new",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-10-14",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "Inference Relaibbility Agent",
+        "has_git": false,
+        "files": 53,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 36,
+          "md": 8,
+          "example": 2,
+          "txt": 2,
+          "yaml": 2
+        }
+      },
+      {
+        "name": "Inference-Reliability-Engineer",
+        "has_git": true,
+        "files": 89,
+        "size": 4096,
+        "mtime": "2026-09-28",
+        "has_readme": true,
+        "kinds": {
+          "py": 32,
+          "sh": 14,
+          "png": 14,
+          "md": 9,
+          "json": 6
+        }
+      },
+      {
+        "name": "Inhaler coach project",
+        "has_git": false,
+        "files": 2174,
+        "size": 4096,
+        "mtime": "2026-01-25",
+        "has_readme": true,
+        "kinds": {
+          "csv": 1806,
+          "wav": 361,
+          "pkl": 3,
+          "mp4": 1,
+          "zip": 1
+        }
+      },
+      {
+        "name": "New folder",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2025-11-15",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "New folder (4)",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-06-15",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "Orbit Guardian",
+        "has_git": false,
+        "files": 1,
+        "size": 4096,
+        "mtime": "2026-10-02",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "RevLogiXenv",
+        "has_git": true,
+        "files": 42,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 24,
+          "txt": 5,
+          "md": 3,
+          "example": 1,
+          "*": 1
+        }
+      },
+      {
+        "name": "RevLogiXenv_fix",
+        "has_git": true,
+        "files": 51,
+        "size": 4096,
+        "mtime": "2026-04-12",
+        "has_readme": true,
+        "kinds": {
+          "py": 32,
+          "txt": 5,
+          "md": 3,
+          "example": 1,
+          "*": 1
+        }
+      },
+      {
+        "name": "Risk Corridor",
+        "has_git": true,
+        "files": 87,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 40,
+          "md": 19,
+          "js": 16,
+          "css": 5,
+          "txt": 2
+        }
+      },
+      {
+        "name": "RoadCaster",
+        "has_git": true,
+        "files": 22,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 8,
+          "txt": 5,
+          "*": 1,
+          "toml": 1,
+          "md": 1
+        }
+      },
+      {
+        "name": "SHARED",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-10-23",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "Tokenbar",
+        "has_git": true,
+        "files": 115,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "png": 56,
+          "tsx": 11,
+          "ts": 10,
+          "rs": 10,
+          "json": 8
+        }
+      },
+      {
+        "name": "_hf_check_latest",
+        "has_git": false,
+        "files": 1,
+        "size": 0,
+        "mtime": "2026-04-09",
+        "has_readme": false,
+        "kinds": {
+          "py": 1
+        }
+      },
+      {
+        "name": "_ref_my_env",
+        "has_git": true,
+        "files": 21,
+        "size": 4096,
+        "mtime": "2026-04-09",
+        "has_readme": true,
+        "kinds": {
+          "py": 10,
+          "example": 1,
+          "*": 1,
+          "yaml": 1,
+          "toml": 1
+        }
+      },
+      {
+        "name": "anti-metabollic-tracker",
+        "has_git": false,
+        "files": 28,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "js": 7,
+          "jsx": 7,
+          "json": 4,
+          "svg": 3,
+          "css": 2
+        }
+      },
+      {
+        "name": "aruncarnatictoolrea",
+        "has_git": true,
+        "files": 104,
+        "size": 4096,
+        "mtime": "2026-12-03",
+        "has_readme": true,
+        "kinds": {
+          "png": 23,
+          "js": 18,
+          "json": 12,
+          "mp4": 10,
+          "md": 9
+        }
+      },
+      {
+        "name": "attorneygpt",
+        "has_git": true,
+        "files": 12,
+        "size": 4096,
+        "mtime": "2026-11-05",
+        "has_readme": true,
+        "kinds": {
+          "py": 3,
+          "svg": 2,
+          "png": 1,
+          "md": 1,
+          "txt": 1
+        }
+      },
+      {
+        "name": "audiojev",
+        "has_git": false,
+        "files": 97,
+        "size": 4096,
+        "mtime": "2026-12-02",
+        "has_readme": true,
+        "kinds": {
+          "py": 32,
+          "wav": 25,
+          "json": 15,
+          "tsv": 10,
+          "md": 6
+        }
+      },
+      {
+        "name": "azimuth",
+        "has_git": false,
+        "files": 24,
+        "size": 4096,
+        "mtime": "2026-02-24",
+        "has_readme": true,
+        "kinds": {
+          "jpg": 8,
+          "png": 7,
+          "jpeg": 3,
+          "docx": 1,
+          "py": 1
+        }
+      },
+      {
+        "name": "bis_rag",
+        "has_git": true,
+        "files": 489,
+        "size": 24576,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "txt": 355,
+          "py": 60,
+          "json": 49,
+          "jsonl": 10,
+          "md": 3
+        }
+      },
+      {
+        "name": "build-with-me-buddy",
+        "has_git": true,
+        "files": 27,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 13,
+          "json": 2,
+          "yaml": 2,
+          "toml": 1,
+          "md": 1
+        }
+      },
+      {
+        "name": "build-with-me-buddy-new",
+        "has_git": true,
+        "files": 20,
+        "size": 4096,
+        "mtime": "2025-10-23",
+        "has_readme": true,
+        "kinds": {
+          "py": 6,
+          "yaml": 2,
+          "env": 1,
+          "toml": 1,
+          "md": 1
+        }
+      },
+      {
+        "name": "cat",
+        "has_git": true,
+        "files": 1174,
+        "size": 16384,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "png": 231,
+          "py": 183,
+          "svg": 71,
+          "wav": 44,
+          "mp3": 32
+        }
+      },
+      {
+        "name": "cat-explore9341",
+        "has_git": true,
+        "files": 1122,
+        "size": 8192,
+        "mtime": "2026-10-08",
+        "has_readme": true,
+        "kinds": {
+          "json": 330,
+          "py": 205,
+          "png": 198,
+          "txt": 99,
+          "svg": 71
+        }
+      },
+      {
+        "name": "chatterbox",
+        "has_git": true,
+        "files": 15,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 9,
+          "bat": 1,
+          "toml": 1,
+          "md": 1,
+          "zst": 1
+        }
+      },
+      {
+        "name": "clineopenenv",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-03-29",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "continuos env",
+        "has_git": true,
+        "files": 6000,
+        "size": 16384,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "json": 2733,
+          "md": 1620,
+          "jsonl": 722,
+          "log": 216,
+          "gz": 174
+        }
+      },
+      {
+        "name": "contribute",
+        "has_git": false,
+        "files": 392,
+        "size": 8192,
+        "mtime": "2026-10-21",
+        "has_readme": true,
+        "kinds": {
+          "old": 27,
+          "binarypb": 18,
+          "log": 15,
+          "json": 13,
+          "db": 8
+        }
+      },
+      {
+        "name": "contribute oss",
+        "has_git": false,
+        "files": 6000,
+        "size": 4096,
+        "mtime": "2026-10-21",
+        "has_readme": true,
+        "kinds": {
+          "py": 2785,
+          "php": 1232,
+          "json": 361,
+          "rs": 301,
+          "md": 266
+        }
+      },
+      {
+        "name": "contripe oss",
+        "has_git": false,
+        "files": 1,
+        "size": 0,
+        "mtime": "2026-10-21",
+        "has_readme": false,
+        "kinds": {
+          "mjs": 1
+        }
+      },
+      {
+        "name": "cozmo_assignment",
+        "has_git": true,
+        "files": 6000,
+        "size": 8192,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "json": 2988,
+          "gz": 2967,
+          "py": 33,
+          "txt": 2,
+          "log": 2
+        }
+      },
+      {
+        "name": "del",
+        "has_git": true,
+        "files": 51,
+        "size": 8192,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "pdf": 12,
+          "jsx": 7,
+          "py": 6,
+          "json": 6,
+          "csv": 5
+        }
+      },
+      {
+        "name": "deltenow",
+        "has_git": false,
+        "files": 1,
+        "size": 0,
+        "mtime": "2026-11-20",
+        "has_readme": false,
+        "kinds": {
+          "html": 1
+        }
+      },
+      {
+        "name": "droid council",
+        "has_git": true,
+        "files": 308,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "png": 84,
+          "py": 45,
+          "wav": 32,
+          "json": 25,
+          "log": 25
+        }
+      },
+      {
+        "name": "droid sdk space",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-10-21",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "enron",
+        "has_git": false,
+        "files": 6000,
+        "size": 4096,
+        "mtime": "2026-05-22",
+        "has_readme": false,
+        "kinds": {
+          "gz": 1,
+          "txt": 1
+        }
+      },
+      {
+        "name": "exam printer repo pull",
+        "has_git": true,
+        "files": 28,
+        "size": 4096,
+        "mtime": "2026-11-25",
+        "has_readme": true,
+        "kinds": {
+          "js": 15,
+          "traineddata": 2,
+          "json": 2,
+          "md": 2,
+          "html": 2
+        }
+      },
+      {
+        "name": "ext",
+        "has_git": false,
+        "files": 33,
+        "size": 0,
+        "mtime": "2026-12-03",
+        "has_readme": true,
+        "kinds": {
+          "py": 19,
+          "jpg": 3,
+          "md": 3,
+          "json": 2,
+          "png": 1
+        }
+      },
+      {
+        "name": "glm-flash-5.3-tiny",
+        "has_git": false,
+        "files": 337,
+        "size": 4096,
+        "mtime": "2026-10-10",
+        "has_readme": true,
+        "kinds": {
+          "json": 102,
+          "txt": 95,
+          "py": 53,
+          "log": 35,
+          "md": 15
+        }
+      },
+      {
+        "name": "graphrag",
+        "has_git": true,
+        "files": 501,
+        "size": 4096,
+        "mtime": "2026-05-06",
+        "has_readme": true,
+        "kinds": {
+          "py": 139,
+          "gsql": 54,
+          "tsx": 52,
+          "txt": 43,
+          "json": 33
+        }
+      },
+      {
+        "name": "guildmas",
+        "has_git": false,
+        "files": 9,
+        "size": 0,
+        "mtime": "2026-12-03",
+        "has_readme": false,
+        "kinds": {
+          "html": 2,
+          "md": 2,
+          "py": 2,
+          "json": 1,
+          "png": 1
+        }
+      },
+      {
+        "name": "hackerone",
+        "has_git": false,
+        "files": 6000,
+        "size": 4096,
+        "mtime": "2026-10-25",
+        "has_readme": true,
+        "kinds": {
+          "php": 2032,
+          "py": 990,
+          "png": 831,
+          "js": 685,
+          "jpg": 349
+        }
+      },
+      {
+        "name": "halo-private",
+        "has_git": true,
+        "files": 3184,
+        "size": 8192,
+        "mtime": "2026-12-02",
+        "has_readme": true,
+        "kinds": {
+          "py": 2392,
+          "yaml": 212,
+          "md": 178,
+          "json": 116,
+          "png": 59
+        }
+      },
+      {
+        "name": "halo-test-env",
+        "has_git": false,
+        "files": 23,
+        "size": 4096,
+        "mtime": "2026-12-03",
+        "has_readme": false,
+        "kinds": {
+          "bat": 3,
+          "tag": 1,
+          "cfg": 1,
+          "csh": 1,
+          "fish": 1
+        }
+      },
+      {
+        "name": "halo-upstream",
+        "has_git": true,
+        "files": 2974,
+        "size": 8192,
+        "mtime": "2026-12-03",
+        "has_readme": true,
+        "kinds": {
+          "py": 2346,
+          "yaml": 185,
+          "md": 177,
+          "png": 59,
+          "html": 58
+        }
+      },
+      {
+        "name": "hardwareteacher",
+        "has_git": false,
+        "files": 432,
+        "size": 4096,
+        "mtime": "2026-11-25",
+        "has_readme": true,
+        "kinds": {
+          "jpg": 294,
+          "py": 48,
+          "json": 45,
+          "log": 12,
+          "png": 9
+        }
+      },
+      {
+        "name": "hbeam",
+        "has_git": false,
+        "files": 651,
+        "size": 0,
+        "mtime": "2026-04-02",
+        "has_readme": false,
+        "kinds": {
+          "jpg": 400,
+          "txt": 250,
+          "yaml": 1
+        }
+      },
+      {
+        "name": "healthynked",
+        "has_git": true,
+        "files": 131,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 54,
+          "db": 50,
+          "json": 6,
+          "txt": 5,
+          "md": 4
+        }
+      },
+      {
+        "name": "hellacheap",
+        "has_git": false,
+        "files": 275,
+        "size": 0,
+        "mtime": "2026-10-04",
+        "has_readme": true,
+        "kinds": {
+          "jsonl": 80,
+          "py": 61,
+          "md": 44,
+          "txt": 35,
+          "json": 22
+        }
+      },
+      {
+        "name": "high beam",
+        "has_git": false,
+        "files": 2281,
+        "size": 0,
+        "mtime": "2025-10-31",
+        "has_readme": true,
+        "kinds": {
+          "txt": 1279,
+          "jpg": 999,
+          "zip": 1,
+          "yaml": 1,
+          "py": 1
+        }
+      },
+      {
+        "name": "hydradb",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-11-15",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "imc hack moved",
+        "has_git": false,
+        "files": 34,
+        "size": 0,
+        "mtime": "2026-04-14",
+        "has_readme": false,
+        "kinds": {
+          "csv": 8,
+          "png": 8,
+          "json": 6,
+          "py": 5,
+          "txt": 4
+        }
+      },
+      {
+        "name": "imchack",
+        "has_git": true,
+        "files": 530,
+        "size": 8192,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 324,
+          "csv": 52,
+          "json": 33,
+          "log": 30,
+          "zip": 24
+        }
+      },
+      {
+        "name": "infer_task",
+        "has_git": false,
+        "files": 2780,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "json": 1071,
+          "wav": 925,
+          "py": 402,
+          "md": 90,
+          "jsonl": 68
+        }
+      },
+      {
+        "name": "ironclaw",
+        "has_git": true,
+        "files": 108,
+        "size": 4096,
+        "mtime": "2026-07-17",
+        "has_readme": true,
+        "kinds": {
+          "md": 41,
+          "csv": 19,
+          "json": 14,
+          "py": 6,
+          "scad": 5
+        }
+      },
+      {
+        "name": "jevception",
+        "has_git": true,
+        "files": 967,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 622,
+          "yaml": 64,
+          "js": 60,
+          "md": 53,
+          "json": 39
+        }
+      },
+      {
+        "name": "kagglepipe",
+        "has_git": true,
+        "files": 76,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 61,
+          "md": 5,
+          "txt": 5,
+          "toml": 1,
+          "j2": 1
+        }
+      },
+      {
+        "name": "lexsi",
+        "has_git": false,
+        "files": 6000,
+        "size": 4096,
+        "mtime": "2026-11-15",
+        "has_readme": true,
+        "kinds": {
+          "py": 4405,
+          "yaml": 675,
+          "json": 457,
+          "jsonl": 111,
+          "lock": 106
+        }
+      },
+      {
+        "name": "live_translate",
+        "has_git": false,
+        "files": 4,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": false,
+        "kinds": {
+          "py": 2,
+          "bat": 1,
+          "txt": 1
+        }
+      },
+      {
+        "name": "livestreamyt",
+        "has_git": true,
+        "files": 22,
+        "size": 0,
+        "mtime": "2026-03-24",
+        "has_readme": true,
+        "kinds": {
+          "js": 12,
+          "json": 3,
+          "png": 3,
+          "css": 2,
+          "md": 1
+        }
+      },
+      {
+        "name": "manomayee",
+        "has_git": true,
+        "files": 1095,
+        "size": 28672,
+        "mtime": "2026-10-04",
+        "has_readme": true,
+        "kinds": {
+          "liquid": 312,
+          "jpg": 193,
+          "png": 114,
+          "json": 109,
+          "ps1": 104
+        }
+      },
+      {
+        "name": "marketplace",
+        "has_git": false,
+        "files": 20,
+        "size": 0,
+        "mtime": "2026-03-06",
+        "has_readme": true,
+        "kinds": {
+          "py": 8,
+          "json": 6,
+          "csv": 3,
+          "md": 1,
+          "txt": 1
+        }
+      },
+      {
+        "name": "metabollic-tracker",
+        "has_git": false,
+        "files": 15,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "js": 4,
+          "json": 2,
+          "svg": 2,
+          "css": 2,
+          "jsx": 2
+        }
+      },
+      {
+        "name": "moonshotinnlking",
+        "has_git": false,
+        "files": 84,
+        "size": 4096,
+        "mtime": "2026-12-03",
+        "has_readme": true,
+        "kinds": {
+          "py": 49,
+          "json": 14,
+          "md": 6,
+          "txt": 5,
+          "log": 4
+        }
+      },
+      {
+        "name": "musicgen",
+        "has_git": true,
+        "files": 6000,
+        "size": 4096,
+        "mtime": "2026-11-20",
+        "has_readme": true,
+        "kinds": {
+          "png": 3151,
+          "wav": 1591,
+          "flac": 641,
+          "tsv": 450,
+          "py": 54
+        }
+      },
+      {
+        "name": "myproject",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2025-11-15",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "neathack",
+        "has_git": true,
+        "files": 961,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "log": 353,
+          "md": 140,
+          "html": 115,
+          "svg": 105,
+          "py": 73
+        }
+      },
+      {
+        "name": "on_bot",
+        "has_git": false,
+        "files": 929,
+        "size": 0,
+        "mtime": "2026-10-22",
+        "has_readme": true,
+        "kinds": {
+          "png": 864,
+          "mp4": 15,
+          "mp3": 13,
+          "mjs": 8,
+          "html": 7
+        }
+      },
+      {
+        "name": "openenv-redesign",
+        "has_git": true,
+        "files": 56,
+        "size": 4096,
+        "mtime": "2026-11-05",
+        "has_readme": true,
+        "kinds": {
+          "py": 42,
+          "html": 3,
+          "3": 1,
+          "*": 1,
+          "yaml": 1
+        }
+      },
+      {
+        "name": "openenvhack",
+        "has_git": true,
+        "files": 58,
+        "size": 8192,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 41,
+          "txt": 4,
+          "html": 3,
+          "3": 1,
+          "json": 1
+        }
+      },
+      {
+        "name": "openwebui",
+        "has_git": false,
+        "files": 2,
+        "size": 0,
+        "mtime": "2026-11-26",
+        "has_readme": false,
+        "kinds": {
+          "zst": 1
+        }
+      },
+      {
+        "name": "paperci-video",
+        "has_git": false,
+        "files": 43,
+        "size": 0,
+        "mtime": "2026-10-12",
+        "has_readme": false,
+        "kinds": {
+          "wav": 14,
+          "png": 12,
+          "json": 5,
+          "md": 2,
+          "html": 2
+        }
+      },
+      {
+        "name": "portfolio",
+        "has_git": false,
+        "files": 1885,
+        "size": 0,
+        "mtime": "2026-10-05",
+        "has_readme": true,
+        "kinds": {
+          "json": 317,
+          "png": 289,
+          "js": 234,
+          "jpg": 94,
+          "txt": 68
+        }
+      },
+      {
+        "name": "ppv",
+        "has_git": true,
+        "files": 6000,
+        "size": 98304,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "json": 2132,
+          "jsonl": 579,
+          "txt": 390,
+          "mp4": 379,
+          "sqlite": 293
+        }
+      },
+      {
+        "name": "protoforge-ai",
+        "has_git": true,
+        "files": 32,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 22,
+          "txt": 3,
+          "css": 2,
+          "example": 1,
+          "md'": 1
+        }
+      },
+      {
+        "name": "rea-sourcecode",
+        "has_git": false,
+        "files": 146,
+        "size": 0,
+        "mtime": "2026-11-18",
+        "has_readme": true,
+        "kinds": {
+          "dll": 90,
+          "json": 15,
+          "py": 13,
+          "txt": 9,
+          "cs": 6
+        }
+      },
+      {
+        "name": "realaudiojev",
+        "has_git": false,
+        "files": 188,
+        "size": 0,
+        "mtime": "2026-12-02",
+        "has_readme": true,
+        "kinds": {
+          "py": 74,
+          "json": 42,
+          "wav": 30,
+          "yaml": 22,
+          "md": 6
+        }
+      },
+      {
+        "name": "redrob",
+        "has_git": true,
+        "files": 101,
+        "size": 4096,
+        "mtime": "2026-11-05",
+        "has_readme": true,
+        "kinds": {
+          "py": 54,
+          "pkl": 6,
+          "txt": 5,
+          "csv": 5,
+          "md": 4
+        }
+      },
+      {
+        "name": "release",
+        "has_git": false,
+        "files": 538,
+        "size": 0,
+        "mtime": "2026-09-24",
+        "has_readme": true,
+        "kinds": {
+          "wav": 394,
+          "json": 59,
+          "py": 45,
+          "jsonl": 22,
+          "md": 5
+        }
+      },
+      {
+        "name": "returnenv",
+        "has_git": true,
+        "files": 33,
+        "size": 4096,
+        "mtime": "2026-04-08",
+        "has_readme": true,
+        "kinds": {
+          "py": 23,
+          "*": 3,
+          "md": 2,
+          "yaml": 1,
+          "toml": 1
+        }
+      },
+      {
+        "name": "room_sim",
+        "has_git": false,
+        "files": 11,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": false,
+        "kinds": {
+          "js": 5,
+          "json": 2,
+          "png": 2,
+          "html": 1,
+          "css": 1
+        }
+      },
+      {
+        "name": "sectionopenenv",
+        "has_git": false,
+        "files": 26,
+        "size": 4096,
+        "mtime": "2026-03-29",
+        "has_readme": true,
+        "kinds": {
+          "py": 20,
+          "md": 2,
+          "*": 1,
+          "yaml": 1,
+          "txt": 1
+        }
+      },
+      {
+        "name": "siliconbricks",
+        "has_git": true,
+        "files": 63,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "ts": 21,
+          "md": 10,
+          "png": 9,
+          "tsx": 8,
+          "json": 6
+        }
+      },
+      {
+        "name": "sim2real_ather",
+        "has_git": false,
+        "files": 880,
+        "size": 4096,
+        "mtime": "2026-12-03",
+        "has_readme": true,
+        "kinds": {
+          "pt": 367,
+          "log": 86,
+          "json": 66,
+          "png": 59,
+          "mp4": 56
+        }
+      },
+      {
+        "name": "site-publish",
+        "has_git": true,
+        "files": 46,
+        "size": 4096,
+        "mtime": "2026-10-25",
+        "has_readme": false,
+        "kinds": {
+          "html": 38,
+          "jpg": 3,
+          "mp4": 3,
+          "js": 1,
+          "css": 1
+        }
+      },
+      {
+        "name": "smalljev",
+        "has_git": true,
+        "files": 5422,
+        "size": 12288,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "json": 4162,
+          "py": 485,
+          "md": 153,
+          "pt": 144,
+          "jsonl": 144
+        }
+      },
+      {
+        "name": "soccerkaggle",
+        "has_git": true,
+        "files": 330,
+        "size": 0,
+        "mtime": "2026-07-26",
+        "has_readme": true,
+        "kinds": {
+          "py": 79,
+          "png": 59,
+          "csv": 53,
+          "ipynb": 31,
+          "json": 23
+        }
+      },
+      {
+        "name": "spoken-cue-data",
+        "has_git": false,
+        "files": 2628,
+        "size": 8192,
+        "mtime": "2026-12-03",
+        "has_readme": true,
+        "kinds": {
+          "wav": 2190,
+          "json": 178,
+          "jsonl": 111,
+          "log": 59,
+          "parquet": 34
+        }
+      },
+      {
+        "name": "spoken-cue-env",
+        "has_git": false,
+        "files": 42,
+        "size": 4096,
+        "mtime": "2026-12-03",
+        "has_readme": false,
+        "kinds": {
+          "bat": 3,
+          "tag": 1,
+          "cfg": 1,
+          "12": 1,
+          "csh": 1
+        }
+      },
+      {
+        "name": "t3code",
+        "has_git": true,
+        "files": 4296,
+        "size": 8192,
+        "mtime": "2026-11-05",
+        "has_readme": true,
+        "kinds": {
+          "ts": 2988,
+          "tsx": 706,
+          "png": 91,
+          "md": 70,
+          "json": 64
+        }
+      },
+      {
+        "name": "temp",
+        "has_git": false,
+        "files": 0,
+        "size": 0,
+        "mtime": "2026-06-15",
+        "has_readme": false,
+        "kinds": {}
+      },
+      {
+        "name": "tokenbender",
+        "has_git": true,
+        "files": 370,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "json": 156,
+          "py": 101,
+          "jsonl": 51,
+          "md": 27,
+          "txt": 11
+        }
+      },
+      {
+        "name": "tradingbot",
+        "has_git": false,
+        "files": 1,
+        "size": 0,
+        "mtime": "2026-04-09",
+        "has_readme": false,
+        "kinds": {
+          "py": 1
+        }
+      },
+      {
+        "name": "trueforge",
+        "has_git": true,
+        "files": 2796,
+        "size": 8192,
+        "mtime": "2026-11-05",
+        "has_readme": true,
+        "kinds": {
+          "ts": 1737,
+          "py": 380,
+          "tsx": 371,
+          "png": 60,
+          "md": 54
+        }
+      },
+      {
+        "name": "vani assignment",
+        "has_git": false,
+        "files": 67,
+        "size": 4096,
+        "mtime": "2026-11-26",
+        "has_readme": true,
+        "kinds": {
+          "png": 24,
+          "py": 16,
+          "json": 8,
+          "md": 7,
+          "txt": 7
+        }
+      },
+      {
+        "name": "wemakedev",
+        "has_git": false,
+        "files": 4758,
+        "size": 0,
+        "mtime": "2026-11-04",
+        "has_readme": true,
+        "kinds": {
+          "ts": 1883,
+          "py": 1488,
+          "tsx": 656,
+          "md": 155,
+          "json": 140
+        }
+      }
+    ]
+  }
+}
