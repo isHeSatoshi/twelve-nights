@@ -27,7 +27,7 @@ cp -f out/card.png "out/card-${STAMP}.png" 2>/dev/null || true
 
 echo "== 4/4 publishing"
 if git rev-parse --git-dir >/dev/null 2>&1; then
-  git add -A out data scripts README.md 2>/dev/null || true
+  git add -A . 2>/dev/null || true
   if git diff --cached --quiet; then
     echo "nothing new to publish"
   else

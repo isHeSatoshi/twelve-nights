@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:57:22",
+  "generated_at": "2026-12-03T17:58:56",
   "root": "/run/media/adi/winadi/Project",
   "repos": [
     {
@@ -5104,16 +5104,16 @@
       {
         "name": "guildmas",
         "has_git": false,
-        "files": 9,
+        "files": 13,
         "size": 0,
         "mtime": "2026-12-03",
         "has_readme": false,
         "kinds": {
+          "sh": 3,
           "html": 2,
+          "png": 2,
           "md": 2,
-          "py": 2,
-          "json": 1,
-          "png": 1
+          "py": 2
         }
       },
       {

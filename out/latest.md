@@ -102,4 +102,4 @@ Three of those unversioned folders are still in progress: `spoken-cue-data`, `si
 - moonshotinnlking - 84 files, last touched 2026-12-03 (has a README)
 
 ---
-*Swept 100 folders in  on 2026-12-03 by the Factory Night Sweep.*
+*Swept 100 folders in /run/media/adi/winadi/Project on 2026-12-03 by the Factory Night Sweep.*
