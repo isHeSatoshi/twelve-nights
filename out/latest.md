@@ -1,6 +1,6 @@
-# 'Twas the Night - Night 2 (2026-12-04)
+# 'Twas the Night - Night 3 (2026-12-05)
 
-> 1,922 commits. 41 projects with a history. 101 folders on the workshop floor. 234 days of your life with a commit on them.
+> 1,922 commits. 41 projects with a history. 102 folders on the workshop floor. 234 days of your life with a commit on them.
 
 ## Tonight's headlines
 **You out-shipped your own history.** 1,668 commits in 2026 alone, against 254 in every year before it. That is 657% more than your entire previous life in code.
@@ -11,7 +11,7 @@
 
 **The long one.** 28 days without a break, ending 2026-10-13. 234 days of your life have a commit on them.
 
-**The workshop floor.** 101 project folders, 41 of them with a git history, and 54 sitting there uncommitted, unwatched, still yours.
+**The workshop floor.** 102 project folders, 41 of them with a git history, and 55 sitting there uncommitted, unwatched, still yours.
 
 ## The Twelve Days of Your Code
 
@@ -20,16 +20,16 @@ On the first day of December, your history gave to you:
 
 On the second day of December, your history gave to you:
 - 216 commits from **halo-private**
-- still warm (158 commits this month)
+- still warm (157 commits this month)
 
 On the third day of December, your history gave to you:
 - 167 commits from **halo-pr345-review**
-- still warm (109 commits this month)
+- still warm (108 commits this month)
 
 On the fourth day of December, your history gave to you:
 - 165 commits from **halo-upstream**
 - first touched **2026-08-18**
-- still warm (107 commits this month)
+- still warm (106 commits this month)
 
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
@@ -65,7 +65,7 @@ On the twelfth day of December, your history gave to you:
 - 38 commits from **manomayee**
 - first touched **2026-09-01**
 
-*On the thirteenth morning, the workshop was quiet again: 1,922 commits, 41 projects, 101 folders, and one night that was not entirely asleep.*
+*On the thirteenth morning, the workshop was quiet again: 1,922 commits, 41 projects, 102 folders, and one night that was not entirely asleep.*
 
 ## The dynasties
 
@@ -78,7 +78,7 @@ On the twelfth day of December, your history gave to you:
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
 - `jevception` - 103 changed files uncommitted, 3 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 92 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 93 days
 - `cozmo_assignment` - 25 TODOs, 22 changed files uncommitted, 3 untracked
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
@@ -100,10 +100,10 @@ On the twelfth day of December, your history gave to you:
 
 ## Tonight's quest
 
-Three of those unversioned folders are still in progress: `moonshotinnlking`, `spoken-cue-data`, `sim2real_ather`. Give one of them a `git init` tonight and it becomes part of the record.
-- moonshotinnlking - 94 files, last touched 2026-12-04 (has a README)
+Three of those unversioned folders are still in progress: `moonshotinnlking`, `realaudiojev`, `spoken-cue-data`. Give one of them a `git init` tonight and it becomes part of the record.
+- moonshotinnlking - 6000+ files, last touched 2026-12-04 (has a README)
+- realaudiojev - 809 files, last touched 2026-12-04 (has a README)
 - spoken-cue-data - 2652 files, last touched 2026-12-03 (has a README)
-- sim2real_ather - 880 files, last touched 2026-12-03 (has a README)
 
 ---
-*Swept 101 folders in /run/media/adi/winadi/Project on 2026-12-04 by the Factory Night Sweep.*
+*Swept 102 folders in /run/media/adi/winadi/Project on 2026-12-05 by the Factory Night Sweep.*
