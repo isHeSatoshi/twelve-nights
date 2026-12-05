@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 3 (2026-12-05)
+# 'Twas the Night - Night 4 (2026-12-06)
 
 > 1,922 commits. 41 projects with a history. 102 folders on the workshop floor. 234 days of your life with a commit on them.
 
@@ -78,7 +78,7 @@ On the twelfth day of December, your history gave to you:
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
 - `jevception` - 103 changed files uncommitted, 3 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 93 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 94 days
 - `cozmo_assignment` - 25 TODOs, 22 changed files uncommitted, 3 untracked
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
@@ -102,8 +102,8 @@ On the twelfth day of December, your history gave to you:
 
 Three of those unversioned folders are still in progress: `moonshotinnlking`, `realaudiojev`, `spoken-cue-data`. Give one of them a `git init` tonight and it becomes part of the record.
 - moonshotinnlking - 6000+ files, last touched 2026-12-04 (has a README)
-- realaudiojev - 809 files, last touched 2026-12-04 (has a README)
+- realaudiojev - 824 files, last touched 2026-12-04 (has a README)
 - spoken-cue-data - 2652 files, last touched 2026-12-03 (has a README)
 
 ---
-*Swept 102 folders in /run/media/adi/winadi/Project on 2026-12-05 by the Factory Night Sweep.*
+*Swept 102 folders in /run/media/adi/winadi/Project on 2026-12-06 by the Factory Night Sweep.*
