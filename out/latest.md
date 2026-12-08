@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 5 (2026-12-07)
+# 'Twas the Night - Night 6 (2026-12-08)
 
 > 1,982 commits. 42 projects with a history. 103 folders on the workshop floor. 235 days of your life with a commit on them.
 
@@ -79,7 +79,7 @@ On the twelfth day of December, your history gave to you:
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
 - `jevception` - 103 changed files uncommitted, 3 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 95 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 96 days
 - `cozmo_assignment` - 25 TODOs, 22 changed files uncommitted, 3 untracked
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
@@ -94,17 +94,17 @@ On the twelfth day of December, your history gave to you:
 ## The ghosts of the workshop
 
 - `graphrag` - 287 commits, last touched 2026-04-30 (7 months ago). Last words: *Init GraphRAG*
-- `ppv` - 147 commits, last touched 2026-09-09 (2 months ago). Last words: *Phase 1 + 2: validate the persistent-perception architecture*
+- `ppv` - 147 commits, last touched 2026-09-09 (3 months ago). Last words: *Phase 1 + 2: validate the persistent-perception architecture*
+- `cat` - 124 commits, last touched 2026-10-08 (2 months ago). Last words: *Add Getting Over It Headless Physics Server Bridge and Gymnasium RL En*
 - `Risk Corridor` - 81 commits, last touched 2026-04-24 (7 months ago). Last words: *Add .factory infrastructure, validation contract, skills, and services*
 - `trueforge` - 50 commits, last touched 2026-09-27 (2 months ago). Last words: *Version Packages (#801)*
-- `manomayee` - 38 commits, last touched 2026-09-03 (3 months ago). Last words: *Manomayee saree store — present working state*
 
 ## Tonight's quest
 
-Three of those unversioned folders are still in progress: `realaudiojev`, `moonshotinnlking`, `spoken-cue-data`. Give one of them a `git init` tonight and it becomes part of the record.
-- realaudiojev - 1227 files, last touched 2026-12-06 (has a README)
+Three of those unversioned folders are still in progress: `lexsi`, `realaudiojev`, `moonshotinnlking`. Give one of them a `git init` tonight and it becomes part of the record.
+- lexsi - 6000+ files, last touched 2026-12-07 (has a README)
+- realaudiojev - 1368 files, last touched 2026-12-07 (has a README)
 - moonshotinnlking - 6000+ files, last touched 2026-12-04 (has a README)
-- spoken-cue-data - 2652 files, last touched 2026-12-03 (has a README)
 
 ---
-*Swept 103 folders in /run/media/adi/winadi/Project on 2026-12-07 by the Factory Night Sweep.*
+*Swept 103 folders in /run/media/adi/winadi/Project on 2026-12-08 by the Factory Night Sweep.*
