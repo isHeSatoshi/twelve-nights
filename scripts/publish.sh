@@ -11,16 +11,37 @@ cd "$HERE"
 REPO="${TWELVE_NIGHTS_REPO:-isHeSatoshi/twelve-nights}"
 BRANCH="${TWELVE_NIGHTS_BRANCH:-main}"
 STAMP="$(date +%F)"
-TITLE="Night ${STAMP} - 'Twas the Night"
+TITLE="Gift Wrapping (chained) - Night ${STAMP} - 'Twas the Night"
 
 if ! command -v gh >/dev/null 2>&1; then
   echo "gh not available" >&2
   exit 1
 fi
 
+# The card is the gift wrapping; keep a copy next to the issue and push it
+# first, so the image in the issue body resolves as soon as the issue exists.
+if [[ -f out/card.png ]]; then
+  mkdir -p out/issues
+  cp -f out/card.png "out/issues/${STAMP}.png"
+  git add -f "out/issues/${STAMP}.png" >/dev/null 2>&1 || true
+  if ! git diff --cached --quiet; then
+    git commit -q -m "Gift wrap: ${STAMP}" >/dev/null 2>&1 || true
+  fi
+  git push -q origin "HEAD:refs/heads/${BRANCH}" >/dev/null 2>&1 \
+    || echo "push failed for the wrapped card" >&2
+fi
+
 BODY="$(cat out/latest.md)"
 
-EXISTING="$(gh issue list --repo "$REPO" --state all --search "\"$TITLE\" in:title" \
+# The card is the gift; show it at the top of the issue so people can see it.
+CARD_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/out/issues/${STAMP}.png"
+if [[ -f out/card.png ]]; then
+  BODY="![Night ${STAMP} card](${CARD_URL})
+
+${BODY}"
+fi
+
+EXISTING="$(gh issue list --repo "$REPO" --state all --search "\"Night ${STAMP}\" in:title" \
   --json number --limit 1 --jq '.[0].number' 2>/dev/null || true)"
 
 if [[ -n "${EXISTING:-}" && "$EXISTING" != "null" ]]; then
@@ -29,20 +50,6 @@ if [[ -n "${EXISTING:-}" && "$EXISTING" != "null" ]]; then
 else
   URL="$(gh issue create --repo "$REPO" --title "$TITLE" --body "$BODY" 2>/dev/null || true)"
   echo "created issue on ${REPO}: ${URL}"
-fi
-
-# The card is the gift wrapping; keep a copy next to the issue.
-if [[ -f out/card.png ]]; then
-  mkdir -p out/issues
-  cp -f out/card.png "out/issues/${STAMP}.png"
-  git add -f "out/issues/${STAMP}.png" >/dev/null 2>&1 || true
-  if git diff --cached --quiet; then
-    :
-  else
-    git commit -q -m "Gift wrap: ${STAMP}" >/dev/null 2>&1 || true
-  fi
-  git push -q origin "HEAD:refs/heads/${BRANCH}" >/dev/null 2>&1 \
-    || echo "push failed for the wrapped card" >&2
 fi
 
 echo "wrapped."
