@@ -3,7 +3,7 @@
 > 1,982 commits. 42 projects with a history. 103 folders on the workshop floor. 235 days of your life with a commit on them.
 
 ## Tonight's headlines
-**You out-shipped your own history.** 1,728 commits in 2026 alone, against 254 in every year before it. That is 680% more than your entire previous life in code.
+**You out-shipped your own history.** 1,728 commits in 2026 alone, against 254 in every year before it. That is 6.8x your entire previous life in code, 580% more than it.
 
 **You sign your work two ways.** `AdityaProCoder` owns 704 commits (36% of everything in the workshop), and your second name covers the rest. Two identities, one workshop.
 

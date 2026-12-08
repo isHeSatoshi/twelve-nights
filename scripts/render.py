@@ -95,10 +95,12 @@ def headlines(g: dict, repos: list[dict]) -> list[tuple[str, str]]:
     y2026 = sum(m["commits"] for m in months if m["month"].startswith("2026"))
     before = sum(m["commits"] for m in months if not m["month"].startswith("2026"))
     if y2026 > before:
+        ratio = y2026 / max(before, 1)
+        pct_more = round(100 * (y2026 - before) / max(before, 1))
         out.append((
             "You out-shipped your own history",
             f"{num(y2026)} commits in 2026 alone, against {num(before)} in every year before it. "
-            f"That is {round(100 * y2026 / max(before, 1))}% more than your entire previous life in code."))
+            f"That is {round(ratio, 1)}x your entire previous life in code, {pct_more}% more than it."))
 
     author, count = g.get("top_author", ["", 0])
     total = g.get("total_commits", 1)
