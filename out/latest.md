@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 6 (2026-12-08)
+# 'Twas the Night - Night 7 (2026-12-09)
 
 > 1,982 commits. 42 projects with a history. 103 folders on the workshop floor. 235 days of your life with a commit on them.
 
@@ -20,16 +20,16 @@ On the first day of December, your history gave to you:
 
 On the second day of December, your history gave to you:
 - 216 commits from **halo-private**
-- still warm (153 commits this month)
+- still warm (152 commits this month)
 
 On the third day of December, your history gave to you:
 - 167 commits from **halo-pr345-review**
-- still warm (104 commits this month)
+- still warm (103 commits this month)
 
 On the fourth day of December, your history gave to you:
 - 165 commits from **halo-upstream**
 - first touched **2026-08-18**
-- still warm (102 commits this month)
+- still warm (101 commits this month)
 
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
@@ -55,7 +55,6 @@ On the ninth day of December, your history gave to you:
 On the tenth day of December, your history gave to you:
 - 67 commits from **neathack**
 - first touched **2026-10-11**
-- still warm (1 commit this month)
 
 On the eleventh day of December, your history gave to you:
 - 60 commits from **anthropochrony-paper-revision**
@@ -78,8 +77,8 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `jevception` - 103 changed files uncommitted, 3 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 96 days
+- `jevception` - 103 changed files uncommitted, 3 untracked, quiet 61 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 97 days
 - `cozmo_assignment` - 25 TODOs, 22 changed files uncommitted, 3 untracked
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
@@ -95,16 +94,16 @@ On the twelfth day of December, your history gave to you:
 
 - `graphrag` - 287 commits, last touched 2026-04-30 (7 months ago). Last words: *Init GraphRAG*
 - `ppv` - 147 commits, last touched 2026-09-09 (3 months ago). Last words: *Phase 1 + 2: validate the persistent-perception architecture*
+- `jevception` - 126 commits, last touched 2026-10-09 (2 months ago). Last words: *feat: Initial research release of Visual System One (Jevception)*
 - `cat` - 124 commits, last touched 2026-10-08 (2 months ago). Last words: *Add Getting Over It Headless Physics Server Bridge and Gymnasium RL En*
 - `Risk Corridor` - 81 commits, last touched 2026-04-24 (7 months ago). Last words: *Add .factory infrastructure, validation contract, skills, and services*
-- `trueforge` - 50 commits, last touched 2026-09-27 (2 months ago). Last words: *Version Packages (#801)*
 
 ## Tonight's quest
 
 Three of those unversioned folders are still in progress: `lexsi`, `realaudiojev`, `moonshotinnlking`. Give one of them a `git init` tonight and it becomes part of the record.
 - lexsi - 6000+ files, last touched 2026-12-07 (has a README)
-- realaudiojev - 1368 files, last touched 2026-12-07 (has a README)
+- realaudiojev - 1420 files, last touched 2026-12-07 (has a README)
 - moonshotinnlking - 6000+ files, last touched 2026-12-04 (has a README)
 
 ---
-*Swept 103 folders in /run/media/adi/winadi/Project on 2026-12-08 by the Factory Night Sweep.*
+*Swept 103 folders in /run/media/adi/winadi/Project on 2026-12-09 by the Factory Night Sweep.*
