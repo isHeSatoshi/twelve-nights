@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:44:04",
+  "generated_at": "2026-12-10T11:06:24",
   "root": "/run/media/adi/winadi/Project",
   "repos": [
     {
@@ -1622,13 +1622,17 @@
       "owner": "whitecircle",
       "remote_repo": "halo",
       "is_mine": false,
-      "commits": 167,
+      "commits": 213,
       "first": "2026-08-18",
-      "last": "2026-12-03",
-      "active_days": 50,
-      "busiest_day": "2026-11-30",
+      "last": "2026-12-09",
+      "active_days": 54,
+      "busiest_day": "2026-12-04",
       "commits_by_date": {
-        "2026-12-03": 5,
+        "2026-12-09": 2,
+        "2026-12-06": 6,
+        "2026-12-05": 6,
+        "2026-12-04": 24,
+        "2026-12-03": 13,
         "2026-12-02": 5,
         "2026-12-01": 8,
         "2026-11-30": 22,
@@ -1680,50 +1684,50 @@
         "2026-08-18": 6
       },
       "commits_by_month": {
-        "2026-12": 18,
+        "2026-12": 64,
         "2026-11": 92,
         "2026-10": 15,
         "2026-09": 34,
         "2026-08": 8
       },
       "commits_by_hour": {
-        "0": 2,
-        "1": 6,
-        "2": 1,
-        "3": 7,
-        "5": 3,
-        "6": 1,
+        "0": 6,
+        "1": 8,
+        "2": 4,
+        "3": 9,
+        "5": 4,
+        "6": 2,
         "7": 1,
         "8": 1,
         "9": 2,
-        "10": 5,
-        "11": 4,
+        "10": 6,
+        "11": 5,
         "12": 4,
         "13": 3,
         "14": 3,
         "15": 20,
         "16": 17,
-        "17": 16,
+        "17": 23,
         "18": 16,
-        "19": 7,
-        "20": 11,
-        "21": 12,
-        "22": 11,
-        "23": 14
+        "19": 13,
+        "20": 19,
+        "21": 14,
+        "22": 18,
+        "23": 15
       },
       "commits_by_weekday": {
         "0": 46,
         "1": 23,
-        "2": 24,
-        "3": 17,
-        "4": 18,
-        "5": 11,
-        "6": 28
+        "2": 26,
+        "3": 25,
+        "4": 42,
+        "5": 17,
+        "6": 34
       },
       "authors": [
         {
           "name": "Sergei Bratchikov",
-          "commits": 65
+          "commits": 92
         },
         {
           "name": "Kevin Li",
@@ -1735,28 +1739,28 @@
         },
         {
           "name": "dependabot[bot]",
-          "commits": 7
+          "commits": 9
         },
         {
-          "name": "Denis Shilov",
-          "commits": 6
+          "name": "Aleks Shteinman",
+          "commits": 8
         }
       ],
-      "recent_7d": 10,
-      "recent_30d": 103,
-      "recent_90d": 151,
+      "recent_7d": 51,
+      "recent_30d": 149,
+      "recent_90d": 196,
       "todos": 3,
       "todo_samples": [
         "HEAD: 207:        \"The reply's code leaves parts of the requested functionality unimplemented, as TODO comments, pla",
         "HEAD: 493:- A leftover: `as an AI`, `[Your Name]`, `TODO`, `TBD`, and a line that is one upper-case name, such as",
-        "HEAD: 63:        # FIXME: if gate weight is updated at runtime (e.g. expert rebalancing), _weight_fp32 must be inval"
+        "HEAD: 66:        # FIXME: if gate weight is updated at runtime (e.g. expert rebalancing), _weight_fp32 must be inval"
       ],
-      "dirty_files": 3,
+      "dirty_files": 0,
       "untracked": 0,
       "branches": [
         {
-          "name": "(no branch)",
-          "last": "2026-12-03"
+          "name": "pr345-merge-main",
+          "last": "2026-12-09"
         },
         {
           "name": "feature/audio-rows",
@@ -1767,15 +1771,15 @@
           "last": "2026-12-03"
         }
       ],
-      "tracked_files": 3193,
+      "tracked_files": 3358,
       "extensions": {
-        "py": 2518,
-        "md": 204,
-        "yaml": 186,
+        "py": 2635,
+        "yaml": 219,
+        "md": 207,
         "png": 59,
         "html": 58,
-        "json": 41,
-        "jinja": 30,
+        "json": 44,
+        "jinja": 36,
         "sh": 20
       },
       "last_subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit",
@@ -1910,9 +1914,9 @@
           "commits": 23
         }
       ],
-      "recent_7d": 30,
+      "recent_7d": 7,
       "recent_30d": 152,
-      "recent_90d": 200,
+      "recent_90d": 199,
       "todos": 3,
       "todo_samples": [
         "HEAD: 207:        \"The reply's code leaves parts of the requested functionality unimplemented, as TODO comments, pla",
@@ -2077,9 +2081,9 @@
           "commits": 6
         }
       ],
-      "recent_7d": 8,
+      "recent_7d": 2,
       "recent_30d": 101,
-      "recent_90d": 149,
+      "recent_90d": 148,
       "todos": 3,
       "todo_samples": [
         "HEAD: 207:        \"The reply's code leaves parts of the requested functionality unimplemented, as TODO comments, pla",
@@ -2089,6 +2093,10 @@
       "dirty_files": 41,
       "untracked": 0,
       "branches": [
+        {
+          "name": "pr345-merge-main",
+          "last": "2026-12-09"
+        },
         {
           "name": "feature/audio-rows",
           "last": "2026-12-03"
@@ -3534,12 +3542,12 @@
     }
   ],
   "globals": {
-    "total_commits": 1982,
+    "total_commits": 2028,
     "total_projects": 42,
     "own_projects": 23,
-    "active_days": 235,
+    "active_days": 239,
     "first_commit": "2024-03-03",
-    "last_commit": "2026-12-03",
+    "last_commit": "2026-12-09",
     "top_author": [
       "AdityaProCoder",
       704
@@ -3555,7 +3563,7 @@
       ],
       [
         "Sergei Bratchikov",
-        190
+        217
       ],
       [
         "ishesatoshi",
@@ -3663,43 +3671,43 @@
       },
       {
         "month": "2026-12",
-        "commits": 103
+        "commits": 149
       }
     ],
     "by_hour": {
-      "0": 91,
-      "1": 77,
-      "2": 35,
-      "3": 43,
+      "0": 95,
+      "1": 79,
+      "2": 38,
+      "3": 45,
       "4": 17,
-      "5": 29,
-      "6": 26,
+      "5": 30,
+      "6": 27,
       "7": 28,
       "8": 31,
       "9": 65,
-      "10": 88,
-      "11": 114,
+      "10": 89,
+      "11": 115,
       "12": 120,
       "13": 123,
       "14": 98,
       "15": 141,
       "16": 132,
-      "17": 125,
+      "17": 132,
       "18": 134,
-      "19": 77,
-      "20": 86,
-      "21": 115,
-      "22": 87,
-      "23": 100
+      "19": 83,
+      "20": 94,
+      "21": 117,
+      "22": 94,
+      "23": 101
     },
     "by_weekday": {
       "0": 378,
       "1": 286,
-      "2": 308,
-      "3": 256,
-      "4": 286,
-      "5": 177,
-      "6": 291
+      "2": 310,
+      "3": 264,
+      "4": 310,
+      "5": 183,
+      "6": 297
     },
     "commits_by_date": {
       "2026-10-04": 93,
@@ -3721,7 +3729,7 @@
       "2026-11-14": 39,
       "2026-11-11": 15,
       "2026-11-10": 9,
-      "2026-12-03": 17,
+      "2026-12-03": 25,
       "2024-05-07": 6,
       "2024-03-03": 8,
       "2026-05-04": 9,
@@ -3856,6 +3864,10 @@
       "2025-06-11": 1,
       "2025-06-06": 1,
       "2025-06-04": 3,
+      "2026-12-09": 2,
+      "2026-12-06": 6,
+      "2026-12-05": 6,
+      "2026-12-04": 24,
       "2026-12-02": 34,
       "2026-12-01": 52,
       "2026-11-30": 67,
@@ -3977,21 +3989,21 @@
       },
       {
         "name": "halo-pr345-review",
-        "commits": 167,
-        "last": "2026-12-03",
+        "commits": 213,
+        "last": "2026-12-09",
         "first": "2026-08-18",
         "extensions": {
-          "py": 2518,
-          "md": 204,
-          "yaml": 186,
+          "py": 2635,
+          "yaml": 219,
+          "md": 207,
           "png": 59,
           "html": 58,
-          "json": 41,
-          "jinja": 30,
+          "json": 44,
+          "jinja": 36,
           "sh": 20
         },
         "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit",
-        "recent_30d": 103
+        "recent_30d": 149
       },
       {
         "name": "halo-upstream",
@@ -4161,161 +4173,161 @@
         "name": "graphrag",
         "commits": 287,
         "last": "2026-04-30",
-        "quiet_days": 223,
+        "quiet_days": 224,
         "subject": "Init GraphRAG"
       },
       {
         "name": "ppv",
         "commits": 147,
         "last": "2026-09-09",
-        "quiet_days": 91,
+        "quiet_days": 92,
         "subject": "Phase 1 + 2: validate the persistent-perception architecture"
       },
       {
         "name": "jevception",
         "commits": 126,
         "last": "2026-10-09",
-        "quiet_days": 61,
+        "quiet_days": 62,
         "subject": "feat: Initial research release of Visual System One (Jevception)"
       },
       {
         "name": "cat",
         "commits": 124,
         "last": "2026-10-08",
-        "quiet_days": 62,
+        "quiet_days": 63,
         "subject": "Add Getting Over It Headless Physics Server Bridge and Gymnasium RL Environment"
       },
       {
         "name": "Risk Corridor",
         "commits": 81,
         "last": "2026-04-24",
-        "quiet_days": 229,
+        "quiet_days": 230,
         "subject": "Add .factory infrastructure, validation contract, skills, and services"
       },
       {
         "name": "trueforge",
         "commits": 50,
         "last": "2026-09-27",
-        "quiet_days": 73,
+        "quiet_days": 74,
         "subject": "Version Packages (#801)"
       },
       {
         "name": "manomayee",
         "commits": 38,
         "last": "2026-09-03",
-        "quiet_days": 97,
+        "quiet_days": 98,
         "subject": "Manomayee saree store \u2014 present working state"
       },
       {
         "name": "returnenv",
         "commits": 33,
         "last": "2026-04-08",
-        "quiet_days": 245,
+        "quiet_days": 246,
         "subject": "Initial commit: AutonomousReturns-v0 POMDP reverse-logistics environment"
       },
       {
         "name": "bis_rag",
         "commits": 32,
         "last": "2026-05-04",
-        "quiet_days": 219,
+        "quiet_days": 220,
         "subject": "BIS Standards RAG pipeline - complete hackathon-ready system"
       },
       {
         "name": "RevLogiXenv",
         "commits": 29,
         "last": "2026-04-13",
-        "quiet_days": 240,
+        "quiet_days": 241,
         "subject": "Initial commit rough"
       },
       {
         "name": "Inference-Reliability-Engineer",
         "commits": 21,
         "last": "2026-09-29",
-        "quiet_days": 71,
+        "quiet_days": 72,
         "subject": "Inference Firefighter: agent that diagnoses and fixes degraded vLLM inference on TrueForge"
       },
       {
         "name": "redrob",
         "commits": 20,
         "last": "2026-07-03",
-        "quiet_days": 159,
+        "quiet_days": 160,
         "subject": "Redrob India Runs \u2014 Candidate Intelligence Engine: 9-stage pipeline, 2,617 LOC, validated submission"
       },
       {
         "name": "openenvhack",
         "commits": 16,
         "last": "2026-03-31",
-        "quiet_days": 253,
+        "quiet_days": 254,
         "subject": "Initial commit: OpenEnv procurement hackathon submission"
       },
       {
         "name": "kagglepipe",
         "commits": 16,
         "last": "2026-07-16",
-        "quiet_days": 146,
+        "quiet_days": 147,
         "subject": "Initial commit"
       },
       {
         "name": "attorneygpt",
         "commits": 14,
         "last": "2024-05-07",
-        "quiet_days": 946,
+        "quiet_days": 947,
         "subject": "initial commit"
       },
       {
         "name": "_ref_my_env",
         "commits": 13,
         "last": "2026-04-08",
-        "quiet_days": 245,
+        "quiet_days": 246,
         "subject": "feat: initial AiTrade OpenEnv environment - FastAPI server with WebSocket support via openenv-core - AiTradeEnvironment with 4 tasks: trend_following, bear_defense, range_trading, macro_risk_filter - Pydantic models: AiTradeAction, AiTradeObservation, AiTradeState - LLM inference agent (inference.py) with OpenAI-compatible API support - Docker + openenv validator passing (all 3/3 checks) - .env.example for environment variable reference"
       },
       {
         "name": "del",
         "commits": 9,
         "last": "2026-05-31",
-        "quiet_days": 192,
+        "quiet_days": 193,
         "subject": "feat: Initial commit of Karnsheet Admissions Explorer app with Multi-City filter, dynamic Liquid Glass UI, tab state preservation, and visual data grid"
       },
       {
         "name": "build-with-me-buddy",
         "commits": 7,
         "last": "2025-10-18",
-        "quiet_days": 417,
+        "quiet_days": 418,
         "subject": "Phase 1 working. Agent 2 onwards Launching"
       },
       {
         "name": "RoadCaster",
         "commits": 6,
         "last": "2026-06-14",
-        "quiet_days": 178,
+        "quiet_days": 179,
         "subject": "Initial commit"
       },
       {
         "name": "1secimage",
         "commits": 6,
         "last": "2026-10-04",
-        "quiet_days": 66,
+        "quiet_days": 67,
         "subject": "localbanana: Qwen-Image-2.1 in under two seconds on a 16GB consumer GPU"
       },
       {
         "name": "chatterbox",
         "commits": 4,
         "last": "2025-05-29",
-        "quiet_days": 559,
+        "quiet_days": 560,
         "subject": "init"
       },
       {
         "name": "livestreamyt",
         "commits": 3,
         "last": "2026-03-24",
-        "quiet_days": 260,
+        "quiet_days": 261,
         "subject": "UI Working. Sync now autoplay and adaptive mode not working."
       },
       {
         "name": "ironclaw",
         "commits": 3,
         "last": "2026-07-16",
-        "quiet_days": 146,
+        "quiet_days": 147,
         "subject": "feat: add IronClaw hardware engineering workflow"
       }
     ],
@@ -4329,9 +4341,9 @@
       },
       {
         "name": "halo-pr345-review",
-        "commits": 167,
-        "recent": 103,
-        "last": "2026-12-03",
+        "commits": 213,
+        "recent": 149,
+        "last": "2026-12-09",
         "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit"
       },
       {
@@ -4384,7 +4396,7 @@
         "dirty_files": 103,
         "untracked": 3,
         "branches": 1,
-        "quiet_days": 61
+        "quiet_days": 62
       },
       {
         "name": "manomayee",
@@ -4392,7 +4404,7 @@
         "dirty_files": 49,
         "untracked": 124,
         "branches": 1,
-        "quiet_days": 97
+        "quiet_days": 98
       },
       {
         "name": "cozmo_assignment",
@@ -4400,15 +4412,15 @@
         "dirty_files": 22,
         "untracked": 3,
         "branches": 1,
-        "quiet_days": 42
+        "quiet_days": 43
       },
       {
         "name": "halo-upstream",
         "todos": 3,
         "dirty_files": 41,
         "untracked": 0,
-        "branches": 2,
-        "quiet_days": 6
+        "branches": 3,
+        "quiet_days": 7
       },
       {
         "name": "continuos env",
@@ -4416,7 +4428,7 @@
         "dirty_files": 27,
         "untracked": 15,
         "branches": 3,
-        "quiet_days": 24
+        "quiet_days": 25
       },
       {
         "name": "graphrag",
@@ -4424,7 +4436,7 @@
         "dirty_files": 1,
         "untracked": 0,
         "branches": 1,
-        "quiet_days": 223
+        "quiet_days": 224
       },
       {
         "name": "trueforge",
@@ -4432,7 +4444,7 @@
         "dirty_files": 0,
         "untracked": 6,
         "branches": 1,
-        "quiet_days": 73
+        "quiet_days": 74
       },
       {
         "name": "chatterbox",
@@ -4440,7 +4452,7 @@
         "dirty_files": 0,
         "untracked": 2,
         "branches": 1,
-        "quiet_days": 559
+        "quiet_days": 560
       },
       {
         "name": "ironclaw",
@@ -4448,7 +4460,7 @@
         "dirty_files": 11,
         "untracked": 7,
         "branches": 1,
-        "quiet_days": 146
+        "quiet_days": 147
       },
       {
         "name": "healthynked",
@@ -4456,7 +4468,7 @@
         "dirty_files": 12,
         "untracked": 19,
         "branches": 1,
-        "quiet_days": 176
+        "quiet_days": 177
       },
       {
         "name": "droid council",
@@ -4464,7 +4476,7 @@
         "dirty_files": 8,
         "untracked": 0,
         "branches": 1,
-        "quiet_days": 34
+        "quiet_days": 35
       },
       {
         "name": "build-with-me-buddy",
@@ -4472,7 +4484,7 @@
         "dirty_files": 7,
         "untracked": 5,
         "branches": 1,
-        "quiet_days": 417
+        "quiet_days": 418
       },
       {
         "name": "smalljev",
@@ -4480,7 +4492,7 @@
         "dirty_files": 7,
         "untracked": 168,
         "branches": 1,
-        "quiet_days": 62
+        "quiet_days": 63
       },
       {
         "name": "t3code",
@@ -4488,7 +4500,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 1,
-        "quiet_days": 82
+        "quiet_days": 83
       },
       {
         "name": "Risk Corridor",
@@ -4496,15 +4508,7 @@
         "dirty_files": 5,
         "untracked": 2,
         "branches": 1,
-        "quiet_days": 229
-      },
-      {
-        "name": "halo-pr345-review",
-        "todos": 3,
-        "dirty_files": 3,
-        "untracked": 0,
-        "branches": 3,
-        "quiet_days": 6
+        "quiet_days": 230
       },
       {
         "name": "attorneygpt",
@@ -4512,7 +4516,15 @@
         "dirty_files": 5,
         "untracked": 1,
         "branches": 1,
-        "quiet_days": 946
+        "quiet_days": 947
+      },
+      {
+        "name": "halo-pr345-review",
+        "todos": 3,
+        "dirty_files": 0,
+        "untracked": 0,
+        "branches": 3,
+        "quiet_days": 1
       },
       {
         "name": "halo-private",
@@ -4520,7 +4532,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 3,
-        "quiet_days": 6
+        "quiet_days": 7
       },
       {
         "name": "neathack",
@@ -4528,7 +4540,7 @@
         "dirty_files": 0,
         "untracked": 1,
         "branches": 2,
-        "quiet_days": 31
+        "quiet_days": 32
       },
       {
         "name": "openenvhack",
@@ -4536,7 +4548,7 @@
         "dirty_files": 1,
         "untracked": 3,
         "branches": 2,
-        "quiet_days": 253
+        "quiet_days": 254
       },
       {
         "name": "ppv",
@@ -4544,7 +4556,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 3,
-        "quiet_days": 91
+        "quiet_days": 92
       },
       {
         "name": "cat",
@@ -4552,7 +4564,7 @@
         "dirty_files": 0,
         "untracked": 1,
         "branches": 2,
-        "quiet_days": 62
+        "quiet_days": 63
       }
     ],
     "clean": [
@@ -4783,8 +4795,8 @@
         "commits": 13
       }
     ],
-    "total_folders": 103,
-    "folders_without_history": 55,
+    "total_folders": 104,
+    "folders_without_history": 56,
     "census": [
       {
         "name": "1secimage",
@@ -4990,6 +5002,17 @@
           "ts": 10,
           "rs": 10,
           "json": 8
+        }
+      },
+      {
+        "name": "__pycache__",
+        "has_git": false,
+        "files": 2,
+        "size": 0,
+        "mtime": "2026-12-10",
+        "has_readme": false,
+        "kinds": {
+          "pyc": 2
         }
       },
       {
@@ -5412,14 +5435,14 @@
       {
         "name": "guildmas",
         "has_git": false,
-        "files": 35,
+        "files": 39,
         "size": 0,
         "mtime": "2026-12-03",
         "has_readme": true,
         "kinds": {
-          "png": 13,
-          "md": 8,
-          "html": 7,
+          "png": 15,
+          "md": 9,
+          "html": 8,
           "sh": 3,
           "py": 2
         }
@@ -5442,14 +5465,14 @@
       {
         "name": "halo-pr345-review",
         "has_git": true,
-        "files": 2976,
+        "files": 3120,
         "size": 8192,
-        "mtime": "2026-12-03",
+        "mtime": "2026-12-09",
         "has_readme": true,
         "kinds": {
-          "py": 2347,
-          "yaml": 185,
-          "md": 177,
+          "py": 2445,
+          "yaml": 218,
+          "md": 178,
           "png": 59,
           "html": 58
         }
@@ -5947,14 +5970,14 @@
       {
         "name": "realaudiojev",
         "has_git": false,
-        "files": 1420,
+        "files": 1448,
         "size": 4096,
         "mtime": "2026-12-07",
         "has_readme": true,
         "kinds": {
-          "py": 730,
-          "json": 177,
-          "png": 122,
+          "py": 736,
+          "json": 183,
+          "png": 124,
           "md": 83,
           "yaml": 64
         }
