@@ -27,8 +27,18 @@ if [[ -f out/card.png ]]; then
   if ! git diff --cached --quiet; then
     git commit -q -m "Gift wrap: ${STAMP}" >/dev/null 2>&1 || true
   fi
-  git push -q origin "HEAD:refs/heads/${BRANCH}" >/dev/null 2>&1 \
-    || echo "push failed for the wrapped card" >&2
+  # A global credential.helper may point at a gh path that no longer exists
+  # after an upgrade, so resolve the installed gh and offer it as a fallback.
+  GH_BIN="$(command -v gh || true)"
+  if [[ -n "$GH_BIN" ]]; then
+    git -c "credential.https://github.com.helper=!${GH_BIN} auth git-credential" \
+        -c "credential.https://gist.github.com.helper=!${GH_BIN} auth git-credential" \
+        push -q origin "HEAD:refs/heads/${BRANCH}" >/dev/null 2>&1 \
+      || echo "push failed for the wrapped card" >&2
+  else
+    git push -q origin "HEAD:refs/heads/${BRANCH}" >/dev/null 2>&1 \
+      || echo "push failed for the wrapped card" >&2
+  fi
 fi
 
 BODY="$(cat out/latest.md)"
