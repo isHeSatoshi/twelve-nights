@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:15:42",
+  "generated_at": "2026-12-14T10:25:19",
   "root": "/run/media/adi/winadi/Project",
   "repos": [
     {
@@ -1152,7 +1152,7 @@
         }
       ],
       "recent_7d": 0,
-      "recent_30d": 44,
+      "recent_30d": 35,
       "recent_90d": 44,
       "todos": 0,
       "todo_samples": [],
@@ -1801,7 +1801,7 @@
           "commits": 8
         }
       ],
-      "recent_7d": 10,
+      "recent_7d": 4,
       "recent_30d": 149,
       "recent_90d": 196,
       "todos": 3,
@@ -4107,7 +4107,7 @@
           "tex": 10
         },
         "subject": "Initial commit: Grounded Continual Learning (GCL) framework and Qwen3.5-2B benchmark results",
-        "recent_30d": 44
+        "recent_30d": 35
       },
       {
         "name": "ppv",
@@ -4241,161 +4241,161 @@
         "name": "graphrag",
         "commits": 287,
         "last": "2026-04-30",
-        "quiet_days": 227,
+        "quiet_days": 228,
         "subject": "Init GraphRAG"
       },
       {
         "name": "ppv",
         "commits": 147,
         "last": "2026-09-09",
-        "quiet_days": 95,
+        "quiet_days": 96,
         "subject": "Phase 1 + 2: validate the persistent-perception architecture"
       },
       {
         "name": "jevception",
         "commits": 126,
         "last": "2026-10-09",
-        "quiet_days": 65,
+        "quiet_days": 66,
         "subject": "feat: Initial research release of Visual System One (Jevception)"
       },
       {
         "name": "cat",
         "commits": 124,
         "last": "2026-10-08",
-        "quiet_days": 66,
+        "quiet_days": 67,
         "subject": "Add Getting Over It Headless Physics Server Bridge and Gymnasium RL Environment"
       },
       {
         "name": "Risk Corridor",
         "commits": 81,
         "last": "2026-04-24",
-        "quiet_days": 233,
+        "quiet_days": 234,
         "subject": "Add .factory infrastructure, validation contract, skills, and services"
       },
       {
         "name": "trueforge",
         "commits": 50,
         "last": "2026-09-27",
-        "quiet_days": 77,
+        "quiet_days": 78,
         "subject": "Version Packages (#801)"
       },
       {
         "name": "manomayee",
         "commits": 38,
         "last": "2026-09-03",
-        "quiet_days": 101,
+        "quiet_days": 102,
         "subject": "Manomayee saree store \u2014 present working state"
       },
       {
         "name": "returnenv",
         "commits": 33,
         "last": "2026-04-08",
-        "quiet_days": 249,
+        "quiet_days": 250,
         "subject": "Initial commit: AutonomousReturns-v0 POMDP reverse-logistics environment"
       },
       {
         "name": "bis_rag",
         "commits": 32,
         "last": "2026-05-04",
-        "quiet_days": 223,
+        "quiet_days": 224,
         "subject": "BIS Standards RAG pipeline - complete hackathon-ready system"
       },
       {
         "name": "RevLogiXenv",
         "commits": 29,
         "last": "2026-04-13",
-        "quiet_days": 244,
+        "quiet_days": 245,
         "subject": "Initial commit rough"
       },
       {
         "name": "Inference-Reliability-Engineer",
         "commits": 21,
         "last": "2026-09-29",
-        "quiet_days": 75,
+        "quiet_days": 76,
         "subject": "Inference Firefighter: agent that diagnoses and fixes degraded vLLM inference on TrueForge"
       },
       {
         "name": "redrob",
         "commits": 20,
         "last": "2026-07-03",
-        "quiet_days": 163,
+        "quiet_days": 164,
         "subject": "Redrob India Runs \u2014 Candidate Intelligence Engine: 9-stage pipeline, 2,617 LOC, validated submission"
       },
       {
         "name": "openenvhack",
         "commits": 16,
         "last": "2026-03-31",
-        "quiet_days": 257,
+        "quiet_days": 258,
         "subject": "Initial commit: OpenEnv procurement hackathon submission"
       },
       {
         "name": "kagglepipe",
         "commits": 16,
         "last": "2026-07-16",
-        "quiet_days": 150,
+        "quiet_days": 151,
         "subject": "Initial commit"
       },
       {
         "name": "attorneygpt",
         "commits": 14,
         "last": "2024-05-07",
-        "quiet_days": 950,
+        "quiet_days": 951,
         "subject": "initial commit"
       },
       {
         "name": "_ref_my_env",
         "commits": 13,
         "last": "2026-04-08",
-        "quiet_days": 249,
+        "quiet_days": 250,
         "subject": "feat: initial AiTrade OpenEnv environment - FastAPI server with WebSocket support via openenv-core - AiTradeEnvironment with 4 tasks: trend_following, bear_defense, range_trading, macro_risk_filter - Pydantic models: AiTradeAction, AiTradeObservation, AiTradeState - LLM inference agent (inference.py) with OpenAI-compatible API support - Docker + openenv validator passing (all 3/3 checks) - .env.example for environment variable reference"
       },
       {
         "name": "del",
         "commits": 9,
         "last": "2026-05-31",
-        "quiet_days": 196,
+        "quiet_days": 197,
         "subject": "feat: Initial commit of Karnsheet Admissions Explorer app with Multi-City filter, dynamic Liquid Glass UI, tab state preservation, and visual data grid"
       },
       {
         "name": "build-with-me-buddy",
         "commits": 7,
         "last": "2025-10-18",
-        "quiet_days": 421,
+        "quiet_days": 422,
         "subject": "Phase 1 working. Agent 2 onwards Launching"
       },
       {
         "name": "RoadCaster",
         "commits": 6,
         "last": "2026-06-14",
-        "quiet_days": 182,
+        "quiet_days": 183,
         "subject": "Initial commit"
       },
       {
         "name": "1secimage",
         "commits": 6,
         "last": "2026-10-04",
-        "quiet_days": 70,
+        "quiet_days": 71,
         "subject": "localbanana: Qwen-Image-2.1 in under two seconds on a 16GB consumer GPU"
       },
       {
         "name": "chatterbox",
         "commits": 4,
         "last": "2025-05-29",
-        "quiet_days": 563,
+        "quiet_days": 564,
         "subject": "init"
       },
       {
         "name": "livestreamyt",
         "commits": 3,
         "last": "2026-03-24",
-        "quiet_days": 264,
+        "quiet_days": 265,
         "subject": "UI Working. Sync now autoplay and adaptive mode not working."
       },
       {
         "name": "ironclaw",
         "commits": 3,
         "last": "2026-07-16",
-        "quiet_days": 150,
+        "quiet_days": 151,
         "subject": "feat: add IronClaw hardware engineering workflow"
       }
     ],
@@ -4422,18 +4422,18 @@
         "subject": "Halo 1.0.0 \u2014 HuggingFace-native LLM/VLM alignment toolkit"
       },
       {
-        "name": "continuos env",
-        "commits": 152,
-        "recent": 44,
-        "last": "2026-11-15",
-        "subject": "Initial commit: Grounded Continual Learning (GCL) framework and Qwen3.5-2B benchmark results"
-      },
-      {
         "name": "anthropochrony-paper-revision",
         "commits": 60,
         "recent": 42,
         "last": "2026-11-16",
         "subject": "Implementation checkpoint: gates G0-G3, base measurement, estimate and training pipeline"
+      },
+      {
+        "name": "continuos env",
+        "commits": 152,
+        "recent": 35,
+        "last": "2026-11-15",
+        "subject": "Initial commit: Grounded Continual Learning (GCL) framework and Qwen3.5-2B benchmark results"
       },
       {
         "name": "musicgen",
@@ -4471,7 +4471,7 @@
         "dirty_files": 108,
         "untracked": 11,
         "branches": 1,
-        "quiet_days": 65
+        "quiet_days": 66
       },
       {
         "name": "cozmo_assignment",
@@ -4479,7 +4479,7 @@
         "dirty_files": 35,
         "untracked": 10,
         "branches": 1,
-        "quiet_days": 46
+        "quiet_days": 47
       },
       {
         "name": "manomayee",
@@ -4487,7 +4487,7 @@
         "dirty_files": 49,
         "untracked": 124,
         "branches": 1,
-        "quiet_days": 101
+        "quiet_days": 102
       },
       {
         "name": "halo-upstream",
@@ -4495,7 +4495,7 @@
         "dirty_files": 41,
         "untracked": 0,
         "branches": 3,
-        "quiet_days": 10
+        "quiet_days": 11
       },
       {
         "name": "continuos env",
@@ -4503,7 +4503,7 @@
         "dirty_files": 27,
         "untracked": 15,
         "branches": 3,
-        "quiet_days": 28
+        "quiet_days": 29
       },
       {
         "name": "graphrag",
@@ -4511,7 +4511,7 @@
         "dirty_files": 1,
         "untracked": 0,
         "branches": 1,
-        "quiet_days": 227
+        "quiet_days": 228
       },
       {
         "name": "trueforge",
@@ -4519,7 +4519,7 @@
         "dirty_files": 0,
         "untracked": 6,
         "branches": 1,
-        "quiet_days": 77
+        "quiet_days": 78
       },
       {
         "name": "chatterbox",
@@ -4527,7 +4527,7 @@
         "dirty_files": 0,
         "untracked": 2,
         "branches": 1,
-        "quiet_days": 563
+        "quiet_days": 564
       },
       {
         "name": "ironclaw",
@@ -4535,7 +4535,7 @@
         "dirty_files": 11,
         "untracked": 7,
         "branches": 1,
-        "quiet_days": 150
+        "quiet_days": 151
       },
       {
         "name": "healthynked",
@@ -4543,7 +4543,7 @@
         "dirty_files": 12,
         "untracked": 19,
         "branches": 1,
-        "quiet_days": 180
+        "quiet_days": 181
       },
       {
         "name": "droid council",
@@ -4551,7 +4551,7 @@
         "dirty_files": 8,
         "untracked": 0,
         "branches": 1,
-        "quiet_days": 38
+        "quiet_days": 39
       },
       {
         "name": "build-with-me-buddy",
@@ -4559,7 +4559,7 @@
         "dirty_files": 7,
         "untracked": 5,
         "branches": 1,
-        "quiet_days": 421
+        "quiet_days": 422
       },
       {
         "name": "smalljev",
@@ -4567,7 +4567,7 @@
         "dirty_files": 7,
         "untracked": 168,
         "branches": 1,
-        "quiet_days": 66
+        "quiet_days": 67
       },
       {
         "name": "t3code",
@@ -4575,7 +4575,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 1,
-        "quiet_days": 86
+        "quiet_days": 87
       },
       {
         "name": "Risk Corridor",
@@ -4583,7 +4583,7 @@
         "dirty_files": 5,
         "untracked": 2,
         "branches": 1,
-        "quiet_days": 233
+        "quiet_days": 234
       },
       {
         "name": "attorneygpt",
@@ -4591,7 +4591,7 @@
         "dirty_files": 5,
         "untracked": 1,
         "branches": 1,
-        "quiet_days": 950
+        "quiet_days": 951
       },
       {
         "name": "cat",
@@ -4599,7 +4599,7 @@
         "dirty_files": 2,
         "untracked": 2,
         "branches": 2,
-        "quiet_days": 66
+        "quiet_days": 67
       },
       {
         "name": "halo-pr345-review",
@@ -4607,7 +4607,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 3,
-        "quiet_days": 1
+        "quiet_days": 2
       },
       {
         "name": "halo-private",
@@ -4615,7 +4615,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 3,
-        "quiet_days": 10
+        "quiet_days": 11
       },
       {
         "name": "neathack",
@@ -4623,7 +4623,7 @@
         "dirty_files": 0,
         "untracked": 1,
         "branches": 2,
-        "quiet_days": 35
+        "quiet_days": 36
       },
       {
         "name": "openenvhack",
@@ -4631,7 +4631,7 @@
         "dirty_files": 1,
         "untracked": 3,
         "branches": 2,
-        "quiet_days": 257
+        "quiet_days": 258
       },
       {
         "name": "ppv",
@@ -4639,7 +4639,7 @@
         "dirty_files": 0,
         "untracked": 0,
         "branches": 3,
-        "quiet_days": 95
+        "quiet_days": 96
       }
     ],
     "clean": [
@@ -5278,16 +5278,16 @@
       {
         "name": "cat",
         "has_git": true,
-        "files": 1225,
+        "files": 1230,
         "size": 16384,
         "mtime": "2026-12-13",
         "has_readme": true,
         "kinds": {
-          "png": 234,
+          "png": 235,
           "py": 184,
           "svg": 71,
           "wav": 44,
-          "json": 38
+          "json": 39
         }
       },
       {
@@ -5525,16 +5525,16 @@
       {
         "name": "guildmas",
         "has_git": false,
-        "files": 51,
+        "files": 146,
         "size": 0,
-        "mtime": "2026-12-03",
+        "mtime": "2026-12-13",
         "has_readme": true,
         "kinds": {
-          "png": 21,
-          "md": 12,
-          "html": 11,
-          "sh": 3,
-          "py": 2
+          "js": 59,
+          "png": 23,
+          "md": 19,
+          "json": 18,
+          "html": 12
         }
       },
       {
@@ -5757,7 +5757,7 @@
       {
         "name": "jevception",
         "has_git": true,
-        "files": 1048,
+        "files": 1050,
         "size": 4096,
         "mtime": "2026-12-13",
         "has_readme": true,
@@ -5766,7 +5766,7 @@
           "yaml": 64,
           "js": 60,
           "md": 54,
-          "json": 43
+          "json": 44
         }
       },
       {
@@ -5880,11 +5880,11 @@
         "mtime": "2026-12-04",
         "has_readme": true,
         "kinds": {
-          "py": 4776,
-          "yaml": 424,
+          "py": 4786,
+          "yaml": 425,
           "md": 257,
-          "png": 99,
-          "json": 98
+          "json": 121,
+          "png": 81
         }
       },
       {

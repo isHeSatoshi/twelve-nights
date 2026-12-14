@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 11 (2026-12-13)
+# 'Twas the Night - Night 12 (2026-12-14)
 
 > 2,035 commits. 43 projects with a history. 106 folders on the workshop floor. 242 days of your life with a commit on them.
 
@@ -34,7 +34,7 @@ On the fourth day of December, your history gave to you:
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
 - first touched **2026-08-04**
-- still warm (44 commits this month)
+- still warm (35 commits this month)
 
 On the sixth day of December, your history gave to you:
 - 147 commits from **ppv**
@@ -77,9 +77,9 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 65 days
+- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 66 days
 - `cozmo_assignment` - 25 TODOs, 35 changed files uncommitted, 10 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 101 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 102 days
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
 
@@ -106,4 +106,4 @@ Three of those unversioned folders are still in progress: `lexsi`, `realaudiojev
 - moonshotinnlking - 6000+ files, last touched 2026-12-04 (has a README)
 
 ---
-*Swept 106 folders in /run/media/adi/winadi/Project on 2026-12-13 by the Factory Night Sweep.*
+*Swept 106 folders in /run/media/adi/winadi/Project on 2026-12-14 by the Factory Night Sweep.*
