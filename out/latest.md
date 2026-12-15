@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 13 (2026-12-15)
+# 'Twas the Night - Night 14 (2026-12-16)
 
 > 2,035 commits. 43 projects with a history. 106 folders on the workshop floor. 242 days of your life with a commit on them.
 
@@ -34,7 +34,6 @@ On the fourth day of December, your history gave to you:
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
 - first touched **2026-08-04**
-- still warm (8 commits this month)
 
 On the sixth day of December, your history gave to you:
 - 147 commits from **ppv**
@@ -59,7 +58,7 @@ On the tenth day of December, your history gave to you:
 On the eleventh day of December, your history gave to you:
 - 60 commits from **anthropochrony-paper-revision**
 - first touched **2026-11-10**
-- still warm (30 commits this month)
+- still warm (11 commits this month)
 
 On the twelfth day of December, your history gave to you:
 - 50 commits from **trueforge**
@@ -77,9 +76,9 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 67 days
+- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 68 days
 - `cozmo_assignment` - 25 TODOs, 35 changed files uncommitted, 10 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 103 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 104 days
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
 
@@ -101,9 +100,9 @@ On the twelfth day of December, your history gave to you:
 ## Tonight's quest
 
 Three of those unversioned folders are still in progress: `sim2real_ather`, `lexsi`, `realaudiojev`. Give one of them a `git init` tonight and it becomes part of the record.
-- sim2real_ather - 887 files, last touched 2026-12-15 (has a README)
+- sim2real_ather - 888 files, last touched 2026-12-15 (has a README)
 - lexsi - 6000+ files, last touched 2026-12-07 (has a README)
-- realaudiojev - 1448 files, last touched 2026-12-07 (has a README)
+- realaudiojev - 1700 files, last touched 2026-12-07 (has a README)
 
 ---
-*Swept 106 folders in /run/media/adi/winadi/Project on 2026-12-15 by the Factory Night Sweep.*
+*Swept 106 folders in /run/media/adi/winadi/Project on 2026-12-16 by the Factory Night Sweep.*
