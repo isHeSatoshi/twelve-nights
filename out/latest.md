@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 15 (2026-12-17)
+# 'Twas the Night - Night 16 (2026-12-18)
 
 > 2,035 commits. 43 projects with a history. 107 folders on the workshop floor. 242 days of your life with a commit on them.
 
@@ -20,16 +20,16 @@ On the first day of December, your history gave to you:
 
 On the second day of December, your history gave to you:
 - 216 commits from **halo-private**
-- still warm (145 commits this month)
+- still warm (142 commits this month)
 
 On the third day of December, your history gave to you:
 - 215 commits from **halo-pr345-review**
-- still warm (144 commits this month)
+- still warm (141 commits this month)
 
 On the fourth day of December, your history gave to you:
 - 165 commits from **halo-upstream**
 - first touched **2026-08-18**
-- still warm (94 commits this month)
+- still warm (91 commits this month)
 
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
@@ -75,9 +75,9 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 69 days
+- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 70 days
 - `cozmo_assignment` - 25 TODOs, 35 changed files uncommitted, 10 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 105 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 106 days
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
 
@@ -104,4 +104,4 @@ Three of those unversioned folders are still in progress: `aleld try`, `sim2real
 - lexsi - 6000+ files, last touched 2026-12-07 (has a README)
 
 ---
-*Swept 107 folders in /run/media/adi/winadi/Project on 2026-12-17 by the Factory Night Sweep.*
+*Swept 107 folders in /run/media/adi/winadi/Project on 2026-12-18 by the Factory Night Sweep.*
