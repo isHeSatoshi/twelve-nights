@@ -1,17 +1,17 @@
-# 'Twas the Night - Night 16 (2026-12-18)
+# 'Twas the Night - Night 17 (2026-12-21)
 
-> 2,035 commits. 43 projects with a history. 107 folders on the workshop floor. 242 days of your life with a commit on them.
+> 2,036 commits. 43 projects with a history. 109 folders on the workshop floor. 243 days of your life with a commit on them.
 
 ## Tonight's headlines
-**You out-shipped your own history.** 1,781 commits in 2026 alone, against 254 in every year before it. That is 7.0x your entire previous life in code, 601% more than it.
+**You out-shipped your own history.** 1,782 commits in 2026 alone, against 254 in every year before it. That is 7.0x your entire previous life in code, 602% more than it.
 
 **You sign your work two ways.** `AdityaProCoder` owns 704 commits (35% of everything in the workshop), and your second name covers the rest. Two identities, one workshop.
 
 **Your golden hour.** 15:00 is when you commit most, with 141 commits. You are a Monday person.
 
-**The long one.** 28 days without a break, ending 2026-10-13. 242 days of your life have a commit on them.
+**The long one.** 28 days without a break, ending 2026-10-13. 243 days of your life have a commit on them.
 
-**The workshop floor.** 107 project folders, 43 of them with a git history, and 58 sitting there uncommitted, unwatched, still yours.
+**The workshop floor.** 109 project folders, 43 of them with a git history, and 60 sitting there uncommitted, unwatched, still yours.
 
 ## The Twelve Days of Your Code
 
@@ -20,16 +20,16 @@ On the first day of December, your history gave to you:
 
 On the second day of December, your history gave to you:
 - 216 commits from **halo-private**
-- still warm (142 commits this month)
+- still warm (132 commits this month)
 
 On the third day of December, your history gave to you:
 - 215 commits from **halo-pr345-review**
-- still warm (141 commits this month)
+- still warm (131 commits this month)
 
 On the fourth day of December, your history gave to you:
 - 165 commits from **halo-upstream**
 - first touched **2026-08-18**
-- still warm (91 commits this month)
+- still warm (81 commits this month)
 
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
@@ -63,7 +63,7 @@ On the twelfth day of December, your history gave to you:
 - 50 commits from **trueforge**
 - first touched **2026-09-18**
 
-*On the thirteenth morning, the workshop was quiet again: 2,035 commits, 43 projects, 107 folders, and one night that was not entirely asleep.*
+*On the thirteenth morning, the workshop was quiet again: 2,036 commits, 43 projects, 109 folders, and one night that was not entirely asleep.*
 
 ## The dynasties
 
@@ -75,9 +75,9 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 70 days
+- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 73 days
 - `cozmo_assignment` - 25 TODOs, 35 changed files uncommitted, 10 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 106 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 109 days
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
 
@@ -94,14 +94,14 @@ On the twelfth day of December, your history gave to you:
 - `ppv` - 147 commits, last touched 2026-09-09 (3 months ago). Last words: *Phase 1 + 2: validate the persistent-perception architecture*
 - `jevception` - 126 commits, last touched 2026-10-09 (2 months ago). Last words: *feat: Initial research release of Visual System One (Jevception)*
 - `cat` - 124 commits, last touched 2026-10-08 (2 months ago). Last words: *Add Getting Over It Headless Physics Server Bridge and Gymnasium RL En*
-- `Risk Corridor` - 81 commits, last touched 2026-04-24 (7 months ago). Last words: *Add .factory infrastructure, validation contract, skills, and services*
+- `Risk Corridor` - 81 commits, last touched 2026-04-24 (8 months ago). Last words: *Add .factory infrastructure, validation contract, skills, and services*
 
 ## Tonight's quest
 
-Three of those unversioned folders are still in progress: `aleld try`, `sim2real_ather`, `lexsi`. Give one of them a `git init` tonight and it becomes part of the record.
+Three of those unversioned folders are still in progress: `audiostandard`, `aleld try`, `sim2real_ather`. Give one of them a `git init` tonight and it becomes part of the record.
+- audiostandard - 33 files, last touched 2026-12-21 (has a README)
 - aleld try - 32 files, last touched 2026-12-16 (has a README)
 - sim2real_ather - 888 files, last touched 2026-12-15 (has a README)
-- lexsi - 6000+ files, last touched 2026-12-07 (has a README)
 
 ---
-*Swept 107 folders in /run/media/adi/winadi/Project on 2026-12-18 by the Factory Night Sweep.*
+*Swept 109 folders in /run/media/adi/winadi/Project on 2026-12-21 by the Factory Night Sweep.*
