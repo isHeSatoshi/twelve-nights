@@ -1,4 +1,4 @@
-# 'Twas the Night - Night 18 (2026-12-22)
+# 'Twas the Night - Night 19 (2026-12-23)
 
 > 2,036 commits. 43 projects with a history. 109 folders on the workshop floor. 243 days of your life with a commit on them.
 
@@ -20,16 +20,16 @@ On the first day of December, your history gave to you:
 
 On the second day of December, your history gave to you:
 - 216 commits from **halo-private**
-- still warm (130 commits this month)
+- still warm (124 commits this month)
 
 On the third day of December, your history gave to you:
 - 215 commits from **halo-pr345-review**
-- still warm (129 commits this month)
+- still warm (123 commits this month)
 
 On the fourth day of December, your history gave to you:
 - 165 commits from **halo-upstream**
 - first touched **2026-08-18**
-- still warm (79 commits this month)
+- still warm (73 commits this month)
 
 On the fifth day of December, your history gave to you:
 - 152 commits from **continuos env**
@@ -75,9 +75,9 @@ On the twelfth day of December, your history gave to you:
 ## Naughty or nice
 
 **Naughty** (uncommitted work, TODO debt, or gone quiet):
-- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 74 days
+- `jevception` - 108 changed files uncommitted, 11 untracked, quiet 75 days
 - `cozmo_assignment` - 25 TODOs, 35 changed files uncommitted, 10 untracked
-- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 110 days
+- `manomayee` - 49 changed files uncommitted, 124 untracked, quiet 111 days
 - `halo-upstream` - 3 TODOs, 41 changed files uncommitted
 - `continuos env` - 27 changed files uncommitted, 15 untracked
 
@@ -98,10 +98,10 @@ On the twelfth day of December, your history gave to you:
 
 ## Tonight's quest
 
-Three of those unversioned folders are still in progress: `code2audio`, `audiostandard`, `aleld try`. Give one of them a `git init` tonight and it becomes part of the record.
-- code2audio - 76 files, last touched 2026-12-22 (has a README)
+Three of those unversioned folders are still in progress: `realaudiojev`, `code2audio`, `audiostandard`. Give one of them a `git init` tonight and it becomes part of the record.
+- realaudiojev - 3196 files, last touched 2026-12-22 (has a README)
+- code2audio - 376 files, last touched 2026-12-22 (has a README)
 - audiostandard - 33 files, last touched 2026-12-21 (has a README)
-- aleld try - 32 files, last touched 2026-12-16 (has a README)
 
 ---
-*Swept 109 folders in /run/media/adi/winadi/Project on 2026-12-22 by the Factory Night Sweep.*
+*Swept 109 folders in /run/media/adi/winadi/Project on 2026-12-23 by the Factory Night Sweep.*
